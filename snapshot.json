@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-11-28T14:45:02",
+  "erstellt_am": "2026-11-28T22:45:01",
   "reihen": {
     "HY_OAS": {
       "wert": "3.77",
@@ -63,9 +63,9 @@
       "quelle": "FRED"
     },
     "Inflationserwartung_5J5J": {
-      "wert": "2.14",
-      "beobachtungsdatum": "2026-11-27",
-      "quelle": "FRED"
+      "wert": "nicht verfügbar",
+      "quelle": "FRED",
+      "fehler": "HTTP Error 500: Internal Server Error"
     },
     "USD_JPY": {
       "wert": "158.76",

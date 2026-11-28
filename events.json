@@ -1,57 +1,110 @@
 {
-  "erstellt_am": "2026-11-28T14:45:33",
+  "erstellt_am": "2026-11-28T22:45:35",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261128133000",
+  "gkg_stand": "20261128214500",
   "veraltet": false,
-  "anzahl": 5,
+  "anzahl": 11,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.2,
+      "tonalitaet": -7.4,
       "treffer": [
         "airstrike"
       ],
-      "domain": "pmnewsnigeria.com",
-      "url": "https://pmnewsnigeria.com/2026/11/25/israel-kills-senior-hamas-security-official-in-airstrike-on-gaza/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.0,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "moneycontrol.com",
-      "url": "https://www.moneycontrol.com/world/myanmar-school-airstrike-kills-at-least-30-separate-wedding-house-attack-reported-amid-civil-war-article-14090887.html"
+      "domain": "arabnews.com",
+      "url": "https://www.arabnews.com/world/airstrikes-on-wedding-venue-other-sites-kill-at-least-30-in-myanmar-3014386"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.4,
+      "tonalitaet": -6.9,
       "treffer": [
         "red sea"
       ],
-      "domain": "thegazette.com",
-      "url": "http://www.thegazette.com/news/national/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_eec30fc4-06e5-5c21-ab9a-ba8089f59eba.html"
+      "domain": "fox21online.com",
+      "url": "https://www.fox21online.com/news/us-world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_1340cff9-9dc3-5131-8586-fa410bf28a40.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.5,
+      "tonalitaet": -6.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "dissexpress.co.uk",
-      "url": "https://www.dissexpress.co.uk/national/pensions-and-benefits-services-remain-down-after-cyber-incident-174885/"
+      "domain": "perthnow.com.au",
+      "url": "https://www.perthnow.com.au/news/conflict/un-rapporteur-leaves-costa-rica-after-entry-denied-c-23226484"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.9,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "perthnow.com.au",
+      "url": "https://www.perthnow.com.au/news/conflict/saudi-arabia-intercepts-missiles-from-houthis-c-23226612"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.2,
+      "tonalitaet": -5.9,
       "treffer": [
         "sanctions"
       ],
-      "domain": "dissexpress.co.uk",
-      "url": "https://www.dissexpress.co.uk/national/international-court-rejects-argentina-s-bid-to-block-falklands-oil-drilling-174884/"
+      "domain": "jns.org",
+      "url": "https://www.jns.org/opinion/column/fiamma-nirenstein/spain-votes-on-sanchezs-campaign-against-israel"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -5.1,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "lancashiretelegraph.co.uk",
+      "url": "https://www.lancashiretelegraph.co.uk/news/national/26772010.dwp-confirms-targeted-cyber-attack/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -5.1,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "northwaleschronicle.co.uk",
+      "url": "https://www.northwaleschronicle.co.uk/news/national/26771872.dwp-confirms-targeted-cyber-attack/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "dudleynews.co.uk",
+      "url": "https://www.dudleynews.co.uk/news/national/26771959.dwp-confirms-targeted-cyber-attack/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "newburytoday.co.uk",
+      "url": "https://www.newburytoday.co.uk/national/dwp-confirms-it-was-targeted-by-cyber-attack-174891/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "cecildaily.com",
+      "url": "http://www.cecildaily.com/ap/world/un-expert-albanese-leaves-costa-rica-after-being-denied-entry-stuck-at-airport-for-2/article_c91ab608-d544-5faf-9125-d9cef3bd84e9.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "capitalgazette.com",
+      "url": "https://www.capitalgazette.com/2026/11/28/un-expert-albanese-leaves-costa-rica-after-being-denied-entry-stuck-at-airport/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261128133000; erfolglos: 20261128134500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
