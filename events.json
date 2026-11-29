@@ -1,28 +1,37 @@
 {
-  "erstellt_am": "2026-11-28T22:45:35",
+  "erstellt_am": "2026-11-29T09:45:31",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261128214500",
+  "gkg_stand": "20261129084500",
   "veraltet": false,
-  "anzahl": 11,
+  "anzahl": 9,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.4,
+      "kategorie": "Policy",
+      "tonalitaet": -9.3,
       "treffer": [
-        "airstrike"
+        "sanctions"
       ],
-      "domain": "arabnews.com",
-      "url": "https://www.arabnews.com/world/airstrikes-on-wedding-venue-other-sites-kill-at-least-30-in-myanmar-3014386"
+      "domain": "union-bulletin.com",
+      "url": "https://www.union-bulletin.com/news/world/ex-philippine-president-duterte-faces-icc-trial-over-drug-war-killings-as-families-seek-justice/article_2a7eb4a5-92d6-5595-b051-ed9f9c1ad722.html"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.9,
+      "kategorie": "Policy",
+      "tonalitaet": -7.1,
       "treffer": [
-        "red sea"
+        "sanctions"
       ],
-      "domain": "fox21online.com",
-      "url": "https://www.fox21online.com/news/us-world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_1340cff9-9dc3-5131-8586-fa410bf28a40.html"
+      "domain": "ewn.co.za",
+      "url": "https://www.ewn.co.za/2026/11/29/islanders-in-gulf-of-finland-worry-of-war-spillover"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "theuknews.com",
+      "url": "http://www.theuknews.com/news/279471910/crime-and-punishment-on-the-international-level"
     },
     {
       "kategorie": "Policy",
@@ -30,80 +39,54 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "perthnow.com.au",
-      "url": "https://www.perthnow.com.au/news/conflict/un-rapporteur-leaves-costa-rica-after-entry-denied-c-23226484"
+      "domain": "thegazette.com",
+      "url": "http://www.thegazette.com/news/world/the-icc-came-up-short-in-vetting-judicial-candidates-ap-reporting-finds/article_c71757cc-0102-580f-a3a2-2ca45705289e.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "union-bulletin.com",
+      "url": "https://www.union-bulletin.com/news/world/the-icc-came-up-short-in-vetting-judicial-candidates-ap-reporting-finds/article_369b776c-1799-52e1-99f4-add2999bfcdb.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.1,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "thegazette.com",
+      "url": "http://www.thegazette.com/news/world/myanmar-opposition-groups-report-more-than-70-killed-in-military-airstrikes/article_dd9aace9-93a1-5e3d-ad50-e68a3dbe8cba.html"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.9,
+      "tonalitaet": -4.4,
       "treffer": [
         "red sea"
       ],
-      "domain": "perthnow.com.au",
-      "url": "https://www.perthnow.com.au/news/conflict/saudi-arabia-intercepts-missiles-from-houthis-c-23226612"
+      "domain": "thegazette.com",
+      "url": "http://www.thegazette.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_4dbefd65-5438-5de2-8bc3-0a8983b82bbf.html"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -5.9,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.3,
       "treffer": [
-        "sanctions"
+        "red sea"
       ],
-      "domain": "jns.org",
-      "url": "https://www.jns.org/opinion/column/fiamma-nirenstein/spain-votes-on-sanchezs-campaign-against-israel"
+      "domain": "thegazette.com",
+      "url": "http://www.thegazette.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_7a1f7e5e-d676-5b98-b0ab-ad5bf9c061e7.html"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -5.1,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.3,
       "treffer": [
-        "cyber attack"
+        "hormuz",
+        "tanker"
       ],
-      "domain": "lancashiretelegraph.co.uk",
-      "url": "https://www.lancashiretelegraph.co.uk/news/national/26772010.dwp-confirms-targeted-cyber-attack/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -5.1,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "northwaleschronicle.co.uk",
-      "url": "https://www.northwaleschronicle.co.uk/news/national/26771872.dwp-confirms-targeted-cyber-attack/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "dudleynews.co.uk",
-      "url": "https://www.dudleynews.co.uk/news/national/26771959.dwp-confirms-targeted-cyber-attack/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "newburytoday.co.uk",
-      "url": "https://www.newburytoday.co.uk/national/dwp-confirms-it-was-targeted-by-cyber-attack-174891/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "cecildaily.com",
-      "url": "http://www.cecildaily.com/ap/world/un-expert-albanese-leaves-costa-rica-after-being-denied-entry-stuck-at-airport-for-2/article_c91ab608-d544-5faf-9125-d9cef3bd84e9.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "capitalgazette.com",
-      "url": "https://www.capitalgazette.com/2026/11/28/un-expert-albanese-leaves-costa-rica-after-being-denied-entry-stuck-at-airport/"
+      "domain": "iraqsun.com",
+      "url": "http://www.iraqsun.com/news/279472264/iran-navy-says-oil-tanker-caught-fire-after-hitting-naval-mine-in-restricted-zone-east-of-strait-of-hormuz"
     }
   ],
   "gkg_alter_stunden": 0.0
