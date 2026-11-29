@@ -1,155 +1,102 @@
 {
-  "erstellt_am": "2026-11-29T14:45:32",
+  "erstellt_am": "2026-11-29T22:45:34",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261129134500",
+  "gkg_stand": "20261129213000",
   "veraltet": false,
-  "anzahl": 16,
+  "anzahl": 10,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.3,
-      "treffer": [
-        "drone strike"
-      ],
-      "domain": "wdsu.com",
-      "url": "https://www.wdsu.com/article/deadky-russian-attacks-ukraine-moscow-drone-strikes/74556183"
-    },
-    {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.7,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "kenyastar.com",
-      "url": "http://www.kenyastar.com/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "miragenews.com",
-      "url": "https://www.miragenews.com/mosquito-protocol-backs-euro-med-claims-israel-1785186/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.0,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "moneycontrol.com",
-      "url": "https://www.moneycontrol.com/world/houthis-threaten-saudi-red-sea-ports-after-riyadh-attacks-yemen-s-ras-isa-port-article-14091246.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "businessday.co.za",
-      "url": "https://www.businessday.co.za/world/2026-11-29-houthis-threaten-saudi-ports-after-alleged-attack-on-yemen/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "orissapost.com",
-      "url": "https://www.orissapost.com/saudi-coalition-intercepts-three-houthi-missiles-targeting-riyadh-and-western-region/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "military strike"
-      ],
-      "domain": "timeslive.co.za",
-      "url": "https://www.timeslive.co.za/news/world/2026-11-29-musk-angered-by-iranian-use-of-starlink-in-military-strikes-washington-post/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.1,
+      "tonalitaet": -11.6,
       "treffer": [
         "tanker"
       ],
-      "domain": "novinite.com",
-      "url": "https://www.novinite.com/articles/241833/Sanctioned+Russian+Shadow+Fleet+Tanker+Runs+Aground+Near+Sozopol"
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/africa/death-toll-from-fuel-tanker-explosion-in-egypt-rises-to-34-539205"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.0,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "dabangasudan.org",
+      "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.7,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "wmtw.com",
+      "url": "https://www.wmtw.com/article/airstrikes-myanmar-killings-opposition-party/74556964"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.1,
+      "tonalitaet": -6.5,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "mesabitribune.com",
+      "url": "https://www.mesabitribune.com/ap/business/irans-currency-hits-another-record-low-and-other-mideast-news/article_57cdaa97-b045-558f-8996-6b98bd38d3dd.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.3,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "surinametimes.com",
+      "url": "https://www.surinametimes.com/artikel/death-toll-from-myanmar-weekend-airstrikes-rises-to-50"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "morningstaronline.co.uk",
+      "url": "https://morningstaronline.co.uk/article/albanese-welcomed-mexico-after-costa-rica-airport-detention"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.2,
       "treffer": [
         "opec"
       ],
-      "domain": "bordermail.com.au",
-      "url": "https://www.bordermail.com.au/story/9400189/iran-war-to-keep-opec-oil-output-unchanged/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.0,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "thegazette.com",
-      "url": "http://www.thegazette.com/news/national/ap-news-in-brief-at-6-04-a-m-est/article_4dbefd65-5438-5de2-8bc3-0a8983b82bbf.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.7,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "thegazette.com",
-      "url": "http://www.thegazette.com/news/national/israeli-military-kills-a-palestinian-in-the-occupied-west-bank-and-other-mideast-news/article_9eedc548-7245-5bfc-99fb-e09f3d3bcfa8.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "arkansasonline.com",
-      "url": "https://www.arkansasonline.com/news/2026/nov/29/argentina-loses-bid-to-halt-drilling-near-islands/"
+      "domain": "rockymounttelegram.com",
+      "url": "http://www.rockymounttelegram.com/news/national/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article_db366d63-0934-5361-8b86-3144c99ad7c0.html"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.5,
+      "tonalitaet": -3.8,
       "treffer": [
         "cyber attack"
       ],
-      "domain": "eastlondonadvertiser.co.uk",
-      "url": "https://www.eastlondonadvertiser.co.uk/news/national/26772271.cyber-attacks-become-frequent-minister-warns-dwp-incident/"
+      "domain": "morningstaronline.co.uk",
+      "url": "https://morningstaronline.co.uk/article/dwp-cyber-attack-universal-credit-hackers"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.5,
+      "tonalitaet": -3.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "texarkanagazette.com",
-      "url": "https://www.texarkanagazette.com/news/2026/nov/29/un-expert-albanese-leaves-costa-rica-after-being/"
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/europe/zelenskyy-attempts-to-force-ukraine-to-give-up-its-territories-are-a-big-mistake-539212"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.3,
+      "tonalitaet": -3.5,
       "treffer": [
-        "red sea"
+        "opec"
       ],
-      "domain": "clickondetroit.com",
-      "url": "https://www.clickondetroit.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "moneycontrol.com",
-      "url": "https://www.moneycontrol.com/news/business/ai-is-creating-serious-trouble-binance-leadership-flags-growing-threat-of-ai-led-cyberattacks-14091258.html"
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/europe/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge-539214"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261129213000; erfolglos: 20261129214500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
