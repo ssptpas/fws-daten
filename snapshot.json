@@ -1,24 +1,24 @@
 {
-  "erstellt_am": "2026-11-30T14:45:02",
+  "erstellt_am": "2026-11-30T22:45:01",
   "reihen": {
     "HY_OAS": {
-      "wert": "3.77",
-      "beobachtungsdatum": "2026-11-26",
+      "wert": "3.68",
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "FRED"
     },
     "IG_OAS": {
-      "wert": "0.99",
-      "beobachtungsdatum": "2026-11-26",
+      "wert": "0.97",
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "FRED"
     },
     "VIX": {
-      "wert": "23.8",
+      "wert": "21.96",
       "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
     "VIX3M": {
-      "wert": "23.82",
-      "beobachtungsdatum": "2026-11-27",
+      "wert": "22.63",
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
     "Zinskurve_10J_2J": {
@@ -34,7 +34,8 @@
     "IORB": {
       "wert": "3.9",
       "beobachtungsdatum": "2026-11-30",
-      "quelle": "FRED"
+      "quelle": "FRED",
+      "hinweis": "FRED fuehrt bereits einen Wert zum 2026-12-01; hier steht der heute gueltige"
     },
     "Initial_Claims": {
       "wert": "189000",
@@ -52,13 +53,13 @@
       "quelle": "FRED"
     },
     "Realrendite_10J": {
-      "wert": "2.73",
-      "beobachtungsdatum": "2026-11-25",
+      "wert": "2.79",
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "FRED"
     },
     "US_Rendite_10J": {
-      "wert": "4.85",
-      "beobachtungsdatum": "2026-11-25",
+      "wert": "4.94",
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "FRED"
     },
     "Inflationserwartung_5J5J": {
@@ -67,63 +68,63 @@
       "quelle": "FRED"
     },
     "USD_JPY": {
-      "wert": "158.76",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "159.28",
+      "beobachtungsdatum": "2026-11-23",
       "quelle": "FRED"
     },
     "USD_CNY": {
-      "wert": "6.677",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "6.6643",
+      "beobachtungsdatum": "2026-11-23",
       "quelle": "FRED"
     },
     "USD_KRW": {
-      "wert": "1342.41",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "1343.12",
+      "beobachtungsdatum": "2026-11-23",
       "quelle": "FRED"
     },
     "USD_EUR": {
-      "wert": "1.0981",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "1.0894",
+      "beobachtungsdatum": "2026-11-23",
       "quelle": "FRED"
     },
     "USD_je_GBP": {
-      "wert": "1.3104",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "1.3023",
+      "beobachtungsdatum": "2026-11-23",
       "quelle": "FRED"
     },
     "USD_je_AUD": {
-      "wert": "0.6639",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "0.6621",
+      "beobachtungsdatum": "2026-11-23",
       "quelle": "FRED"
     },
     "CHF_je_USD": {
-      "wert": "0.8394",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "0.8426",
+      "beobachtungsdatum": "2026-11-23",
       "quelle": "FRED"
     },
     "SGD_je_USD": {
-      "wert": "1.2893",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "1.292",
+      "beobachtungsdatum": "2026-11-23",
       "quelle": "FRED"
     },
     "ZAR_je_USD": {
-      "wert": "17.475",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "17.4175",
+      "beobachtungsdatum": "2026-11-23",
       "quelle": "FRED"
     },
     "Dollar_Index": {
-      "wert": "123.5978",
-      "beobachtungsdatum": "2026-11-20",
+      "wert": "123.9881",
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "FRED"
     },
     "EuroHY_OAS": {
       "wert": "3.59",
-      "beobachtungsdatum": "2026-11-26",
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "FRED"
     },
     "EM_Corp_OAS": {
-      "wert": "2.02",
-      "beobachtungsdatum": "2026-11-26",
+      "wert": "1.95",
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "FRED"
     },
     "IT_Rendite_10J_Monatlich": {
@@ -142,8 +143,8 @@
       "quelle": "FRED"
     },
     "Fed_Reverse_Repo_USD_Mrd": {
-      "wert": "0.35",
-      "beobachtungsdatum": "2026-11-27",
+      "wert": "0.242",
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "FRED"
     },
     "CP_Financial_3M": {
@@ -196,6 +197,22 @@
     "Dollar_Index_Historie": {
       "werte": [
         {
+          "datum": "2026-11-27",
+          "wert": 123.9881
+        },
+        {
+          "datum": "2026-11-25",
+          "wert": 124.1034
+        },
+        {
+          "datum": "2026-11-24",
+          "wert": 123.9998
+        },
+        {
+          "datum": "2026-11-23",
+          "wert": 124.0404
+        },
+        {
           "datum": "2026-11-20",
           "wert": 123.5978
         },
@@ -218,22 +235,6 @@
         {
           "datum": "2026-11-13",
           "wert": 122.6503
-        },
-        {
-          "datum": "2026-11-12",
-          "wert": 122.5433
-        },
-        {
-          "datum": "2026-11-10",
-          "wert": 122.1143
-        },
-        {
-          "datum": "2026-11-09",
-          "wert": 121.6623
-        },
-        {
-          "datum": "2026-11-06",
-          "wert": 121.8803
         }
       ],
       "quelle": "FRED (letzte ca. 2 Wochen Handelstage)",
@@ -241,6 +242,10 @@
     },
     "US_Rendite_10J_Historie": {
       "werte": [
+        {
+          "datum": "2026-11-27",
+          "wert": 4.94
+        },
         {
           "datum": "2026-11-25",
           "wert": 4.85
@@ -276,10 +281,6 @@
         {
           "datum": "2026-11-13",
           "wert": 5.15
-        },
-        {
-          "datum": "2026-11-12",
-          "wert": 5.1
         }
       ],
       "quelle": "FRED (letzte ca. 2 Wochen Handelstage)",
@@ -289,7 +290,7 @@
       "werte": [
         {
           "datum": "2026-11-30",
-          "wert": 23.8
+          "wert": 21.96
         },
         {
           "datum": "2026-11-27",
@@ -322,6 +323,10 @@
     "HY_OAS_Historie": {
       "werte": [
         {
+          "datum": "2026-11-27",
+          "wert": 3.68
+        },
+        {
           "datum": "2026-11-26",
           "wert": 3.77
         },
@@ -340,10 +345,6 @@
         {
           "datum": "2026-11-20",
           "wert": 3.76
-        },
-        {
-          "datum": "2026-11-19",
-          "wert": 3.52
         }
       ],
       "quelle": "FRED (letzte ca. 6 Handelstage)",
@@ -351,6 +352,10 @@
     },
     "IG_OAS_Historie": {
       "werte": [
+        {
+          "datum": "2026-11-27",
+          "wert": 0.97
+        },
         {
           "datum": "2026-11-26",
           "wert": 0.99
@@ -370,10 +375,6 @@
         {
           "datum": "2026-11-20",
           "wert": 0.98
-        },
-        {
-          "datum": "2026-11-19",
-          "wert": 0.94
         }
       ],
       "quelle": "FRED (letzte ca. 6 Handelstage)",
@@ -386,16 +387,16 @@
       "einheit": "MBBL"
     },
     "Hormus_Transit": {
-      "wert": 1,
-      "tanker": 0,
-      "beobachtungsdatum": "2026-11-22",
-      "quelle": "IMF PortWatch",
-      "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
-    },
-    "BabelMandeb_Transit": {
       "wert": "nicht verfügbar",
       "quelle": "IMF PortWatch",
       "fehler": "ArcGIS-Fehler 400: Invalid URL"
+    },
+    "BabelMandeb_Transit": {
+      "wert": 20,
+      "tanker": 5,
+      "beobachtungsdatum": "2026-11-22",
+      "quelle": "IMF PortWatch",
+      "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
     },
     "Treasury_Auktion": {
       "wert": "2.540000",
@@ -436,6 +437,10 @@
     "VIX_VIX3M_Ratio_Historie": {
       "werte": [
         {
+          "datum": "2026-11-30",
+          "wert": 0.9704
+        },
+        {
           "datum": "2026-11-27",
           "wert": 0.9996
         },
@@ -450,42 +455,38 @@
         {
           "datum": "2026-11-23",
           "wert": 1.0439
-        },
-        {
-          "datum": "2026-11-20",
-          "wert": 1.16
         }
       ],
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell) (berechnet, letzte 5 gemeinsamen Handelstage)",
       "hinweis": "fuer die Voralarm-Persistenzregel: Ratio > 1,00 an zwei Handelsschluessen, davon einmal > 1,02"
     },
     "Bank_Stress_KBE": {
-      "wert": 64.57,
+      "wert": 63.74,
       "hoch_60T": 69.34,
-      "drawdown_pct": -6.9,
-      "beobachtungsdatum": "2026-11-27",
+      "drawdown_pct": -8.1,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Bank_Stress_KRE": {
-      "wert": 70.35,
+      "wert": 69.42,
       "hoch_60T": 75.27,
-      "drawdown_pct": -6.5,
-      "beobachtungsdatum": "2026-11-27",
+      "drawdown_pct": -7.8,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Privatkredit_ARCC": {
-      "wert": 19.11,
+      "wert": 19.03,
       "hoch_60T": 20.04,
-      "drawdown_pct": -4.6,
-      "beobachtungsdatum": "2026-11-27",
+      "drawdown_pct": -5.0,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)",
       "hinweis": "KONTEXT, kein Ampel-Kanal (Rueckrechnung 18.10.2026 ohne Nachweis)"
     },
     "Privatkredit_BIZD": {
-      "wert": 12.49,
-      "hoch_60T": 13.35,
-      "drawdown_pct": -6.4,
-      "beobachtungsdatum": "2026-11-27",
+      "wert": 12.37,
+      "hoch_60T": 13.33,
+      "drawdown_pct": -7.2,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)",
       "hinweis": "KONTEXT, kein Ampel-Kanal (Rueckrechnung 18.10.2026 ohne Nachweis)"
     },
@@ -514,8 +515,8 @@
       "quelle": "FRED (berechnet, SOFR als OIS-Naeherung)"
     },
     "VIX_VIX3M_Ratio": {
-      "wert": 0.9996,
-      "beobachtungsdatum": "2026-11-27",
+      "wert": 0.9704,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell) (berechnet)"
     },
     "Diesel_Crack_USD_bbl": {
@@ -531,8 +532,8 @@
       "formel": "Jet_Spot_GulfCoast (USD/Gallone) * 42 - WTI_Rohoel (USD/Barrel)"
     },
     "RSP_SPY_Ratio": {
-      "wert": 0.2998,
-      "beobachtungsdatum": "2026-11-27",
+      "wert": 0.297,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, selbst berechnet)",
       "formel": "Breadth_ETF_RSP / Breadth_ETF_SPY",
       "hinweis": "fallende Ratio = engere Marktfuehrung/Konzentrationsrisiko"
@@ -572,48 +573,48 @@
   },
   "reihen_inoffiziell": {
     "Nikkei_Volatilitaet": {
-      "wert": 28.76,
-      "beobachtungsdatum": "2026-11-30",
+      "wert": 28.91,
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Breadth_ETF_RSP": {
-      "wert": 218.38,
-      "beobachtungsdatum": "2026-11-27",
+      "wert": 217.7,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Breadth_ETF_SPY": {
-      "wert": 728.32,
-      "beobachtungsdatum": "2026-11-27",
+      "wert": 732.92,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "MOVE_Index": {
-      "wert": 95.3,
-      "beobachtungsdatum": "2026-11-27",
+      "wert": 94.37,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Baltic_Dry_Proxy_BDRY": {
-      "wert": 12.84,
-      "beobachtungsdatum": "2026-11-27",
+      "wert": 13.01,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 89.14,
+      "wert": 88.14,
       "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 84.16,
+      "wert": 82.57,
       "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Implizite_Korrelation_1M": {
-      "wert": 19.96,
-      "beobachtungsdatum": "2026-11-27",
+      "wert": 18.25,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Einzelwert_Volatilitaet": {
-      "wert": 47.89,
-      "beobachtungsdatum": "2026-11-27",
+      "wert": 44.96,
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     }
   }
