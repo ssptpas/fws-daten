@@ -1,102 +1,92 @@
 {
-  "erstellt_am": "2026-11-29T22:45:34",
+  "erstellt_am": "2026-11-30T09:46:02",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261129213000",
+  "gkg_stand": "20261130084500",
   "veraltet": false,
-  "anzahl": 10,
+  "anzahl": 9,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -11.6,
+      "kategorie": "Policy",
+      "tonalitaet": -9.7,
       "treffer": [
-        "tanker"
+        "sanctions"
       ],
-      "domain": "en.apa.az",
-      "url": "https://en.apa.az/africa/death-toll-from-fuel-tanker-explosion-in-egypt-rises-to-34-539205"
+      "domain": "nzcity.co.nz",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=458997"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -9.3,
+      "treffer": [
+        "crude oil"
+      ],
+      "domain": "trak.in",
+      "url": "https://trak.in/stories/global-oil-prices-expected-to-reduce-by-20-due-to-free-flow-of-oil-despite-iran-unrest/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -8.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "manchestereveningnews.co.uk",
+      "url": "https://www.manchestereveningnews.co.uk/news/uk-news/russell-brands-wifes-reveals-grief-34984295"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
       "tonalitaet": -7.0,
-      "treffer": [
-        "drone strike"
-      ],
-      "domain": "dabangasudan.org",
-      "url": "https://www.dabangasudan.org/en/all-news/article/14-sudanese-civilians-killed-in-west-kordofan-drone-strikes"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.7,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "wmtw.com",
-      "url": "https://www.wmtw.com/article/airstrikes-myanmar-killings-opposition-party/74556964"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.5,
       "treffer": [
         "red sea"
       ],
-      "domain": "mesabitribune.com",
-      "url": "https://www.mesabitribune.com/ap/business/irans-currency-hits-another-record-low-and-other-mideast-news/article_57cdaa97-b045-558f-8996-6b98bd38d3dd.html"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.3,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "surinametimes.com",
-      "url": "https://www.surinametimes.com/artikel/death-toll-from-myanmar-weekend-airstrikes-rises-to-50"
+      "domain": "wn.com",
+      "url": "https://article.wn.com/view/2026/11/30/Saudi_coalition_Houthis_trade_strikes_after_evacuation_warni_6/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.3,
+      "tonalitaet": -6.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "morningstaronline.co.uk",
-      "url": "https://morningstaronline.co.uk/article/albanese-welcomed-mexico-after-costa-rica-airport-detention"
+      "domain": "philippinetimes.com",
+      "url": "http://www.philippinetimes.com/news/279474318/ex-philippines-leader-duterte-faces-blockbuster-icc-trial"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.2,
+      "tonalitaet": -5.0,
       "treffer": [
         "opec"
       ],
-      "domain": "rockymounttelegram.com",
-      "url": "http://www.rockymounttelegram.com/news/national/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article_db366d63-0934-5361-8b86-3144c99ad7c0.html"
+      "domain": "upstreamonline.com",
+      "url": "https://www.upstreamonline.com/politics/opec-postpones-key-output-and-capacity-decisions-until-june-as-disputes-persist/2-1-2081200"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.8,
+      "tonalitaet": -4.3,
       "treffer": [
         "cyber attack"
       ],
-      "domain": "morningstaronline.co.uk",
-      "url": "https://morningstaronline.co.uk/article/dwp-cyber-attack-universal-credit-hackers"
+      "domain": "hampshirechronicle.co.uk",
+      "url": "https://www.hampshirechronicle.co.uk/news/national/26772968.dwp-deploys-600-staff-operate-helpline-cyber-attack/"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
+      "kategorie": "Breite",
+      "tonalitaet": -3.9,
       "treffer": [
-        "sanctions"
+        "cyber attack"
       ],
-      "domain": "en.apa.az",
-      "url": "https://en.apa.az/europe/zelenskyy-attempts-to-force-ukraine-to-give-up-its-territories-are-a-big-mistake-539212"
+      "domain": "newarkadvertiser.co.uk",
+      "url": "https://www.newarkadvertiser.co.uk/national/dwp-deploys-600-staff-to-operate-helpline-after-cyber-attack-174919/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.5,
+      "tonalitaet": -3.4,
       "treffer": [
-        "opec"
+        "mandeb"
       ],
-      "domain": "en.apa.az",
-      "url": "https://en.apa.az/europe/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge-539214"
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261129213000; erfolglos: 20261129214500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
