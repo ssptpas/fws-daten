@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-11-30T09:45:02",
+  "erstellt_am": "2026-11-30T14:45:02",
   "reihen": {
     "HY_OAS": {
       "wert": "3.77",
@@ -12,7 +12,7 @@
       "quelle": "FRED"
     },
     "VIX": {
-      "wert": "23.25",
+      "wert": "23.8",
       "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
@@ -27,8 +27,8 @@
       "quelle": "FRED"
     },
     "SOFR": {
-      "wert": "3.95",
-      "beobachtungsdatum": "2026-11-25",
+      "wert": "3.98",
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "FRED"
     },
     "IORB": {
@@ -168,7 +168,7 @@
     },
     "ECB_Einlagesatz": {
       "wert": "2.5",
-      "beobachtungsdatum": "2026-11-27",
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "FRED"
     },
     "Initial_Claims_Historie": {
@@ -289,7 +289,7 @@
       "werte": [
         {
           "datum": "2026-11-30",
-          "wert": 23.25
+          "wert": 23.8
         },
         {
           "datum": "2026-11-27",
@@ -386,9 +386,11 @@
       "einheit": "MBBL"
     },
     "Hormus_Transit": {
-      "wert": "nicht verfügbar",
+      "wert": 1,
+      "tanker": 0,
+      "beobachtungsdatum": "2026-11-22",
       "quelle": "IMF PortWatch",
-      "fehler": "ArcGIS-Fehler 400: Invalid URL"
+      "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
     },
     "BabelMandeb_Transit": {
       "wert": "nicht verfügbar",
@@ -408,6 +410,10 @@
     "SOFR_minus_IORB_Historie": {
       "werte": [
         {
+          "datum": "2026-11-27",
+          "wert": 8.0
+        },
+        {
           "datum": "2026-11-25",
           "wert": 5.0
         },
@@ -422,10 +428,6 @@
         {
           "datum": "2026-11-20",
           "wert": 2.0
-        },
-        {
-          "datum": "2026-11-19",
-          "wert": 1.0
         }
       ],
       "quelle": "FRED (berechnet, letzte 5 gemeinsamen Handelstage)",
@@ -488,21 +490,21 @@
       "hinweis": "KONTEXT, kein Ampel-Kanal (Rueckrechnung 18.10.2026 ohne Nachweis)"
     },
     "SOFR_minus_IORB_bp": {
-      "wert": 5.0,
-      "beobachtungsdatum": "2026-11-25",
+      "wert": 8.0,
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "FRED (berechnet)"
     },
     "EU_Funding_Spread_bp": {
       "wert": -5.7,
       "markt_datum": "2026-11-27",
-      "leitzins_datum": "2026-11-27",
+      "leitzins_datum": "2026-11-30",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
     },
     "UK_Funding_Spread_bp": {
       "wert": -1.4,
-      "markt_datum": "2026-11-25",
-      "leitzins_datum": "2026-11-26",
+      "markt_datum": "2026-11-26",
+      "leitzins_datum": "2026-11-27",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
     },
@@ -538,8 +540,8 @@
   },
   "reihen_international": {
     "DE_Rendite_10J": {
-      "wert": "3.33",
-      "beobachtungsdatum": "2026-11-27",
+      "wert": "3.31",
+      "beobachtungsdatum": "2026-11-30",
       "quelle": "SDMX (BBSIS)"
     },
     "EU_STR": {
@@ -548,18 +550,18 @@
       "quelle": "SDMX (EST)"
     },
     "UK_SONIA": {
-      "wert": "3.9855",
-      "beobachtungsdatum": "2026-11-25",
+      "wert": "3.9857",
+      "beobachtungsdatum": "2026-11-26",
       "quelle": "Bank of England IADB"
     },
     "UK_Rendite_10J": {
-      "wert": "5.1301",
-      "beobachtungsdatum": "2026-11-25",
+      "wert": "5.1435",
+      "beobachtungsdatum": "2026-11-26",
       "quelle": "Bank of England IADB"
     },
     "UK_Bank_Rate": {
       "wert": "4",
-      "beobachtungsdatum": "2026-11-26",
+      "beobachtungsdatum": "2026-11-27",
       "quelle": "Bank of England IADB"
     },
     "Japan_Tagesgeldsatz": {
@@ -595,12 +597,12 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 91.48,
+      "wert": 89.14,
       "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 83.65,
+      "wert": 84.16,
       "beobachtungsdatum": "2026-11-30",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },

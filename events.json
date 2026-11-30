@@ -1,92 +1,147 @@
 {
-  "erstellt_am": "2026-11-30T09:46:02",
+  "erstellt_am": "2026-11-30T14:46:28",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261130084500",
+  "gkg_stand": "20261130133000",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 15,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -9.7,
+      "tonalitaet": -15.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "nzcity.co.nz",
-      "url": "https://home.nzcity.co.nz/news/article.aspx?id=458997"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -9.3,
-      "treffer": [
-        "crude oil"
-      ],
-      "domain": "trak.in",
-      "url": "https://trak.in/stories/global-oil-prices-expected-to-reduce-by-20-due-to-free-flow-of-oil-despite-iran-unrest/"
+      "domain": "iheart.com",
+      "url": "https://powertalk967.iheart.com/content/2026-11-30-duterte-pleads-not-guilty-to-crimes-against-humanity/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -8.4,
+      "tonalitaet": -11.2,
       "treffer": [
         "sanctions"
       ],
-      "domain": "manchestereveningnews.co.uk",
-      "url": "https://www.manchestereveningnews.co.uk/news/uk-news/russell-brands-wifes-reveals-grief-34984295"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.0,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "wn.com",
-      "url": "https://article.wn.com/view/2026/11/30/Saudi_coalition_Houthis_trade_strikes_after_evacuation_warni_6/"
+      "domain": "glasgowtimes.co.uk",
+      "url": "https://www.glasgowtimes.co.uk/news/national/26773302.duterte-pleads-not-guilty-crimes-humanity-icc/"
     },
     {
       "kategorie": "Policy",
+      "tonalitaet": -11.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "eastlothiancourier.com",
+      "url": "https://www.eastlothiancourier.com/news/national/26773302.duterte-pleads-not-guilty-crimes-humanity-icc/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -11.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "goulburnpost.com.au",
+      "url": "https://www.goulburnpost.com.au/story/9400941/rodrigo-duterte-denies-drug-war-murders-at-icc-trial/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -9.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "reflector.com",
+      "url": "http://www.reflector.com/news/national/former-philippines-president-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc/article_9bc234ad-080e-5c70-8d15-2cdc205c2d8f.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.3,
+      "treffer": [
+        "refinery"
+      ],
+      "domain": "insurancebusinessmag.com",
+      "url": "https://www.insurancebusinessmag.com/us/news/catastrophe/southern-california-earthquake-exposes-commercial-property-coverage-gaps-599265.aspx"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -8.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "krdo.com",
+      "url": "https://krdo.com/news/national-world/cnn-world/2026/11/30/philippines-former-leader-duterte-goes-on-trial-at-icc-for-crimes-against-humanity/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "chimpreports.com",
+      "url": "https://chimpreports.com/drc-army-retakes-kalonge-as-kabilas-rebels-capture-luvungi-near-uvira/"
+    },
+    {
+      "kategorie": "Breite",
       "tonalitaet": -6.5,
       "treffer": [
-        "sanctions"
+        "cyber attack"
       ],
-      "domain": "philippinetimes.com",
-      "url": "http://www.philippinetimes.com/news/279474318/ex-philippines-leader-duterte-faces-blockbuster-icc-trial"
+      "domain": "malverngazette.co.uk",
+      "url": "https://www.malverngazette.co.uk/news/26773202.dwp-cyber-attack-sparks-scam-warning-west-mercia-police/"
     },
     {
-      "kategorie": "Energie/Chokepoints",
+      "kategorie": "Policy",
       "tonalitaet": -5.0,
       "treffer": [
-        "opec"
+        "sanctions"
       ],
-      "domain": "upstreamonline.com",
-      "url": "https://www.upstreamonline.com/politics/opec-postpones-key-output-and-capacity-decisions-until-june-as-disputes-persist/2-1-2081200"
+      "domain": "chimpreports.com",
+      "url": "https://chimpreports.com/kinshasa-rejects-kabilas-parallel-administration-warns-against-partition-of-drc/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "krdo.com",
+      "url": "https://krdo.com/news/national-world/cnn-world/2026/11/30/exclusive-irans-top-security-official-vows-to-inflict-economic-crisis-if-us-restarts-conflict-2/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "state of emergency"
+      ],
+      "domain": "wjla.com",
+      "url": "https://wjla.com/news/local/virginia-spanberger-thanksgiving-storm-coastal-disaster-assistance-federal-aid-flooding-hampton-roads-alexandria-king-street-damage-state-of-emergency-recoverypower-outages"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -4.3,
+      "tonalitaet": -3.8,
       "treffer": [
         "cyber attack"
       ],
-      "domain": "hampshirechronicle.co.uk",
-      "url": "https://www.hampshirechronicle.co.uk/news/national/26772968.dwp-deploys-600-staff-operate-helpline-cyber-attack/"
+      "domain": "malverngazette.co.uk",
+      "url": "https://www.malverngazette.co.uk/news/26773703.dwp-puts-600-extra-staff-helplines-cyber-attack/"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -3.9,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.7,
       "treffer": [
-        "cyber attack"
+        "central bank"
       ],
-      "domain": "newarkadvertiser.co.uk",
-      "url": "https://www.newarkadvertiser.co.uk/national/dwp-deploys-600-staff-to-operate-helpline-after-cyber-attack-174919/"
+      "domain": "thestatesmanonline.com",
+      "url": "https://thestatesmanonline.com/bank-of-ghana-warns-of-ai-agent-swarm-cyberattacks-on-banking-services/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.4,
+      "tonalitaet": -3.6,
       "treffer": [
-        "mandeb"
+        "hormuz"
       ],
-      "domain": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated"
+      "domain": "wfae.org",
+      "url": "https://www.wfae.org/united-states-world/2026-11-30/iran-says-its-mines-struck-three-more-ships-in-the-strait-of-hormuz"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261130133000; erfolglos: 20261130134500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }

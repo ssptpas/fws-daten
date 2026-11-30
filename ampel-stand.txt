@@ -8,12 +8,12 @@
 # Wer einen Bericht schreibt, MUSS diese Frage ausdruecklich beantworten;
 # ein unbeantworteter Hinweis ist ein Mangel. Siehe die Regeldateien.
 #
-# Geschrieben am: 2026-11-30T09:49:06+01:00
+# Geschrieben am: 2026-11-30T14:50:14+01:00
 
-Snapshot-Stand: 2026-11-30T09:45:02
+Snapshot-Stand: 2026-11-30T14:45:02
 🟡 GESAMTLAGE: GELB (64 %)
   🟡 Kredit: GELB (64 %)
-  🟢 Funding: GRUEN (10 %)
+  🟢 Funding: GRUEN (16 %)
   🟢 Volatilitaet: GRUEN (45 %)
   ⚪ Arbeitsmarkt: Kontext, stellt keine Ampel
   ⚪ Energie_Geopolitik: Kontext, stellt keine Ampel
@@ -24,7 +24,7 @@ Snapshot-Stand: 2026-11-30T09:45:02
     K1: aus
     Niveau_22: an
     Ampel_laufend: aus
-    VIX-Anstieg ueber fuenf Handelstage: -12.7 %
+    VIX-Anstieg ueber fuenf Handelstage: -10.6 %
 Vergleichsregeln: Zeile angehaengt
 Kennzahlen-Verlauf: Zeile angehaengt
 Wochenvergleich: Datei neu geschrieben

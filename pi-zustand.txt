@@ -1,17 +1,17 @@
-Zustand des Pi -- geschrieben 2026-11-30T09:49:06+01:00
+Zustand des Pi -- geschrieben 2026-11-30T14:50:14+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 4 days, 17 hours, 10 minutes
+Betriebsdauer: up 4 days, 22 hours, 11 minutes
 Letzter Start: 2026-11-25 16:38:15
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    58.4'C
+Temperatur:    57.9'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       273Mi       1.3Gi        22Mi       326Mi       1.5Gi
+   Mem:           1.8Gi       279Mi       1.3Gi        22Mi       326Mi       1.5Gi
    Swap:             0B          0B          0B
 
 Speicherkarte:
@@ -95,15 +95,12 @@ a9ba9e113b8cda533da0d798d59a8048  ausgangskontrolle.py
 
 BETRIEBSSTAND: OK -- 17 Dateien geprueft, alle Pruefsummen wie vorgesehen
 
-BETRIEBSSTAND: OK -- 63 Werte geprueft, alle mit lesbarem Datum, keines in der Zukunft, keines ueber seiner Altersgrenze
-BETRIEBSSTAND: HINWEIS -- ECB_Einlagesatz ist 3 Tage alt (2026-11-27) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
+BETRIEBSSTAND: OK -- 64 Werte geprueft, alle mit lesbarem Datum, keines in der Zukunft, keines ueber seiner Altersgrenze
 BETRIEBSSTAND: HINWEIS -- Inflationserwartung_5J5J ist 3 Tage alt (2026-11-27) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
 BETRIEBSSTAND: HINWEIS -- Realrendite_10J ist 5 Tage alt (2026-11-25) und damit an seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
-BETRIEBSSTAND: HINWEIS -- SOFR ist 5 Tage alt (2026-11-25) und damit an seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
 BETRIEBSSTAND: HINWEIS -- US_Rendite_10J ist 5 Tage alt (2026-11-25) und damit an seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
 BETRIEBSSTAND: HINWEIS -- EU_Funding_Spread_bp ist 3 Tage alt (2026-11-27) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
 BETRIEBSSTAND: HINWEIS -- Privatkredit_BIZD ist 3 Tage alt (2026-11-27) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- SOFR_minus_IORB_bp ist 5 Tage alt (2026-11-25) und damit an seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
 BETRIEBSSTAND: HINWEIS -- Einzelwert_Volatilitaet ist 3 Tage alt (2026-11-27) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
 BETRIEBSSTAND: HINWEIS -- Implizite_Korrelation_1M ist 3 Tage alt (2026-11-27) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
 BETRIEBSSTAND: HINWEIS -- EU_STR ist 3 Tage alt (2026-11-27) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
