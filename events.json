@@ -1,94 +1,48 @@
 {
-  "erstellt_am": "2026-12-01T14:46:03",
+  "erstellt_am": "2026-12-01T22:45:47",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261201133000",
+  "gkg_stand": "20261201213000",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 4,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -11.5,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -21.4,
       "treffer": [
-        "military strike"
+        "bank failure"
       ],
-      "domain": "iheart.com",
-      "url": "https://newsradio1410.iheart.com/content/2026-12-01-us-military-strike-destroys-suspected-drug-boat-six-dead/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -11.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "bworldonline.com",
-      "url": "https://bworldonline.com/the-nation/2026/12/01/798003/duterte-made-philippine-population-safer-defense-lawyer-tells-icc-trial-2/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -6.8,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "freshplaza.com",
-      "url": "https://www.freshplaza.com/north-america/article/9898035/usda-cyberattack-disrupts-farm-loan-and-payment-systems/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -6.7,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "cbc.ca",
-      "url": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.4,
-      "treffer": [
-        "hormuz",
-        "tanker"
-      ],
-      "domain": "hindustantimes.com",
-      "url": "https://www.hindustantimes.com/india-news/oil-tanker-carrying-10-indian-seafarers-targeted-in-drone-attack-in-strait-of-hormuz-101796127854944.html"
+      "domain": "greeleytribune.com",
+      "url": "https://www.greeleytribune.com/2026/12/01/paraguay-bank-failure-first-lady-arrest/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.1,
+      "tonalitaet": -5.1,
       "treffer": [
-        "missile"
+        "invasion"
       ],
-      "domain": "cbc.ca",
-      "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876"
+      "domain": "niagarafallsreview.ca",
+      "url": "https://www.niagarafallsreview.ca/news/crime/the-inside-story-of-a-violent-toronto-home-invasion-spree-and-how-these-repeat-criminals-gave-away-their-identities/article_3129f689-7b33-5ff8-9c6b-d45f36444047.html"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -5.9,
+      "kategorie": "Breite",
+      "tonalitaet": -3.5,
       "treffer": [
-        "sanctions"
+        "critical infrastructure"
       ],
-      "domain": "rawstory.com",
-      "url": "https://www.rawstory.com/courtroom-ai/"
+      "domain": "theregister.com",
+      "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -4.6,
+      "kategorie": "Breite",
+      "tonalitaet": -3.3,
       "treffer": [
-        "sanctions"
+        "cyberattack"
       ],
-      "domain": "thedailybeast.com",
-      "url": "https://www.thedailybeast.com/russian-president-vladimir-putin-humiliated-as-spy-ship-vanishes-beneath-the-waves"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "tariffs"
-      ],
-      "domain": "freshplaza.com",
-      "url": "https://www.freshplaza.com/north-america/article/9897955/tariffs-logistics-and-costs-the-challenges-for-citrus-exports-from-northeastern-argentina/"
+      "domain": "parrysound.com",
+      "url": "https://www.parrysound.com/news/carney-confirms-data-compromised-ai-cyberattack/article_f57c43c8-b7c9-57d0-ad9b-ea84f240d6b8.html"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261201133000; erfolglos: 20261201134500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261201213000; erfolglos: 20261201214500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
