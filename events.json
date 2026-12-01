@@ -1,102 +1,94 @@
 {
-  "erstellt_am": "2026-12-01T09:46:03",
+  "erstellt_am": "2026-12-01T14:46:03",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261201083000",
+  "gkg_stand": "20261201133000",
   "veraltet": false,
-  "anzahl": 10,
+  "anzahl": 9,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -9.1,
-      "treffer": [
-        "refinery"
-      ],
-      "domain": "pravdareport.com",
-      "url": "https://pravdareport.com/news/russia/175024-st-petersburg-fuel-shortage-refinery-maintenance/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -8.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-baqaei-slams-us-treasury-secretarys-sanctions-campaign-shameful"
-    },
-    {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.6,
+      "tonalitaet": -11.5,
       "treffer": [
         "military strike"
       ],
-      "domain": "kenyastar.com",
-      "url": "http://www.kenyastar.com/news/279476669/us-military-strike-kills-six-in-caribbean-operation-against-suspected-narco-trafficking-vessel"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.7,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "tribune.com.pk",
-      "url": "https://tribune.com.pk/story/2643283/saudi-led-coalition-says-it-intercepted-two-houthi-cruise-missiles-six-drones"
+      "domain": "iheart.com",
+      "url": "https://newsradio1410.iheart.com/content/2026-12-01-us-military-strike-destroys-suspected-drug-boat-six-dead/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.4,
+      "tonalitaet": -11.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "kenyastar.com",
-      "url": "http://www.kenyastar.com/news/279476365/baghaei-likens-bessent-iran-financial-war-pride-to-hitler-naval-blockade-accuses-us-of-economic-terrorism"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-tankers-hit-naval-mines-coast-omans-musandam"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-686"
+      "domain": "bworldonline.com",
+      "url": "https://bworldonline.com/the-nation/2026/12/01/798003/duterte-made-philippine-population-safer-defense-lawyer-tells-icc-trial-2/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -4.5,
+      "tonalitaet": -6.8,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "kacu.org",
-      "url": "https://www.kacu.org/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack"
+      "domain": "freshplaza.com",
+      "url": "https://www.freshplaza.com/north-america/article/9898035/usda-cyberattack-disrupts-farm-loan-and-payment-systems/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -6.7,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "cbc.ca",
+      "url": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.4,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/india-news/oil-tanker-carrying-10-indian-seafarers-targeted-in-drone-attack-in-strait-of-hormuz-101796127854944.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.1,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "cbc.ca",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.0,
+      "tonalitaet": -5.9,
       "treffer": [
         "sanctions"
       ],
-      "domain": "zerohedge.com",
-      "url": "https://www.zerohedge.com/personal-finance/threat-very-real-france-tells-citizens-prepare-72-hours-dark"
+      "domain": "rawstory.com",
+      "url": "https://www.rawstory.com/courtroom-ai/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.0,
+      "tonalitaet": -4.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "zerohedge.com",
-      "url": "https://www.zerohedge.com/geopolitical/israeli-fm-proclaims-long-live-spain-celebrates-spanish-lefts-ouster-eyes-restored"
+      "domain": "thedailybeast.com",
+      "url": "https://www.thedailybeast.com/russian-president-vladimir-putin-humiliated-as-spy-ship-vanishes-beneath-the-waves"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "tariffs"
+      ],
+      "domain": "freshplaza.com",
+      "url": "https://www.freshplaza.com/north-america/article/9897955/tariffs-logistics-and-costs-the-challenges-for-citrus-exports-from-northeastern-argentina/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261201083000; erfolglos: 20261201084500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261201133000; erfolglos: 20261201134500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
