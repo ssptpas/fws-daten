@@ -1,59 +1,65 @@
 {
-  "erstellt_am": "2026-12-02T09:45:47",
+  "erstellt_am": "2026-12-02T14:45:46",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261202083000",
+  "gkg_stand": "20261202134500",
   "veraltet": false,
-  "anzahl": 5,
+  "anzahl": 6,
   "ereignisse": [
     {
+      "kategorie": "Policy",
+      "tonalitaet": -9.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16339005/Zelensky-fury-Trump-Putin-friendship-Russian-strike-kills-six.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "kenya-today.com",
+      "url": "https://kenya-today.com/report-draft-tsc-bill-could-fine-schools-sh1-million-or-jail-them-for-hiring-unregistered-teachers-36784/"
+    },
+    {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.0,
+      "tonalitaet": -5.4,
       "treffer": [
-        "hormuz",
-        "crude oil",
-        "tanker"
+        "hormuz"
       ],
-      "domain": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/business/crude-oil-prices-steady-after-nearly-5-surge-as-hormuz-tanker-attacks-raise-supply-concerns"
+      "domain": "prospect.org",
+      "url": "https://prospect.org/2026/12/02/democrats-cant-get-outflanked-on-iran/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.8,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "dailyadvance.com",
+      "url": "http://www.dailyadvance.com/news/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato/article_f0199e83-f32b-5d5a-9bcf-63295ac3e67e.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.3,
+      "tonalitaet": -3.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ksevradio.com",
-      "url": "https://ksevradio.com/uk-targets-russias-space-ambitions-with-new-round-of-sanctions/"
+      "domain": "cyprus-mail.com",
+      "url": "https://cyprus-mail.com/2026/12/02/us-treasury-says-its-moves-to-isolate-irans-economy-are-working"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.1,
-      "treffer": [
-        "government shutdown"
-      ],
-      "domain": "dailypress.net",
-      "url": "https://www.dailypress.net/opinion/editorial/2026/12/government-shutdown-wont-stop-iran-war/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.3,
+      "tonalitaet": -3.1,
       "treffer": [
         "sanctions"
       ],
-      "domain": "jamaica-gleaner.com",
-      "url": "https://jamaica-gleaner.com/article/news/20261202/parental-crackdown"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "allafrica.com",
-      "url": "https://allafrica.com/stories/202612020065.html"
+      "domain": "suntimes.com",
+      "url": "https://chicago.suntimes.com/live/broadview-six-andrew-boutros-april-perry-sheri-mecklenburg"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261202083000; erfolglos: 20261202084500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
