@@ -1,48 +1,59 @@
 {
-  "erstellt_am": "2026-12-01T22:45:47",
+  "erstellt_am": "2026-12-02T09:45:47",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261201213000",
+  "gkg_stand": "20261202083000",
   "veraltet": false,
-  "anzahl": 4,
+  "anzahl": 5,
   "ereignisse": [
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -21.4,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -7.0,
       "treffer": [
-        "bank failure"
+        "hormuz",
+        "crude oil",
+        "tanker"
       ],
-      "domain": "greeleytribune.com",
-      "url": "https://www.greeleytribune.com/2026/12/01/paraguay-bank-failure-first-lady-arrest/"
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/business/crude-oil-prices-steady-after-nearly-5-surge-as-hormuz-tanker-attacks-raise-supply-concerns"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
+      "kategorie": "Policy",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ksevradio.com",
+      "url": "https://ksevradio.com/uk-targets-russias-space-ambitions-with-new-round-of-sanctions/"
+    },
+    {
+      "kategorie": "Policy",
       "tonalitaet": -5.1,
       "treffer": [
-        "invasion"
+        "government shutdown"
       ],
-      "domain": "niagarafallsreview.ca",
-      "url": "https://www.niagarafallsreview.ca/news/crime/the-inside-story-of-a-violent-toronto-home-invasion-spree-and-how-these-repeat-criminals-gave-away-their-identities/article_3129f689-7b33-5ff8-9c6b-d45f36444047.html"
+      "domain": "dailypress.net",
+      "url": "https://www.dailypress.net/opinion/editorial/2026/12/government-shutdown-wont-stop-iran-war/"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -3.5,
+      "kategorie": "Policy",
+      "tonalitaet": -4.3,
       "treffer": [
-        "critical infrastructure"
+        "sanctions"
       ],
-      "domain": "theregister.com",
-      "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+      "domain": "jamaica-gleaner.com",
+      "url": "https://jamaica-gleaner.com/article/news/20261202/parental-crackdown"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -3.3,
+      "kategorie": "Policy",
+      "tonalitaet": -4.1,
       "treffer": [
-        "cyberattack"
+        "sanctions"
       ],
-      "domain": "parrysound.com",
-      "url": "https://www.parrysound.com/news/carney-confirms-data-compromised-ai-cyberattack/article_f57c43c8-b7c9-57d0-ad9b-ea84f240d6b8.html"
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612020065.html"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261201213000; erfolglos: 20261201214500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261202083000; erfolglos: 20261202084500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
