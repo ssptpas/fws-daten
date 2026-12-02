@@ -1,27 +1,28 @@
 Wochenvergleich der Kennzahlen -- auf dem Pi gerechnet, nicht geschaetzt.
-Erzeugt: 2026-12-02T14:45:02
-Vergleich: Lauf vom 2026-11-04T09:45:01 gegen Lauf vom 2026-12-02T14:45:02, tatsaechlicher Abstand 28 Tage
+Erzeugt: 2026-12-02T22:45:01
+Vergleich: Lauf vom 2026-11-04T09:45:01 gegen Lauf vom 2026-12-02T22:45:01, tatsaechlicher Abstand 28 Tage
 Angefragt waren 28 Tage; genommen wurde der naechstgelegene vorhandene Lauf.
 Die Daten in Klammern sind BEOBACHTUNGSDATEN der Werte, nicht die Laufzeitpunkte.
 
-hy_oas                             3.43 (2026-11-02)  ->           3.6 (2026-11-30)   +0.17 Prozentpunkte
+hy_oas                             3.43 (2026-11-02)  ->          3.51 (2026-12-01)   +0.08 Prozentpunkte
+ig_oas                             0.94 (2026-11-02)  ->          0.95 (2026-12-01)   +0.01 Prozentpunkte
 sofr_iorb_bp                        5.0 (2026-11-02)  ->          12.0 (2026-12-01)   +7 bp
-us_rendite_10j                     4.91 (2026-11-02)  ->          4.93 (2026-11-30)   +0.02 Prozentpunkte
-kbe_drawdown_pct                   -7.1 (2026-11-03)  ->          -7.3 (2026-12-01)   -0.2 Prozentpunkte
-kre_drawdown_pct                   -6.5 (2026-11-03)  ->          -7.3 (2026-12-01)   -0.8 Prozentpunkte
-arcc_drawdown_pct                  -5.8 (2026-11-03)  ->          -4.5 (2026-12-01)   +1.3 Prozentpunkte
-bizd_drawdown_pct                  -8.4 (2026-11-03)  ->          -7.8 (2026-12-01)   +0.6 Prozentpunkte
-vix                               19.18 (2026-11-04)  ->         19.18 (2026-12-02)   +0 Punkte  (+0.0 % von 19.18)
-vix_vix3m_ratio                  0.9793 (2026-11-03)  ->        0.9269 (2026-12-01)   -0.0524   (-5.4 % von 0.9793)
-rsp_spy_ratio                    0.2907 (ohne Datum)  ->        0.2958 (2026-12-01)   +0.0051   (+1.8 % von 0.2907)
-brent_spot                        123.1 (2026-10-27)  ->          91.8 (2026-11-24)   -31.3 USD/Barrel  (-25.4 % von 123.1)
-brent_termin                     103.86 (2026-11-04)  ->         92.83 (2026-12-02)   -11.03 USD/Barrel  (-10.6 % von 103.86)
-diesel_crack                      96.84 (2026-10-27)  ->         70.47 (2026-11-24)   -26.37 USD/Barrel  (-27.2 % von 96.84)
+us_rendite_10j                     4.91 (2026-11-02)  ->          5.06 (2026-12-01)   +0.15 Prozentpunkte
+kbe_drawdown_pct                   -7.1 (2026-11-03)  ->          -7.3 (2026-12-02)   -0.2 Prozentpunkte
+kre_drawdown_pct                   -6.5 (2026-11-03)  ->          -7.7 (2026-12-02)   -1.2 Prozentpunkte
+arcc_drawdown_pct                  -5.8 (2026-11-03)  ->          -3.8 (2026-12-02)   +2 Prozentpunkte
+bizd_drawdown_pct                  -8.4 (2026-11-03)  ->          -7.6 (2026-12-02)   +0.8 Prozentpunkte
+vix                               19.18 (2026-11-04)  ->         18.38 (2026-12-02)   -0.8 Punkte  (-4.2 % von 19.18)
+vix_vix3m_ratio                  0.9793 (2026-11-03)  ->        0.9077 (2026-12-02)   -0.0716   (-7.3 % von 0.9793)
+rsp_spy_ratio                    0.2907 (ohne Datum)  ->        0.2972 (2026-12-02)   +0.0065   (+2.2 % von 0.2907)
+brent_spot                        123.1 (2026-10-27)  ->         98.28 (2026-12-01)   -24.82 USD/Barrel  (-20.2 % von 123.1)
+brent_termin                     103.86 (2026-11-04)  ->          93.0 (2026-12-02)   -10.86 USD/Barrel  (-10.5 % von 103.86)
+diesel_crack                      96.84 (2026-10-27)  ->         70.23 (2026-12-01)   -26.61 USD/Barrel  (-27.5 % von 96.84)
 initial_claims                   194000 (2026-10-24)  ->        189000 (2026-11-21)   -5000 Antraege  (-2.6 % von 194000)
 dollar_index                   121.6656 (2026-10-30)  ->      123.9881 (2026-11-27)   +2.3225 Indexpunkte  (+1.9 % von 121.6656)
-rohoel_lager_usa                 410625 (2026-10-23)  ->        418906 (2026-11-20)   +8281 Tausend Barrel  (+2.0 % von 410625)
+rohoel_lager_usa                 410625 (2026-10-23)  ->        422194 (2026-11-27)   +11569 Tausend Barrel  (+2.8 % von 410625)
 
-16 von 19 Groessen vergleichbar.
-Nicht vergleichbar: ig_oas (heute kein Wert); hormus_transit_ais (damals kein Wert); babelmandeb_transit_ais (damals kein Wert)
+17 von 19 Groessen vergleichbar.
+Nicht vergleichbar: hormus_transit_ais (damals kein Wert); babelmandeb_transit_ais (damals kein Wert)
 
 KEINE BEWERTUNG. Diese Datei stellt gegenueber, sie urteilt nicht.

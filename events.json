@@ -1,55 +1,82 @@
 {
-  "erstellt_am": "2026-12-02T14:45:46",
+  "erstellt_am": "2026-12-02T22:45:52",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261202134500",
+  "gkg_stand": "20261202214500",
   "veraltet": false,
-  "anzahl": 6,
+  "anzahl": 9,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -9.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16339005/Zelensky-fury-Trump-Putin-friendship-Russian-strike-kills-six.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "kenya-today.com",
-      "url": "https://kenya-today.com/report-draft-tsc-bill-could-fine-schools-sh1-million-or-jail-them-for-hiring-unregistered-teachers-36784/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "hormuz"
-      ],
-      "domain": "prospect.org",
-      "url": "https://prospect.org/2026/12/02/democrats-cant-get-outflanked-on-iran/"
-    },
-    {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.8,
+      "tonalitaet": -6.5,
       "treffer": [
         "missile"
       ],
-      "domain": "dailyadvance.com",
-      "url": "http://www.dailyadvance.com/news/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato/article_f0199e83-f32b-5d5a-9bcf-63295ac3e67e.html"
+      "domain": "ksl.com",
+      "url": "https://www.ksl.com:443/article/51649296/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.4,
+      "tonalitaet": -4.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "cyprus-mail.com",
-      "url": "https://cyprus-mail.com/2026/12/02/us-treasury-says-its-moves-to-isolate-irans-economy-are-working"
+      "domain": "odt.co.nz",
+      "url": "https://www.odt.co.nz/news/world/germany-embassy-damaged-19-killed-as-russian-drones-pound-ukraine-w2ominx7"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "arabnews.com",
+      "url": "https://www.arabnews.com/middle-east/houthis-are-attacking-all-of-us-us-envoy-tells-un-demands-iran-be-held-accountable-3014993"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "keysnews.com",
+      "url": "https://www.keysnews.com/news/national/drone-wingman-fires-missile-from-internal-weapons-bay-for-first-time/article_79f37545-5a46-5fd1-b95f-936d71212bd3.html"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -4.0,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "scoop.co.nz",
+      "url": "https://www.scoop.co.nz/stories/HL2612/S00009/letter-from-europe-data-is-a-flow-problem-from-cambridge-flues-to-dresdens-silent-silicon.htm"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "scoop.co.nz",
+      "url": "https://www.scoop.co.nz/stories/BU2612/S00049/cyber-attacks-are-on-the-rise-in-nz-heres-how-households-and-businesses-can-limit-the-impact.htm"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "antiwar.com",
+      "url": "https://news.antiwar.com/2026/12/02/ansar-allah-says-it-shot-down-israeli-spy-drone-over-north-yemens-saada-province/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "royaldutchshellplc.com",
+      "url": "https://royaldutchshellplc.com/2026/12/02/the-shell-leaks-files-2-december-2026/"
     },
     {
       "kategorie": "Policy",
@@ -57,8 +84,8 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "suntimes.com",
-      "url": "https://chicago.suntimes.com/live/broadview-six-andrew-boutros-april-perry-sheri-mecklenburg"
+      "domain": "news4jax.com",
+      "url": "https://www.news4jax.com/business/2026/12/02/eu-naval-force-boards-vessel-in-the-indian-ocean-tightening-the-net-around-russian-shadow-fleet/"
     }
   ],
   "gkg_alter_stunden": 0.0
