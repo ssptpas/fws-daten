@@ -1,94 +1,20 @@
 {
-  "erstellt_am": "2026-12-03T14:45:50",
+  "erstellt_am": "2026-12-03T22:45:37",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261203133000",
+  "gkg_stand": "20261203214500",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 1,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.6,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -10.0,
       "treffer": [
-        "mandeb",
-        "red sea"
+        "invasion"
       ],
-      "domain": "naharnet.com",
-      "url": "https://www.naharnet.com:443/stories/en/324183-saudi-agency-says-4-injured-by-debris-from-downed-houthi-missile"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -6.0,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "aol.com",
-      "url": "https://www.aol.com/articles/spain-portugal-eye-quantum-proof-120343000.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "naharnet.com",
-      "url": "https://mobile.naharnet.com/stories/en/324165-oil-is-still-flowing-from-the-mideast-but-the-situation-is-fragile"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "foreignpolicy.com",
-      "url": "https://foreignpolicy.com/2026/12/02/senegal-political-deadlock-imf-negotiations-debt-faye-sonko/?tpcc=recirc_trending062921"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "panorama.am",
-      "url": "https://www.panorama.am/en/news/2026/12/03/Pashinyan-constitution/3174840"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "theepochtimes.com",
-      "url": "https://www.theepochtimes.com/china/us-ambassador-warns-american-businesses-of-rising-risks-under-chinas-new-regulations-6132238"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "thejournal.ie",
-      "url": "https://www.thejournal.ie/new-rental-report-7246547-Dec2026/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "connexionfrance.com",
-      "url": "https://www.connexionfrance.com/money/french-bank-bred-suspends-online-banking-services-following-cyberattack/833418"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "naharnet.com",
-      "url": "https://mobile.naharnet.com/stories/en/324167-china-pushes-back-after-us-warns-of-growing-risks-for-american-firms"
+      "domain": "iheart.com",
+      "url": "https://veropatriot.iheart.com/featured/florida-news/content/2026-12-03-watch-couple-ambushed-beaten-during-violent-cooper-city-home-invasion/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261203133000; erfolglos: 20261203134500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
