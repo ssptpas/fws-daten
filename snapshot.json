@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-03T09:45:02",
+  "erstellt_am": "2026-12-03T14:45:01",
   "reihen": {
     "HY_OAS": {
       "wert": "3.51",
@@ -12,7 +12,7 @@
       "quelle": "FRED"
     },
     "VIX": {
-      "wert": "18.8",
+      "wert": "20.92",
       "beobachtungsdatum": "2026-12-03",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
@@ -27,8 +27,8 @@
       "quelle": "FRED"
     },
     "SOFR": {
-      "wert": "4.02",
-      "beobachtungsdatum": "2026-12-01",
+      "wert": "3.99",
+      "beobachtungsdatum": "2026-12-02",
       "quelle": "FRED"
     },
     "IORB": {
@@ -168,7 +168,7 @@
     },
     "ECB_Einlagesatz": {
       "wert": "2.5",
-      "beobachtungsdatum": "2026-12-02",
+      "beobachtungsdatum": "2026-12-03",
       "quelle": "FRED"
     },
     "Initial_Claims_Historie": {
@@ -289,7 +289,7 @@
       "werte": [
         {
           "datum": "2026-12-03",
-          "wert": 18.8
+          "wert": 20.92
         },
         {
           "datum": "2026-12-02",
@@ -412,6 +412,10 @@
     "SOFR_minus_IORB_Historie": {
       "werte": [
         {
+          "datum": "2026-12-02",
+          "wert": 9.0
+        },
+        {
           "datum": "2026-12-01",
           "wert": 12.0
         },
@@ -426,10 +430,6 @@
         {
           "datum": "2026-11-25",
           "wert": 5.0
-        },
-        {
-          "datum": "2026-11-24",
-          "wert": 4.0
         }
       ],
       "quelle": "FRED (berechnet, letzte 5 gemeinsamen Handelstage)",
@@ -492,17 +492,21 @@
       "hinweis": "KONTEXT, kein Ampel-Kanal (Rueckrechnung 18.10.2026 ohne Nachweis)"
     },
     "SOFR_minus_IORB_bp": {
-      "wert": 12.0,
-      "beobachtungsdatum": "2026-12-01",
+      "wert": 9.0,
+      "beobachtungsdatum": "2026-12-02",
       "quelle": "FRED (berechnet)"
     },
     "EU_Funding_Spread_bp": {
-      "wert": "nicht berechenbar (Wert fehlt oder nicht numerisch)"
+      "wert": -5.6,
+      "markt_datum": "2026-12-02",
+      "leitzins_datum": "2026-12-03",
+      "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
+      "quelle": "FRED/EZB/BoE (berechnet)"
     },
     "UK_Funding_Spread_bp": {
-      "wert": -1.4,
-      "markt_datum": "2026-11-30",
-      "leitzins_datum": "2026-12-01",
+      "wert": -1.5,
+      "markt_datum": "2026-12-01",
+      "leitzins_datum": "2026-12-02",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
     },
@@ -538,28 +542,28 @@
   },
   "reihen_international": {
     "DE_Rendite_10J": {
-      "wert": "3.38",
-      "beobachtungsdatum": "2026-12-02",
+      "wert": "3.32",
+      "beobachtungsdatum": "2026-12-03",
       "quelle": "SDMX (BBSIS)"
     },
     "EU_STR": {
-      "wert": "nicht verfügbar",
-      "quelle": "SDMX",
-      "fehler": "HTTP Error 503: Service Temporarily Unavailable"
+      "wert": "2.444",
+      "beobachtungsdatum": "2026-12-02",
+      "quelle": "SDMX (EST)"
     },
     "UK_SONIA": {
-      "wert": "3.9855",
-      "beobachtungsdatum": "2026-11-30",
+      "wert": "3.9854",
+      "beobachtungsdatum": "2026-12-01",
       "quelle": "Bank of England IADB"
     },
     "UK_Rendite_10J": {
-      "wert": "5.1686",
-      "beobachtungsdatum": "2026-11-30",
+      "wert": "5.2446",
+      "beobachtungsdatum": "2026-12-01",
       "quelle": "Bank of England IADB"
     },
     "UK_Bank_Rate": {
       "wert": "4",
-      "beobachtungsdatum": "2026-12-01",
+      "beobachtungsdatum": "2026-12-02",
       "quelle": "Bank of England IADB"
     },
     "Japan_Tagesgeldsatz": {
@@ -595,12 +599,12 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 91.96,
+      "wert": 90.56,
       "beobachtungsdatum": "2026-12-03",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 86.51,
+      "wert": 84.84,
       "beobachtungsdatum": "2026-12-03",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },

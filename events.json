@@ -1,120 +1,94 @@
 {
-  "erstellt_am": "2026-12-03T09:45:32",
+  "erstellt_am": "2026-12-03T14:45:50",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261203084500",
+  "gkg_stand": "20261203133000",
   "veraltet": false,
-  "anzahl": 12,
+  "anzahl": 9,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -10.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "webindia123.com",
-      "url": "https://news.webindia123.com/news/Articles/World/20261203/4527748.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -10.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "iraqsun.com",
-      "url": "http://www.iraqsun.com/news/279480995/enemy-aggression-will-be-met-with-immediate-and-extensive-response-iranian-army-warns-us"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -7.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "iraqsun.com",
-      "url": "http://www.iraqsun.com/news/279480684/us-treasury-chief-scott-bessent-hails-op-economic-outcast-as-unequivocal-success-on-100th-day"
-    },
-    {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.2,
+      "tonalitaet": -6.6,
       "treffer": [
         "mandeb",
         "red sea"
       ],
-      "domain": "iranherald.com",
-      "url": "http://www.iranherald.com/news/279480554/saudi-arabia-seeks-un-terrorist-designation-for-houthis-russia-warns-move-could-undermine-peace-efforts"
+      "domain": "naharnet.com",
+      "url": "https://www.naharnet.com:443/stories/en/324183-saudi-agency-says-4-injured-by-debris-from-downed-houthi-missile"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -6.0,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/spain-portugal-eye-quantum-proof-120343000.html"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.8,
+      "tonalitaet": -5.4,
       "treffer": [
         "red sea"
       ],
-      "domain": "webindia123.com",
-      "url": "https://news.webindia123.com/news/Articles/World/20261203/4527760.html"
+      "domain": "naharnet.com",
+      "url": "https://mobile.naharnet.com/stories/en/324165-oil-is-still-flowing-from-the-mideast-but-the-situation-is-fragile"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.9,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.5,
       "treffer": [
-        "missile"
+        "red sea"
       ],
-      "domain": "dailypakistan.com.pk",
-      "url": "https://en.dailypakistan.com.pk/03-Dec-2026/riyadh-tower-hit-by-falling-missile-debris-as-houthi-attacks-injure-four-in-saudi-capital"
+      "domain": "foreignpolicy.com",
+      "url": "https://foreignpolicy.com/2026/12/02/senegal-political-deadlock-imf-negotiations-debt-faye-sonko/?tpcc=recirc_trending062921"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.4,
+      "tonalitaet": -4.1,
       "treffer": [
         "sanctions"
       ],
-      "domain": "dailypakistan.com.pk",
-      "url": "https://en.dailypakistan.com.pk/03-Dec-2026/us-moves-to-restrict-ubls-uae-banking-operations-over-alleged-iran-related-transactions"
+      "domain": "panorama.am",
+      "url": "https://www.panorama.am/en/news/2026/12/03/Pashinyan-constitution/3174840"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "theepochtimes.com",
+      "url": "https://www.theepochtimes.com/china/us-ambassador-warns-american-businesses-of-rising-risks-under-chinas-new-regulations-6132238"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "thejournal.ie",
+      "url": "https://www.thejournal.ie/new-rental-report-7246547-Dec2026/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -4.2,
+      "tonalitaet": -3.1,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "hurriyetdailynews.com",
-      "url": "https://www.hurriyetdailynews.com/french-bank-hit-by-cyberattack-230103"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.5,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "dailyk2.com",
-      "url": "https://dailyk2.com/us-treasury-moves-to-restrict-ubls-uae-branches-over-alleged-iran-sanctions-violations/"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.2,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "russiaherald.com",
-      "url": "http://www.russiaherald.com/news/279480365/us-treasury-moves-to-block-uae-branches-of-pakistan-united-bank-limited-over-iran-transactions"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.2,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "utahindependent.com",
-      "url": "http://www.utahindependent.com/news/279480365/us-treasury-moves-to-block-uae-branches-of-pakistan-united-bank-limited-over-iran-transactions"
+      "domain": "connexionfrance.com",
+      "url": "https://www.connexionfrance.com/money/french-bank-bred-suspends-online-banking-services-following-cyberattack/833418"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.2,
+      "tonalitaet": -3.1,
       "treffer": [
         "sanctions"
       ],
-      "domain": "nippon.com",
-      "url": "https://www.nippon.com/en/articles/-/58339"
+      "domain": "naharnet.com",
+      "url": "https://mobile.naharnet.com/stories/en/324167-china-pushes-back-after-us-warns-of-growing-risks-for-american-firms"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261203133000; erfolglos: 20261203134500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
