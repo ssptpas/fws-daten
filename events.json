@@ -1,91 +1,119 @@
 {
-  "erstellt_am": "2026-12-02T22:45:52",
+  "erstellt_am": "2026-12-03T09:45:32",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261202214500",
+  "gkg_stand": "20261203084500",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 12,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.5,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "ksl.com",
-      "url": "https://www.ksl.com:443/article/51649296/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
-    },
-    {
       "kategorie": "Policy",
-      "tonalitaet": -4.6,
+      "tonalitaet": -10.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "odt.co.nz",
-      "url": "https://www.odt.co.nz/news/world/germany-embassy-damaged-19-killed-as-russian-drones-pound-ukraine-w2ominx7"
+      "domain": "webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20261203/4527748.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -10.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "iraqsun.com",
+      "url": "http://www.iraqsun.com/news/279480995/enemy-aggression-will-be-met-with-immediate-and-extensive-response-iranian-army-warns-us"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "iraqsun.com",
+      "url": "http://www.iraqsun.com/news/279480684/us-treasury-chief-scott-bessent-hails-op-economic-outcast-as-unequivocal-success-on-100th-day"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.5,
+      "tonalitaet": -7.2,
+      "treffer": [
+        "mandeb",
+        "red sea"
+      ],
+      "domain": "iranherald.com",
+      "url": "http://www.iranherald.com/news/279480554/saudi-arabia-seeks-un-terrorist-designation-for-houthis-russia-warns-move-could-undermine-peace-efforts"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.8,
       "treffer": [
         "red sea"
       ],
-      "domain": "arabnews.com",
-      "url": "https://www.arabnews.com/middle-east/houthis-are-attacking-all-of-us-us-envoy-tells-un-demands-iran-be-held-accountable-3014993"
+      "domain": "webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20261203/4527760.html"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.3,
+      "tonalitaet": -5.9,
       "treffer": [
         "missile"
       ],
-      "domain": "keysnews.com",
-      "url": "https://www.keysnews.com/news/national/drone-wingman-fires-missile-from-internal-weapons-bay-for-first-time/article_79f37545-5a46-5fd1-b95f-936d71212bd3.html"
+      "domain": "dailypakistan.com.pk",
+      "url": "https://en.dailypakistan.com.pk/03-Dec-2026/riyadh-tower-hit-by-falling-missile-debris-as-houthi-attacks-injure-four-in-saudi-capital"
     },
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -4.0,
+      "kategorie": "Policy",
+      "tonalitaet": -5.4,
       "treffer": [
-        "central bank"
+        "sanctions"
       ],
-      "domain": "scoop.co.nz",
-      "url": "https://www.scoop.co.nz/stories/HL2612/S00009/letter-from-europe-data-is-a-flow-problem-from-cambridge-flues-to-dresdens-silent-silicon.htm"
+      "domain": "dailypakistan.com.pk",
+      "url": "https://en.dailypakistan.com.pk/03-Dec-2026/us-moves-to-restrict-ubls-uae-banking-operations-over-alleged-iran-related-transactions"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.6,
+      "tonalitaet": -4.2,
       "treffer": [
-        "cyber attack"
+        "cyberattack"
       ],
-      "domain": "scoop.co.nz",
-      "url": "https://www.scoop.co.nz/stories/BU2612/S00049/cyber-attacks-are-on-the-rise-in-nz-heres-how-households-and-businesses-can-limit-the-impact.htm"
+      "domain": "hurriyetdailynews.com",
+      "url": "https://www.hurriyetdailynews.com/french-bank-hit-by-cyberattack-230103"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.6,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.5,
       "treffer": [
-        "red sea"
+        "central bank"
       ],
-      "domain": "antiwar.com",
-      "url": "https://news.antiwar.com/2026/12/02/ansar-allah-says-it-shot-down-israeli-spy-drone-over-north-yemens-saada-province/"
+      "domain": "dailyk2.com",
+      "url": "https://dailyk2.com/us-treasury-moves-to-restrict-ubls-uae-branches-over-alleged-iran-sanctions-violations/"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.3,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.2,
       "treffer": [
-        "tanker"
+        "central bank"
       ],
-      "domain": "royaldutchshellplc.com",
-      "url": "https://royaldutchshellplc.com/2026/12/02/the-shell-leaks-files-2-december-2026/"
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279480365/us-treasury-moves-to-block-uae-branches-of-pakistan-united-bank-limited-over-iran-transactions"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.2,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "utahindependent.com",
+      "url": "http://www.utahindependent.com/news/279480365/us-treasury-moves-to-block-uae-branches-of-pakistan-united-bank-limited-over-iran-transactions"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.1,
+      "tonalitaet": -3.2,
       "treffer": [
         "sanctions"
       ],
-      "domain": "news4jax.com",
-      "url": "https://www.news4jax.com/business/2026/12/02/eu-naval-force-boards-vessel-in-the-indian-ocean-tightening-the-net-around-russian-shadow-fleet/"
+      "domain": "nippon.com",
+      "url": "https://www.nippon.com/en/articles/-/58339"
     }
   ],
   "gkg_alter_stunden": 0.0
