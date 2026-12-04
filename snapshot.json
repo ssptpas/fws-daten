@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-04T09:45:01",
+  "erstellt_am": "2026-12-04T14:45:02",
   "reihen": {
     "HY_OAS": {
       "wert": "3.48",
@@ -7,12 +7,12 @@
       "quelle": "FRED"
     },
     "IG_OAS": {
-      "wert": "nicht verfügbar",
-      "quelle": "FRED",
-      "fehler": "HTTP Error 500: Internal Server Error"
+      "wert": "0.94",
+      "beobachtungsdatum": "2026-12-02",
+      "quelle": "FRED"
     },
     "VIX": {
-      "wert": "21.38",
+      "wert": "19.92",
       "beobachtungsdatum": "2026-12-04",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
@@ -27,8 +27,8 @@
       "quelle": "FRED"
     },
     "SOFR": {
-      "wert": "3.99",
-      "beobachtungsdatum": "2026-12-02",
+      "wert": "3.93",
+      "beobachtungsdatum": "2026-12-03",
       "quelle": "FRED"
     },
     "IORB": {
@@ -57,9 +57,9 @@
       "quelle": "FRED"
     },
     "US_Rendite_10J": {
-      "wert": "5.07",
-      "beobachtungsdatum": "2026-12-02",
-      "quelle": "FRED"
+      "wert": "nicht verfügbar",
+      "quelle": "FRED",
+      "fehler": "HTTP Error 500: Internal Server Error"
     },
     "Inflationserwartung_5J5J": {
       "wert": "2.11",
@@ -168,7 +168,7 @@
     },
     "ECB_Einlagesatz": {
       "wert": "2.5",
-      "beobachtungsdatum": "2026-12-03",
+      "beobachtungsdatum": "2026-12-04",
       "quelle": "FRED"
     },
     "Initial_Claims_Historie": {
@@ -240,48 +240,7 @@
       "hinweis": "fuer die Zwei-Wochen-Regel (+3%): aktuellsten Wert gegen den Wert von vor ca. 10 Handelstagen vergleichen"
     },
     "US_Rendite_10J_Historie": {
-      "werte": [
-        {
-          "datum": "2026-12-02",
-          "wert": 5.07
-        },
-        {
-          "datum": "2026-12-01",
-          "wert": 5.06
-        },
-        {
-          "datum": "2026-11-30",
-          "wert": 4.93
-        },
-        {
-          "datum": "2026-11-27",
-          "wert": 4.94
-        },
-        {
-          "datum": "2026-11-25",
-          "wert": 4.85
-        },
-        {
-          "datum": "2026-11-24",
-          "wert": 4.91
-        },
-        {
-          "datum": "2026-11-23",
-          "wert": 4.92
-        },
-        {
-          "datum": "2026-11-20",
-          "wert": 4.92
-        },
-        {
-          "datum": "2026-11-19",
-          "wert": 5.04
-        },
-        {
-          "datum": "2026-11-18",
-          "wert": 5.07
-        }
-      ],
+      "werte": [],
       "quelle": "FRED (letzte ca. 2 Wochen Handelstage)",
       "hinweis": "gleiches Fenster wie Dollar_Index_Historie, damit beide Seiten vergleichbar sind: Dollar faellt UND Rendite steigt gleichzeitig = sicherer Hafen versagt (noch KEINE Regel, Schwellen erst nach Backtest -- bis dahin nur Kontext)"
     },
@@ -289,7 +248,7 @@
       "werte": [
         {
           "datum": "2026-12-04",
-          "wert": 21.38
+          "wert": 19.92
         },
         {
           "datum": "2026-12-03",
@@ -350,7 +309,32 @@
       "hinweis": "fuer die Trend-Alternative '+75 bp in 5 Handelstagen' (bislang nur konzipiert, siehe Spezifikation 4.3)"
     },
     "IG_OAS_Historie": {
-      "werte": [],
+      "werte": [
+        {
+          "datum": "2026-12-02",
+          "wert": 0.94
+        },
+        {
+          "datum": "2026-12-01",
+          "wert": 0.95
+        },
+        {
+          "datum": "2026-11-30",
+          "wert": 0.96
+        },
+        {
+          "datum": "2026-11-27",
+          "wert": 0.97
+        },
+        {
+          "datum": "2026-11-26",
+          "wert": 0.99
+        },
+        {
+          "datum": "2026-11-25",
+          "wert": 0.99
+        }
+      ],
       "quelle": "FRED (letzte ca. 6 Handelstage)",
       "hinweis": "fuer die Trend-Alternative '+40 bp in 5 Handelstagen' (bislang nur konzipiert, siehe Spezifikation 4.3)"
     },
@@ -387,6 +371,10 @@
     "SOFR_minus_IORB_Historie": {
       "werte": [
         {
+          "datum": "2026-12-03",
+          "wert": 3.0
+        },
+        {
           "datum": "2026-12-02",
           "wert": 9.0
         },
@@ -401,10 +389,6 @@
         {
           "datum": "2026-11-27",
           "wert": 8.0
-        },
-        {
-          "datum": "2026-11-25",
-          "wert": 5.0
         }
       ],
       "quelle": "FRED (berechnet, letzte 5 gemeinsamen Handelstage)",
@@ -467,21 +451,21 @@
       "hinweis": "KONTEXT, kein Ampel-Kanal (Rueckrechnung 18.10.2026 ohne Nachweis)"
     },
     "SOFR_minus_IORB_bp": {
-      "wert": 9.0,
-      "beobachtungsdatum": "2026-12-02",
+      "wert": 3.0,
+      "beobachtungsdatum": "2026-12-03",
       "quelle": "FRED (berechnet)"
     },
     "EU_Funding_Spread_bp": {
       "wert": -5.5,
       "markt_datum": "2026-12-03",
-      "leitzins_datum": "2026-12-03",
+      "leitzins_datum": "2026-12-04",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
     },
     "UK_Funding_Spread_bp": {
-      "wert": -1.5,
-      "markt_datum": "2026-12-01",
-      "leitzins_datum": "2026-12-02",
+      "wert": -1.4,
+      "markt_datum": "2026-12-02",
+      "leitzins_datum": "2026-12-03",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
     },
@@ -517,8 +501,8 @@
   },
   "reihen_international": {
     "DE_Rendite_10J": {
-      "wert": "3.32",
-      "beobachtungsdatum": "2026-12-03",
+      "wert": "3.29",
+      "beobachtungsdatum": "2026-12-04",
       "quelle": "SDMX (BBSIS)"
     },
     "EU_STR": {
@@ -527,18 +511,18 @@
       "quelle": "SDMX (EST)"
     },
     "UK_SONIA": {
-      "wert": "3.9854",
-      "beobachtungsdatum": "2026-12-01",
+      "wert": "3.9859",
+      "beobachtungsdatum": "2026-12-02",
       "quelle": "Bank of England IADB"
     },
     "UK_Rendite_10J": {
-      "wert": "5.2446",
-      "beobachtungsdatum": "2026-12-01",
+      "wert": "5.2299",
+      "beobachtungsdatum": "2026-12-02",
       "quelle": "Bank of England IADB"
     },
     "UK_Bank_Rate": {
       "wert": "4",
-      "beobachtungsdatum": "2026-12-02",
+      "beobachtungsdatum": "2026-12-03",
       "quelle": "Bank of England IADB"
     },
     "Japan_Tagesgeldsatz": {
@@ -574,12 +558,12 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 91.49,
+      "wert": 87.98,
       "beobachtungsdatum": "2026-12-04",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 83.22,
+      "wert": 82.33,
       "beobachtungsdatum": "2026-12-04",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },

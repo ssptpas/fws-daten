@@ -1,55 +1,46 @@
 {
-  "erstellt_am": "2026-12-04T09:45:50",
+  "erstellt_am": "2026-12-04T14:45:42",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261204084500",
+  "gkg_stand": "20261204134500",
   "veraltet": false,
-  "anzahl": 5,
+  "anzahl": 4,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.2,
+      "tonalitaet": -6.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "tmz.com",
-      "url": "https://www.tmz.com/2026/12/04/slash-ex-wife-perla-ferrar-wants-to-see-guns-n-roses-money/"
+      "domain": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/vatican-commission-abuse-religious-orders-church-law-1836710"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.8,
+      "kategorie": "Policy",
+      "tonalitaet": -4.9,
       "treffer": [
-        "hormuz"
+        "sanctions"
       ],
-      "domain": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html"
+      "domain": "thisiswiltshire.co.uk",
+      "url": "https://www.thisiswiltshire.co.uk/news/national/26788459.fake-burnham-phone-call-move-shows-russia-desperate-miliband-claims/"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -5.3,
+      "kategorie": "Policy",
+      "tonalitaet": -3.7,
       "treffer": [
-        "cyberattack"
+        "sanctions"
       ],
-      "domain": "smh.com.au",
-      "url": "https://www.smh.com.au/national/monash-ivf-confirms-patient-data-was-stolen-by-hackers-in-cyberattack-20261204-p61jzt.html"
+      "domain": "jpost.com",
+      "url": "http://www.jpost.com/middle-east/article-917120"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "cedarnews.net",
-      "url": "https://cedarnews.net/newstasks/1234238/doordash-ai-assisted-cyberattack-says-exposed-user/"
-    },
-    {
-      "kategorie": "Breite",
+      "kategorie": "Policy",
       "tonalitaet": -3.6,
       "treffer": [
-        "cyberattack"
+        "tariffs"
       ],
-      "domain": "bizcommunity.com",
-      "url": "https://www.bizcommunity.com/article/d6-rejects-ransom-demand-after-cyberattack-306158a"
+      "domain": "panorama.am",
+      "url": "https://www.panorama.am/en/news/2026/12/04/ENA-tariffs/3174926"
     }
   ],
   "gkg_alter_stunden": 0.0
