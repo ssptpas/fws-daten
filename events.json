@@ -1,19 +1,55 @@
 {
-  "erstellt_am": "2026-12-03T22:45:37",
+  "erstellt_am": "2026-12-04T09:45:50",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261203214500",
+  "gkg_stand": "20261204084500",
   "veraltet": false,
-  "anzahl": 1,
+  "anzahl": 5,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -10.0,
+      "kategorie": "Policy",
+      "tonalitaet": -6.2,
       "treffer": [
-        "invasion"
+        "sanctions"
       ],
-      "domain": "iheart.com",
-      "url": "https://veropatriot.iheart.com/featured/florida-news/content/2026-12-03-watch-couple-ambushed-beaten-during-violent-cooper-city-home-invasion/"
+      "domain": "tmz.com",
+      "url": "https://www.tmz.com/2026/12/04/slash-ex-wife-perla-ferrar-wants-to-see-guns-n-roses-money/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.8,
+      "treffer": [
+        "hormuz"
+      ],
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "smh.com.au",
+      "url": "https://www.smh.com.au/national/monash-ivf-confirms-patient-data-was-stolen-by-hackers-in-cyberattack-20261204-p61jzt.html"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "cedarnews.net",
+      "url": "https://cedarnews.net/newstasks/1234238/doordash-ai-assisted-cyberattack-says-exposed-user/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "bizcommunity.com",
+      "url": "https://www.bizcommunity.com/article/d6-rejects-ransom-demand-after-cyberattack-306158a"
     }
   ],
   "gkg_alter_stunden": 0.0

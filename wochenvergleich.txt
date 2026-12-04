@@ -1,29 +1,27 @@
 Wochenvergleich der Kennzahlen -- auf dem Pi gerechnet, nicht geschaetzt.
-Erzeugt: 2026-12-03T22:45:01
-Vergleich: Lauf vom 2026-11-05T15:00:00 gegen Lauf vom 2026-12-03T22:45:01, tatsaechlicher Abstand 28 Tage
+Erzeugt: 2026-12-04T09:45:01
+Vergleich: Lauf vom 2026-11-06T09:45:01 gegen Lauf vom 2026-12-04T09:45:01, tatsaechlicher Abstand 28 Tage
 Angefragt waren 28 Tage; genommen wurde der naechstgelegene vorhandene Lauf.
 Die Daten in Klammern sind BEOBACHTUNGSDATEN der Werte, nicht die Laufzeitpunkte.
 
-hy_oas                              3.4 (2026-11-03)  ->          3.48 (2026-12-02)   +0.08 Prozentpunkte
-ig_oas                             0.93 (2026-11-03)  ->          0.94 (2026-12-02)   +0.01 Prozentpunkte
+hy_oas                             3.32 (2026-11-04)  ->          3.48 (2026-12-02)   +0.16 Prozentpunkte
 sofr_iorb_bp                        4.0 (2026-11-04)  ->           9.0 (2026-12-02)   +5 bp
-us_rendite_10j                     4.95 (2026-11-03)  ->          5.07 (2026-12-02)   +0.12 Prozentpunkte
-kbe_drawdown_pct                   -5.4 (2026-11-04)  ->          -9.2 (2026-12-03)   -3.8 Prozentpunkte
-kre_drawdown_pct                   -4.9 (2026-11-04)  ->          -9.6 (2026-12-03)   -4.7 Prozentpunkte
-arcc_drawdown_pct                  -3.6 (2026-11-04)  ->          -3.4 (2026-12-03)   +0.2 Prozentpunkte
-bizd_drawdown_pct                  -6.5 (2026-11-04)  ->          -7.4 (2026-12-03)   -0.9 Prozentpunkte
-vix                               16.75 (2026-11-05)  ->         18.46 (2026-12-03)   +1.71 Punkte  (+10.2 % von 16.75)
-vix_vix3m_ratio                  0.8835 (2026-11-04)  ->        0.9089 (2026-12-03)   +0.0254   (+2.9 % von 0.8835)
-rsp_spy_ratio                    0.2912 (ohne Datum)  ->        0.2975 (2026-12-03)   +0.0063   (+2.2 % von 0.2912)
+us_rendite_10j                      4.9 (2026-11-04)  ->          5.07 (2026-12-02)   +0.17 Prozentpunkte
+kbe_drawdown_pct                   -7.6 (2026-11-05)  ->          -9.2 (2026-12-03)   -1.6 Prozentpunkte
+kre_drawdown_pct                   -7.2 (2026-11-05)  ->          -9.6 (2026-12-03)   -2.4 Prozentpunkte
+arcc_drawdown_pct                  -4.2 (2026-11-05)  ->          -3.4 (2026-12-03)   +0.8 Prozentpunkte
+bizd_drawdown_pct                  -7.2 (2026-11-05)  ->          -7.4 (2026-12-03)   -0.2 Prozentpunkte
+vix                               27.43 (2026-11-06)  ->         21.38 (2026-12-04)   -6.05 Punkte  (-22.1 % von 27.43)
+vix_vix3m_ratio                  1.1029 (2026-11-05)  ->        0.9089 (2026-12-03)   -0.194   (-17.6 % von 1.1029)
+rsp_spy_ratio                    0.2959 (ohne Datum)  ->        0.2975 (2026-12-03)   +0.0016   (+0.5 % von 0.2959)
 brent_spot                       107.03 (2026-11-03)  ->         98.28 (2026-12-01)   -8.75 USD/Barrel  (-8.2 % von 107.03)
-brent_termin                      96.57 (2026-11-05)  ->         90.09 (2026-12-03)   -6.48 USD/Barrel  (-6.7 % von 96.57)
+brent_termin                      97.75 (2026-11-06)  ->         91.49 (2026-12-04)   -6.26 USD/Barrel  (-6.4 % von 97.75)
 diesel_crack                      90.41 (2026-11-03)  ->         70.23 (2026-12-01)   -20.18 USD/Barrel  (-22.3 % von 90.41)
 initial_claims                   189000 (2026-10-31)  ->        181000 (2026-11-28)   -8000 Antraege  (-4.2 % von 189000)
-hormus_transit_ais                    2 (2026-10-25)  ->             3 (2026-11-29)   +1 Schiffe/Tag (AIS-sichtbar)  (+50.0 % von 2)
-babelmandeb_transit_ais              36 (2026-10-25)  ->            23 (2026-11-29)   -13 Schiffe/Tag (AIS-sichtbar)  (-36.1 % von 36)
 dollar_index                   121.6656 (2026-10-30)  ->      123.9881 (2026-11-27)   +2.3225 Indexpunkte  (+1.9 % von 121.6656)
 rohoel_lager_usa                 409760 (2026-10-30)  ->        422194 (2026-11-27)   +12434 Tausend Barrel  (+3.0 % von 409760)
 
-19 von 19 Groessen vergleichbar.
+16 von 19 Groessen vergleichbar.
+Nicht vergleichbar: ig_oas (heute kein Wert); hormus_transit_ais (damals kein Wert); babelmandeb_transit_ais (damals kein Wert)
 
 KEINE BEWERTUNG. Diese Datei stellt gegenueber, sie urteilt nicht.
