@@ -1,46 +1,92 @@
 {
-  "erstellt_am": "2026-12-04T14:45:42",
+  "erstellt_am": "2026-12-04T22:45:37",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261204134500",
+  "gkg_stand": "20261204214500",
   "veraltet": false,
-  "anzahl": 4,
+  "anzahl": 9,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -6.7,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -9.6,
       "treffer": [
-        "sanctions"
+        "invasion"
       ],
-      "domain": "ibtimes.co.uk",
-      "url": "https://www.ibtimes.co.uk/vatican-commission-abuse-religious-orders-church-law-1836710"
+      "domain": "cbc.ca",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/halifax-police-investigate-home-invasion-that-leaves-victim-injured-9.7448651"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.9,
+      "tonalitaet": -6.8,
       "treffer": [
         "sanctions"
       ],
-      "domain": "thisiswiltshire.co.uk",
-      "url": "https://www.thisiswiltshire.co.uk/news/national/26788459.fake-burnham-phone-call-move-shows-russia-desperate-miliband-claims/"
+      "domain": "wboc.com",
+      "url": "https://www.wboc.com/news/national/new-mexico-says-2-600-drums-of-radioactive-waste-at-us-lab-pose-a-significant/article_4e43b8fe-b6d3-5a07-b0d3-f3be13ab2171.html"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -6.1,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "opinionnigeria.com",
+      "url": "https://www.opinionnigeria.com/nigerias-cybercrime-law-has-become-a-weapon-against-people-who-ask-questions-it-should-be-scrapped-by-damian-ugwu/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.9,
+      "treffer": [
+        "mandeb"
+      ],
+      "domain": "thenewatlantis.com",
+      "url": "https://www.thenewatlantis.com/publications/the-insect-age-of-warfare"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.7,
+      "tonalitaet": -5.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "jpost.com",
-      "url": "http://www.jpost.com/middle-east/article-917120"
+      "domain": "opinionnigeria.com",
+      "url": "https://www.opinionnigeria.com/the-political-leviathans-how-the-abuse-of-state-power-by-nigerias-political-rulers-threatens-traditional-institutions-citizens-rights-and-democracy-ahead-of-2027-by-daniel-nduka-o/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.6,
+      "tonalitaet": -5.0,
       "treffer": [
-        "tariffs"
+        "sanctions"
       ],
-      "domain": "panorama.am",
-      "url": "https://www.panorama.am/en/news/2026/12/04/ENA-tariffs/3174926"
+      "domain": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "nuclear weapon",
+        "nuclear threat"
+      ],
+      "domain": "dominicanrepublicpost.com",
+      "url": "https://dominicanrepublicpost.com/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "hngnews.com",
+      "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-4-15-p-m-est/article_fbfb914f-233c-53d0-bf40-91c2007e138b.html"
     }
   ],
   "gkg_alter_stunden": 0.0
