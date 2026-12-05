@@ -1,31 +1,96 @@
 {
-  "erstellt_am": "2026-12-05T09:45:33",
+  "erstellt_am": "2026-12-05T14:45:35",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261205081500",
+  "gkg_stand": "20261205131500",
   "veraltet": false,
-  "anzahl": 2,
+  "anzahl": 9,
   "ereignisse": [
     {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -9.4,
+      "treffer": [
+        "missile",
+        "ballistic"
+      ],
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/Russian-Ballistic-Missile-Attack-on-Kyiv-Kills-Two-Injures-at-Least-17-1783686"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -8.0,
+      "treffer": [
+        "missile",
+        "ballistic"
+      ],
+      "domain": "hackneygazette.co.uk",
+      "url": "https://www.hackneygazette.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.7,
+      "treffer": [
+        "invasion"
+      ],
+      "domain": "thepeterboroughexaminer.com",
+      "url": "https://www.thepeterboroughexaminer.com/politics/federal/home-invasions-renew-debate-over-self-defence/article_c4616bcd-c143-59bd-8707-f8d9557036bd.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ncregister.com",
+      "url": "https://www.ncregister.com/news/chabin-church-arson-exposes-israel-failure-to-curb-violence"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "swindonadvertiser.co.uk",
+      "url": "https://www.swindonadvertiser.co.uk/news/national/26791434.streeting-says-poland-right-amid-call-shoot-missiles-ukraine/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "hackneygazette.co.uk",
+      "url": "https://www.hackneygazette.co.uk/news/national/26791434.streeting-says-poland-right-amid-call-shoot-missiles-ukraine/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "stcatharinesstandard.ca",
+      "url": "https://www.stcatharinesstandard.ca/business/activists-demand-aid-transparency-as-israel-restricts-critical-shipments-to-gaza/article_d0a5a643-8325-5108-9821-53e301ed5074.html"
+    },
+    {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.1,
+      "tonalitaet": -4.1,
       "treffer": [
         "hormuz",
         "tanker"
       ],
-      "domain": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/05/782359/irgc-stresses-complete-halt-to-regional-oil-exports-as-tanker-suffers-blast-during-illegal-transfer"
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/world/asia/india/india-confirms-33-crew-safe-after-tanker-attack-near-strait-of-hormuz-1.500772180"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -6.3,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.2,
       "treffer": [
-        "cyberattack"
+        "red sea"
       ],
-      "domain": "mirror.co.uk",
-      "url": "https://www.mirror.co.uk/money/after-dwp-cyberattack-what-your-37946220"
+      "domain": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261205081500; erfolglos: 20261205084500: HTTP Error 404: Not Found | 20261205083000: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261205131500; erfolglos: 20261205134500: HTTP Error 404: Not Found | 20261205133000: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.5
 }
