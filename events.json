@@ -1,93 +1,31 @@
 {
-  "erstellt_am": "2026-12-04T22:45:37",
+  "erstellt_am": "2026-12-05T09:45:33",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261204214500",
+  "gkg_stand": "20261205081500",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 2,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -9.6,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "cbc.ca",
-      "url": "https://www.cbc.ca/news/canada/nova-scotia/halifax-police-investigate-home-invasion-that-leaves-victim-injured-9.7448651"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "wboc.com",
-      "url": "https://www.wboc.com/news/national/new-mexico-says-2-600-drums-of-radioactive-waste-at-us-lab-pose-a-significant/article_4e43b8fe-b6d3-5a07-b0d3-f3be13ab2171.html"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -6.1,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "opinionnigeria.com",
-      "url": "https://www.opinionnigeria.com/nigerias-cybercrime-law-has-become-a-weapon-against-people-who-ask-questions-it-should-be-scrapped-by-damian-ugwu/"
-    },
-    {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.9,
+      "tonalitaet": -8.1,
       "treffer": [
-        "mandeb"
+        "hormuz",
+        "tanker"
       ],
-      "domain": "thenewatlantis.com",
-      "url": "https://www.thenewatlantis.com/publications/the-insect-age-of-warfare"
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/05/782359/irgc-stresses-complete-halt-to-regional-oil-exports-as-tanker-suffers-blast-during-illegal-transfer"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -5.7,
+      "kategorie": "Breite",
+      "tonalitaet": -6.3,
       "treffer": [
-        "sanctions"
+        "cyberattack"
       ],
-      "domain": "opinionnigeria.com",
-      "url": "https://www.opinionnigeria.com/the-political-leviathans-how-the-abuse-of-state-power-by-nigerias-political-rulers-threatens-traditional-institutions-citizens-rights-and-democracy-ahead-of-2027-by-daniel-nduka-o/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "mondoweiss.net",
-      "url": "https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "nuclear weapon",
-        "nuclear threat"
-      ],
-      "domain": "dominicanrepublicpost.com",
-      "url": "https://dominicanrepublicpost.com/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme/"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.9,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "hngnews.com",
-      "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-4-15-p-m-est/article_fbfb914f-233c-53d0-bf40-91c2007e138b.html"
+      "domain": "mirror.co.uk",
+      "url": "https://www.mirror.co.uk/money/after-dwp-cyberattack-what-your-37946220"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261205081500; erfolglos: 20261205084500: HTTP Error 404: Not Found | 20261205083000: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.5
 }
