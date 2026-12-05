@@ -1,96 +1,77 @@
 {
-  "erstellt_am": "2026-12-05T14:45:35",
+  "erstellt_am": "2026-12-05T22:45:37",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261205131500",
+  "gkg_stand": "20261205213000",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 7,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -9.4,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -10.7,
       "treffer": [
-        "missile",
-        "ballistic"
+        "central bank"
       ],
-      "domain": "econotimes.com",
-      "url": "https://econotimes.com/Russian-Ballistic-Missile-Attack-on-Kyiv-Kills-Two-Injures-at-Least-17-1783686"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.0,
-      "treffer": [
-        "missile",
-        "ballistic"
-      ],
-      "domain": "hackneygazette.co.uk",
-      "url": "https://www.hackneygazette.co.uk/news/national/26791517.two-dead-russia-pummels-kyiv-ballistic-missiles/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.7,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "thepeterboroughexaminer.com",
-      "url": "https://www.thepeterboroughexaminer.com/politics/federal/home-invasions-renew-debate-over-self-defence/article_c4616bcd-c143-59bd-8707-f8d9557036bd.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ncregister.com",
-      "url": "https://www.ncregister.com/news/chabin-church-arson-exposes-israel-failure-to-curb-violence"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "swindonadvertiser.co.uk",
-      "url": "https://www.swindonadvertiser.co.uk/news/national/26791434.streeting-says-poland-right-amid-call-shoot-missiles-ukraine/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "hackneygazette.co.uk",
-      "url": "https://www.hackneygazette.co.uk/news/national/26791434.streeting-says-poland-right-amid-call-shoot-missiles-ukraine/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "stcatharinesstandard.ca",
-      "url": "https://www.stcatharinesstandard.ca/business/activists-demand-aid-transparency-as-israel-restricts-critical-shipments-to-gaza/article_d0a5a643-8325-5108-9821-53e301ed5074.html"
+      "domain": "irannewsupdate.com",
+      "url": "https://irannewsupdate.com/news/economy/irans-contradictory-inflation-figures-conceal-a-deepening-economic-crisis/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.1,
+      "tonalitaet": -7.1,
       "treffer": [
         "hormuz",
         "tanker"
       ],
-      "domain": "gulfnews.com",
-      "url": "https://gulfnews.com/world/asia/india/india-confirms-33-crew-safe-after-tanker-attack-near-strait-of-hormuz-1.500772180"
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/geopolitical/five-more-oil-tankers-explode-eastern-strait-hormuz-saturday-irgc"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.2,
+      "tonalitaet": -5.8,
       "treffer": [
-        "red sea"
+        "red sea",
+        "tanker"
       ],
-      "domain": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate"
+      "domain": "goskagit.com",
+      "url": "http://www.goskagit.com/news/nation/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_474813e0-8aac-5df3-81ae-61ad46bd504c.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "invasion"
+      ],
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/political/ukraine-fighting-spills-natos-backyard-wargame-shows-estonia-invasion-would-be-bloodbath"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "arynews.tv",
+      "url": "https://arynews.tv/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "theepochtimes.com",
+      "url": "https://www.theepochtimes.com/opinion/dont-blink-on-chinas-monstrous-crime-pass-this-bill-now-6132613"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261205131500; erfolglos: 20261205134500: HTTP Error 404: Not Found | 20261205133000: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.5
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261205213000; erfolglos: 20261205214500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
