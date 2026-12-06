@@ -1,77 +1,85 @@
 {
-  "erstellt_am": "2026-12-05T22:45:37",
+  "erstellt_am": "2026-12-06T09:45:38",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261205213000",
+  "gkg_stand": "20261206083000",
   "veraltet": false,
-  "anzahl": 7,
+  "anzahl": 8,
   "ereignisse": [
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -10.7,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "irannewsupdate.com",
-      "url": "https://irannewsupdate.com/news/economy/irans-contradictory-inflation-figures-conceal-a-deepening-economic-crisis/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.1,
-      "treffer": [
-        "hormuz",
-        "tanker"
-      ],
-      "domain": "zerohedge.com",
-      "url": "https://www.zerohedge.com/geopolitical/five-more-oil-tankers-explode-eastern-strait-hormuz-saturday-irgc"
-    },
-    {
       "kategorie": "Policy",
-      "tonalitaet": -6.0,
+      "tonalitaet": -9.3,
       "treffer": [
         "sanctions"
       ],
-      "domain": "theyeshivaworld.com",
-      "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html"
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279486398/yemen-govt-claims-8-strikes-on-houthis-in-taiz-accuses-rebels-of-targeting-ambulances"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.8,
+      "tonalitaet": -7.9,
       "treffer": [
-        "red sea",
+        "mandeb",
+        "red sea"
+      ],
+      "domain": "dawn.com",
+      "url": "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -7.2,
+      "treffer": [
         "tanker"
       ],
-      "domain": "goskagit.com",
-      "url": "http://www.goskagit.com/news/nation/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_474813e0-8aac-5df3-81ae-61ad46bd504c.html"
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/cities/others/3-killed-7-injured-as-tanker-rams-into-stationary-bus-in-andhra-s-anakapalli-101796542617685.html"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.4,
+      "tonalitaet": -6.8,
       "treffer": [
-        "invasion"
+        "airstrike"
+      ],
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/world/saudi-airstrikes-reportedly-hit-fuel-storage-facility-in-yemens-sanaa-amid-rising-houthi-tensions"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.2,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-hamas-military-commander-killed-gaza-airstrike"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.2,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-dec-6-2026-1.500772934"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "sanctions"
       ],
       "domain": "zerohedge.com",
-      "url": "https://www.zerohedge.com/political/ukraine-fighting-spills-natos-backyard-wargame-shows-estonia-invasion-would-be-bloodbath"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "arynews.tv",
-      "url": "https://arynews.tv/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "theepochtimes.com",
-      "url": "https://www.theepochtimes.com/opinion/dont-blink-on-chinas-monstrous-crime-pass-this-bill-now-6132613"
+      "url": "https://www.zerohedge.com/markets/pentagon-quietly-tells-contractors-chinese-minerals-are-still-welcome-after-trumps-january"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261205213000; erfolglos: 20261205214500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261206083000; erfolglos: 20261206084500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
