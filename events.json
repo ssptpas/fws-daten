@@ -1,85 +1,96 @@
 {
-  "erstellt_am": "2026-12-06T09:45:38",
+  "erstellt_am": "2026-12-06T14:45:32",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261206083000",
+  "gkg_stand": "20261206133000",
   "veraltet": false,
-  "anzahl": 8,
+  "anzahl": 9,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -9.3,
+      "tonalitaet": -11.8,
       "treffer": [
         "sanctions"
       ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279486398/yemen-govt-claims-8-strikes-on-houthis-in-taiz-accuses-rebels-of-targeting-ambulances"
+      "domain": "ariananews.af",
+      "url": "https://www.ariananews.af/former-pakistani-envoy-urges-islamabad-to-review-afghanistan-policy/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -11.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "islamicinvitationturkey.com",
+      "url": "https://www.islamicinvitationturkey.com/iran-warns-states-aiding-us-sanctions-of-consequences-vows-legal-action/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.9,
+      "tonalitaet": -9.5,
       "treffer": [
-        "mandeb",
-        "red sea"
+        "hormuz",
+        "tanker"
       ],
-      "domain": "dawn.com",
-      "url": "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh"
+      "domain": "islamicinvitationturkey.com",
+      "url": "https://www.islamicinvitationturkey.com/irgc-navy-says-five-oil-tankers-engulfed-in-explosions-and-fires-east-of-strait-of-hormuz/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -9.2,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "asianage.com",
+      "url": "https://www.asianage.com/west-asia/israel-claims-killing-of-senior-hamas-commander-in-gaza-airstrike-2011330"
     },
     {
       "kategorie": "Energie/Chokepoints",
       "tonalitaet": -7.2,
       "treffer": [
-        "tanker"
+        "hormuz"
       ],
-      "domain": "hindustantimes.com",
-      "url": "https://www.hindustantimes.com/cities/others/3-killed-7-injured-as-tanker-rams-into-stationary-bus-in-andhra-s-anakapalli-101796542617685.html"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.8,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/world/saudi-airstrikes-reportedly-hit-fuel-storage-facility-in-yemens-sanaa-amid-rising-houthi-tensions"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.2,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-hamas-military-commander-killed-gaza-airstrike"
+      "domain": "islamicinvitationturkey.com",
+      "url": "https://www.islamicinvitationturkey.com/fm-spokesperson-hormuz-insecurity-direct-result-of-us-israeli-aggression-against-iran/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.2,
+      "tonalitaet": -5.0,
       "treffer": [
+        "mandeb",
         "red sea"
       ],
-      "domain": "gulfnews.com",
-      "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-dec-6-2026-1.500772934"
+      "domain": "bozemandailychronicle.com",
+      "url": "http://www.bozemandailychronicle.com/wire/news/israeli-opposition-leader-races-to-meet-deadline-to-replace-netanyahu-and-other-mideast-news/article_fc8b353e-279a-5286-8bef-6fd4fc1646d5.html"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
+      "kategorie": "Breite",
+      "tonalitaet": -4.2,
       "treffer": [
-        "sanctions"
+        "cyber attack"
       ],
-      "domain": "theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
+      "domain": "americanthinker.com",
+      "url": "https://www.americanthinker.com/blog/2026/12/cyber-attacks-are-not-just-for-big-corporations/"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -3.9,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.8,
       "treffer": [
-        "sanctions"
+        "tanker"
       ],
-      "domain": "zerohedge.com",
-      "url": "https://www.zerohedge.com/markets/pentagon-quietly-tells-contractors-chinese-minerals-are-still-welcome-after-trumps-january"
+      "domain": "cedarnews.net",
+      "url": "https://cedarnews.net/newstasks/1244487/iran-tanker-catches-says-fire-hitting-mine/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.7,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "asianage.com",
+      "url": "https://www.asianage.com/west-asia/explosions-fires-hit-five-oil-tankers-in-strait-of-hormuz-amid-rising-gulf-tensions-2011297"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261206083000; erfolglos: 20261206084500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261206133000; erfolglos: 20261206134500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
