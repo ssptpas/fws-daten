@@ -1,96 +1,76 @@
 {
-  "erstellt_am": "2026-12-06T14:45:32",
+  "erstellt_am": "2026-12-06T22:45:32",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261206133000",
+  "gkg_stand": "20261206213000",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 7,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -11.8,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -9.2,
       "treffer": [
-        "sanctions"
+        "tanker"
       ],
-      "domain": "ariananews.af",
-      "url": "https://www.ariananews.af/former-pakistani-envoy-urges-islamabad-to-review-afghanistan-policy/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -11.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "islamicinvitationturkey.com",
-      "url": "https://www.islamicinvitationturkey.com/iran-warns-states-aiding-us-sanctions-of-consequences-vows-legal-action/"
+      "domain": "stripes.com",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -9.5,
+      "tonalitaet": -7.4,
       "treffer": [
-        "hormuz",
+        "red sea",
         "tanker"
       ],
-      "domain": "islamicinvitationturkey.com",
-      "url": "https://www.islamicinvitationturkey.com/irgc-navy-says-five-oil-tankers-engulfed-in-explosions-and-fires-east-of-strait-of-hormuz/"
+      "domain": "mankatofreepress.com",
+      "url": "https://www.mankatofreepress.com/news/state_national_news/us-military-hits-tanker-trying-to-evade-its-blockade-of-iranian-ports-and-other-mideast/article_8e4e869c-48a2-5162-b8cd-7aa9e8ba5fb6.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "fortune.com",
+      "url": "https://fortune.com/2026/12/06/iran-economy-us-blockade-oil-revenue-pentagon-budget-war-funds-congress/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/news/world/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25-11796582138344.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "idu.org",
+      "url": "https://idu.org/idu-resolution-on-china/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "nzcity.co.nz",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=459359"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -9.2,
+      "tonalitaet": -3.1,
       "treffer": [
-        "airstrike"
+        "nuclear weapon"
       ],
-      "domain": "asianage.com",
-      "url": "https://www.asianage.com/west-asia/israel-claims-killing-of-senior-hamas-commander-in-gaza-airstrike-2011330"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.2,
-      "treffer": [
-        "hormuz"
-      ],
-      "domain": "islamicinvitationturkey.com",
-      "url": "https://www.islamicinvitationturkey.com/fm-spokesperson-hormuz-insecurity-direct-result-of-us-israeli-aggression-against-iran/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "mandeb",
-        "red sea"
-      ],
-      "domain": "bozemandailychronicle.com",
-      "url": "http://www.bozemandailychronicle.com/wire/news/israeli-opposition-leader-races-to-meet-deadline-to-replace-netanyahu-and-other-mideast-news/article_fc8b353e-279a-5286-8bef-6fd4fc1646d5.html"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "americanthinker.com",
-      "url": "https://www.americanthinker.com/blog/2026/12/cyber-attacks-are-not-just-for-big-corporations/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.8,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "cedarnews.net",
-      "url": "https://cedarnews.net/newstasks/1244487/iran-tanker-catches-says-fire-hitting-mine/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.7,
-      "treffer": [
-        "hormuz",
-        "tanker"
-      ],
-      "domain": "asianage.com",
-      "url": "https://www.asianage.com/west-asia/explosions-fires-hit-five-oil-tankers-in-strait-of-hormuz-amid-rising-gulf-tensions-2011297"
+      "domain": "guampdn.com",
+      "url": "https://www.guampdn.com/opinion/letters/letter-a-world-without-nuclear-weapons-would-humanity-be-better-off/article_5002208c-5084-4b29-b33f-bba5d97bdd6b.html"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261206133000; erfolglos: 20261206134500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261206213000; erfolglos: 20261206214500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
