@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-07T09:45:01",
+  "erstellt_am": "2026-12-07T14:45:01",
   "reihen": {
     "HY_OAS": {
       "wert": "3.48",
@@ -12,7 +12,7 @@
       "quelle": "FRED"
     },
     "VIX": {
-      "wert": "22.23",
+      "wert": "22.67",
       "beobachtungsdatum": "2026-12-07",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
@@ -27,8 +27,8 @@
       "quelle": "FRED"
     },
     "SOFR": {
-      "wert": "3.93",
-      "beobachtungsdatum": "2026-12-03",
+      "wert": "3.91",
+      "beobachtungsdatum": "2026-12-04",
       "quelle": "FRED"
     },
     "IORB": {
@@ -168,7 +168,7 @@
     },
     "ECB_Einlagesatz": {
       "wert": "2.5",
-      "beobachtungsdatum": "2026-12-04",
+      "beobachtungsdatum": "2026-12-07",
       "quelle": "FRED"
     },
     "Initial_Claims_Historie": {
@@ -289,7 +289,7 @@
       "werte": [
         {
           "datum": "2026-12-07",
-          "wert": 22.23
+          "wert": 22.67
         },
         {
           "datum": "2026-12-04",
@@ -393,9 +393,11 @@
       "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
     },
     "BabelMandeb_Transit": {
-      "wert": "nicht verfügbar",
+      "wert": 23,
+      "tanker": 3,
+      "beobachtungsdatum": "2026-11-29",
       "quelle": "IMF PortWatch",
-      "fehler": "ArcGIS-Fehler 429: Unable to perform query. Too many requests."
+      "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
     },
     "Treasury_Auktion": {
       "wert": "2.540000",
@@ -409,6 +411,10 @@
   "berechnet": {
     "SOFR_minus_IORB_Historie": {
       "werte": [
+        {
+          "datum": "2026-12-04",
+          "wert": 1.0
+        },
         {
           "datum": "2026-12-03",
           "wert": 3.0
@@ -424,10 +430,6 @@
         {
           "datum": "2026-11-30",
           "wert": 13.0
-        },
-        {
-          "datum": "2026-11-27",
-          "wert": 8.0
         }
       ],
       "quelle": "FRED (berechnet, letzte 5 gemeinsamen Handelstage)",
@@ -490,8 +492,8 @@
       "hinweis": "KONTEXT, kein Ampel-Kanal (Rueckrechnung 18.10.2026 ohne Nachweis)"
     },
     "SOFR_minus_IORB_bp": {
-      "wert": 3.0,
-      "beobachtungsdatum": "2026-12-03",
+      "wert": 1.0,
+      "beobachtungsdatum": "2026-12-04",
       "quelle": "FRED (berechnet)"
     },
     "EU_Funding_Spread_bp": {
@@ -499,8 +501,8 @@
     },
     "UK_Funding_Spread_bp": {
       "wert": -1.4,
-      "markt_datum": "2026-12-02",
-      "leitzins_datum": "2026-12-03",
+      "markt_datum": "2026-12-03",
+      "leitzins_datum": "2026-12-04",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
     },
@@ -536,8 +538,8 @@
   },
   "reihen_international": {
     "DE_Rendite_10J": {
-      "wert": "3.29",
-      "beobachtungsdatum": "2026-12-04",
+      "wert": "3.26",
+      "beobachtungsdatum": "2026-12-07",
       "quelle": "SDMX (BBSIS)"
     },
     "EU_STR": {
@@ -546,18 +548,18 @@
       "fehler": "HTTP Error 503: Service Temporarily Unavailable"
     },
     "UK_SONIA": {
-      "wert": "3.9859",
-      "beobachtungsdatum": "2026-12-02",
+      "wert": "3.986",
+      "beobachtungsdatum": "2026-12-03",
       "quelle": "Bank of England IADB"
     },
     "UK_Rendite_10J": {
-      "wert": "5.2299",
-      "beobachtungsdatum": "2026-12-02",
+      "wert": "5.235",
+      "beobachtungsdatum": "2026-12-03",
       "quelle": "Bank of England IADB"
     },
     "UK_Bank_Rate": {
       "wert": "4",
-      "beobachtungsdatum": "2026-12-03",
+      "beobachtungsdatum": "2026-12-04",
       "quelle": "Bank of England IADB"
     },
     "Japan_Tagesgeldsatz": {
@@ -593,12 +595,12 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 93.17,
+      "wert": 92.51,
       "beobachtungsdatum": "2026-12-07",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 84.64,
+      "wert": 83.61,
       "beobachtungsdatum": "2026-12-07",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
