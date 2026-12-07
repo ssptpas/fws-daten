@@ -1,76 +1,66 @@
 {
-  "erstellt_am": "2026-12-06T22:45:32",
+  "erstellt_am": "2026-12-07T09:45:43",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261206213000",
+  "gkg_stand": "20261207081500",
   "veraltet": false,
-  "anzahl": 7,
+  "anzahl": 6,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -9.2,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "stripes.com",
-      "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.4,
-      "treffer": [
-        "red sea",
-        "tanker"
-      ],
-      "domain": "mankatofreepress.com",
-      "url": "https://www.mankatofreepress.com/news/state_national_news/us-military-hits-tanker-trying-to-evade-its-blockade-of-iranian-ports-and-other-mideast/article_8e4e869c-48a2-5162-b8cd-7aa9e8ba5fb6.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "fortune.com",
-      "url": "https://fortune.com/2026/12/06/iran-economy-us-blockade-oil-revenue-pentagon-budget-war-funds-congress/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "livemint.com",
-      "url": "https://www.livemint.com/news/world/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25-11796582138344.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "idu.org",
-      "url": "https://idu.org/idu-resolution-on-china/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "nzcity.co.nz",
-      "url": "https://home.nzcity.co.nz/news/article.aspx?id=459359"
-    },
-    {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.1,
+      "tonalitaet": -8.2,
       "treffer": [
-        "nuclear weapon"
+        "invasion"
       ],
-      "domain": "guampdn.com",
-      "url": "https://www.guampdn.com/opinion/letters/letter-a-world-without-nuclear-weapons-would-humanity-be-better-off/article_5002208c-5084-4b29-b33f-bba5d97bdd6b.html"
+      "domain": "abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-07/joel-leslie-painter-guilty-over-girrawheen-home-invasion/107471618"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "sitkasentinel.com",
+      "url": "http://www.sitkasentinel.com/stories/2-years-after-assad-syria-faces-multiple-crises-and-slow-progress,191340"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "sitkasentinel.com",
+      "url": "http://www.sitkasentinel.com/stories/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida,191337"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "cecildaily.com",
+      "url": "http://www.cecildaily.com/ap/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida/article_03e369a1-8c83-583b-8288-2dab7b2adbf7.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "eveningnews24.co.uk",
+      "url": "https://www.eveningnews24.co.uk/news/26748594.norfolk-county-council-powerless-stop-surge-roadworks/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.5,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "ipsnews.net",
+      "url": "https://www.ipsnews.net/2026/12/paraguay-people-want-the-stolen-money-returned/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261206213000; erfolglos: 20261206214500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261207081500; erfolglos: 20261207084500: HTTP Error 404: Not Found | 20261207083000: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.5
 }
