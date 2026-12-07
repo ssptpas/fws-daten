@@ -1,105 +1,38 @@
 {
-  "erstellt_am": "2026-12-07T14:45:46",
+  "erstellt_am": "2026-12-07T22:45:43",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261207133000",
+  "gkg_stand": "20261207214500",
   "veraltet": false,
-  "anzahl": 10,
+  "anzahl": 3,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.5,
+      "tonalitaet": -8.8,
       "treffer": [
-        "airstrike"
+        "invasion"
       ],
-      "domain": "sundayworld.co.za",
-      "url": "https://sundayworld.co.za/world/watch-hamas-confirms-killing-of-military-commanders-in-israeli-airstrike/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "sun-sentinel.com",
-      "url": "https://www.sun-sentinel.com/2026/12/07/new-congress-must-lift-fuel-blockade-against-cuba-opinion/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "nypost.com",
-      "url": "https://nypost.com/2026/12/07/us-news/texas-am-military-cadet-leader-allowed-to-retire-after-failing-to-report-sex-assault-allegation/"
+      "domain": "hopestandard.com",
+      "url": "https://hopestandard.com/2026/12/07/suspects-in-custody-after-langley-home-invasion/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.8,
+      "tonalitaet": -6.0,
       "treffer": [
-        "hormuz",
-        "refinery",
         "tanker"
       ],
-      "domain": "oilprice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "radiotamazuj.org",
-      "url": "https://www.radiotamazuj.org/en/news/article/op-ed-breaking-the-proxy-trap"
+      "domain": "cedarnews.net",
+      "url": "https://cedarnews.net/newstasks/1251458/1-dead-tanker-truck-car-crash-eastern/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -5.0,
+      "tonalitaet": -4.2,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "peakoil.com",
-      "url": "https://peakoil.com/production/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.3,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "omanobserver.om",
-      "url": "https://www.omanobserver.om/article/1200782/business/markets/cyberattacks-hit-global-companies-from-factory-floors-to-ipo"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "hormuz",
-        "tanker"
-      ],
-      "domain": "oilprice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "pmnewsnigeria.com",
-      "url": "https://pmnewsnigeria.com/2026/12/07/no-more-excuses-seven-things-voters-must-demand-before-2027-elections/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "hormuz"
-      ],
-      "domain": "islamicinvitationturkey.com",
-      "url": "https://www.islamicinvitationturkey.com/irans-irgc-navy-captured-10th-u-s-drone-in-strait-of-hormuz-using-electronic-warfare/"
+      "domain": "mcall.com",
+      "url": "https://www.mcall.com/2026/12/07/south-africa-port-cyberattack/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261207133000; erfolglos: 20261207134500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }

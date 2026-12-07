@@ -1,17 +1,17 @@
-Zustand des Pi -- geschrieben 2026-12-07T14:49:31+01:00
+Zustand des Pi -- geschrieben 2026-12-07T22:48:48+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 1 week, 4 days, 22 hours, 11 minutes
+Betriebsdauer: up 1 week, 5 days, 6 hours, 10 minutes
 Letzter Start: 2026-11-25 16:38:15
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    62.3'C
+Temperatur:    60.8'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       290Mi       1.3Gi        33Mi       340Mi       1.5Gi
+   Mem:           1.8Gi       300Mi       1.3Gi        33Mi       340Mi       1.5Gi
    Swap:             0B          0B          0B
 
 Speicherkarte:
@@ -32,21 +32,6 @@ Kartenmeldungen des Systems (mmc/mmcblk), letzte 10:
    [    2.011895] EXT4-fs (mmcblk0p2): mounted filesystem 02f61d5e-92cb-4f9c-a781-099d97795020 ro with ordered data mode. Quota mode: none.
 
 Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
-   Dec 07 00:57:59 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
-   Dec 07 00:57:59 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
-   Dec 07 05:49:13 RaspberryPi-4b systemd-remount-fs[26847]: /usr/bin/mount for / exited with exit status 32.
-   Dec 07 05:49:13 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
-   Dec 07 05:49:13 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
-   Dec 07 05:49:13 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
-   Dec 07 05:49:13 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
-   Dec 07 05:49:13 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
-   Dec 07 05:49:13 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
-   Dec 07 06:03:19 RaspberryPi-4b systemd-remount-fs[26920]: /usr/bin/mount for / exited with exit status 32.
-   Dec 07 06:03:19 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
-   Dec 07 06:03:19 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
-   Dec 07 06:03:19 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
-   Dec 07 06:03:19 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
-   Dec 07 06:03:19 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
    Dec 07 06:03:19 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
    Dec 07 10:57:13 RaspberryPi-4b systemd-remount-fs[27428]: /usr/bin/mount for / exited with exit status 32.
    Dec 07 10:57:13 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
@@ -62,6 +47,21 @@ Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
    Dec 07 14:32:13 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
    Dec 07 14:32:13 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
    Dec 07 14:32:13 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
+   Dec 07 18:46:13 RaspberryPi-4b systemd-remount-fs[28107]: /usr/bin/mount for / exited with exit status 32.
+   Dec 07 18:46:13 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
+   Dec 07 18:46:13 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
+   Dec 07 18:46:13 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
+   Dec 07 18:46:13 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
+   Dec 07 18:46:13 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
+   Dec 07 18:46:13 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
+   Dec 07 19:40:49 RaspberryPi-4b systemd-remount-fs[28217]: /usr/bin/mount for / exited with exit status 32.
+   Dec 07 19:40:49 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
+   Dec 07 19:40:49 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
+   Dec 07 19:40:49 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
+   Dec 07 19:40:49 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
+   Dec 07 19:40:49 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
+   Dec 07 19:40:49 RaspberryPi-4b systemd[1]: Dependency failed for rpi-zram-writeback.service - zram writeback service.
+   Dec 07 19:40:49 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
 
 Fehlgeschlagene Dienste:
      UNIT                       LOAD   ACTIVE SUB    DESCRIPTION
@@ -97,6 +97,3 @@ BETRIEBSSTAND: OK -- 17 Dateien geprueft, alle Pruefsummen wie vorgesehen
 
 BETRIEBSSTAND: OK -- 63 Werte geprueft, alle mit lesbarem Datum, keines in der Zukunft, keines ueber seiner Altersgrenze
 BETRIEBSSTAND: HINWEIS -- Inflationserwartung_5J5J ist 3 Tage alt (2026-12-04) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- Privatkredit_BIZD ist 3 Tage alt (2026-12-04) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- Einzelwert_Volatilitaet ist 3 Tage alt (2026-12-04) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- Implizite_Korrelation_1M ist 3 Tage alt (2026-12-04) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
