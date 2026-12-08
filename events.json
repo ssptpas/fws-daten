@@ -1,82 +1,146 @@
 {
-  "erstellt_am": "2026-12-08T14:45:45",
+  "erstellt_am": "2026-12-08T22:45:55",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261208134500",
+  "gkg_stand": "20261208214500",
   "veraltet": false,
-  "anzahl": 8,
+  "anzahl": 15,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
+      "kategorie": "Policy",
+      "tonalitaet": -10.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "kkyr.com",
+      "url": "https://kkyr.com/bowie-county-sheriffs-report-arrests/"
+    },
+    {
+      "kategorie": "Policy",
       "tonalitaet": -7.9,
       "treffer": [
-        "airstrike"
+        "sanctions"
       ],
-      "domain": "krmg.com",
-      "url": "https://krmg.com/2026/12/08/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-official-says/"
+      "domain": "radio.gov.pk",
+      "url": "https://www.radio.gov.pk/08-12-2026/analysts-hail-pak-armed-forces-for-hitting-terrorists"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -7.6,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/08/782683/two-oil-tankers-violating-irans-regulations-hit-naval-mines-in-strait-of-hormuz-irgc"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "jewishtimes.com",
+      "url": "https://jewishtimes.com/nadler-dean-of-house-jewish-caucus-walks-back-genocide-charge-against-israel/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ksat.com",
+      "url": "https://www.ksat.com/news/world/2026/12/08/in-syria-joyful-crowds-mark-2-years-since-assads-fall-amid-a-stubborn-economic-reality/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.0,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/08/782667/dozens-injured-as-saudi-jets-bomb-substation-gas-facility-across-yemen"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.3,
+      "tonalitaet": -5.2,
       "treffer": [
-        "airstrike"
+        "missile"
       ],
-      "domain": "ianslive.in",
-      "url": "https://ianslive.in/matter-of-deep-concern-india-condemns-pakistans-airstrikes-in-afghanistan--20261208182610"
+      "domain": "rferl.org",
+      "url": "https://www.rferl.org/a/us-sanctions-iran-russia-cooperation-missiles-bessent/33915881.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.3,
+      "tonalitaet": -4.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "kwsn.com",
-      "url": "https://kwsn.com/2026/12/08/athletics-coe-warns-of-tougher-safeguarding-sanctions-after-ethiopian-runners-death/"
+      "domain": "sofiaglobe.com",
+      "url": "https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.3,
+      "tonalitaet": -4.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "rigzone.com",
-      "url": "https://www.rigzone.com/news/wire/iranlinked_gas_tankers_hit_in_gulf_of_oman-08-dec-2026-185259-article/"
+      "domain": "aawsat.com",
+      "url": "https://english.aawsat.com/world/5350593-bessent-says-iran%E2%80%99s-economy-collapsing-more-sanctions-target-oil-transport"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "japanherald.com",
+      "url": "http://www.japanherald.com/news/279491635/russia-warns-japan-over-missile-plans"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "kyivpost.com",
+      "url": "https://www.kyivpost.com/post/92415"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "kyivpost.com",
+      "url": "https://www.kyivpost.com/post/92409"
     },
     {
       "kategorie": "Finanzsystem",
-      "tonalitaet": -4.3,
+      "tonalitaet": -3.4,
       "treffer": [
         "central bank"
       ],
-      "domain": "euobserver.com",
-      "url": "https://euobserver.com/254259/spains-new-leader-must-fix-economic-imbalances-before-a-new-crisis-strikes/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "wyff4.com",
-      "url": "https://www.wyff4.com/article/lawmaker-loses-vote-far-right-german-party-nazi-era/74637836"
+      "domain": "dailypost.ng",
+      "url": "https://dailypost.ng/2026/12/08/exchange-rate-today-december-8-2026-naira-depreciates-against-dollar-across-fx-markets/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.2,
+      "tonalitaet": -3.3,
       "treffer": [
-        "cyberattack"
+        "cyber attack"
       ],
-      "domain": "insurancejournal.com",
-      "url": "https://www.insurancejournal.com/news/international/2026/12/08/894855.htm"
+      "domain": "independent.co.uk",
+      "url": "https://www.independent.co.uk/news/world/australasia/australia-post-hacked-cyber-attack-woolworths-b3098759.html"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -3.0,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.1,
       "treffer": [
-        "sanctions"
+        "refinery"
       ],
-      "domain": "upr.org",
-      "url": "https://www.upr.org/npr-news/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
+      "domain": "kyivpost.com",
+      "url": "https://www.kyivpost.com/post/92419"
     }
   ],
   "gkg_alter_stunden": 0.0
