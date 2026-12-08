@@ -1,37 +1,82 @@
 {
-  "erstellt_am": "2026-12-07T22:45:43",
+  "erstellt_am": "2026-12-08T09:45:35",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261207214500",
+  "gkg_stand": "20261208084500",
   "veraltet": false,
-  "anzahl": 3,
+  "anzahl": 8,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.8,
+      "tonalitaet": -9.0,
       "treffer": [
-        "invasion"
+        "airstrike"
       ],
-      "domain": "hopestandard.com",
-      "url": "https://hopestandard.com/2026/12/07/suspects-in-custody-after-langley-home-invasion/"
+      "domain": "thegazette.com",
+      "url": "http://www.thegazette.com/news/world/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-official-says/article_4b3657db-d72c-51d7-8746-cf93f0b15148.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.6,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "batonrougepost.com",
+      "url": "http://www.batonrougepost.com/news/279489917/three-security-personnel-killed-four-injured-in-overnight-pakistani-airstrike-in-afghanistan-nimroz"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.0,
+      "tonalitaet": -6.2,
       "treffer": [
-        "tanker"
+        "hormuz"
       ],
-      "domain": "cedarnews.net",
-      "url": "https://cedarnews.net/newstasks/1251458/1-dead-tanker-truck-car-crash-eastern/"
+      "domain": "dailymirror.lk",
+      "url": "https://www.dailymirror.lk/breaking-news/Oil-extends-decline-as-surplus-concern-outweighs-Hormuz-shipping-risk/108-356687"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -4.2,
+      "tonalitaet": -5.1,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "mcall.com",
-      "url": "https://www.mcall.com/2026/12/07/south-africa-port-cyberattack/"
+      "domain": "koreatimes.co.kr",
+      "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "juancole.com",
+      "url": "https://www.juancole.com/2026/12/changed-maritime-ukraine.html"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "newsweek.com",
+      "url": "https://www.newsweek.com/state-department-major-international-companies-hit-by-cyber-attacks-12802703"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.0,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "iheart.com",
+      "url": "https://newsradio967.iheart.com/content/2026-12-08-pentagon-replaces-friendly-fire-with-incorrect-targeting/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.2,
+      "treffer": [
+        "export controls"
+      ],
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/tech/jensen-huang-not-under-investigation-vance-urges-congress-to-tighten-chip-export-controls"
     }
   ],
   "gkg_alter_stunden": 0.0
