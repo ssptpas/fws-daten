@@ -1,82 +1,82 @@
 {
-  "erstellt_am": "2026-12-08T09:45:35",
+  "erstellt_am": "2026-12-08T14:45:45",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261208084500",
+  "gkg_stand": "20261208134500",
   "veraltet": false,
   "anzahl": 8,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -9.0,
+      "tonalitaet": -7.9,
       "treffer": [
         "airstrike"
       ],
-      "domain": "thegazette.com",
-      "url": "http://www.thegazette.com/news/world/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-official-says/article_4b3657db-d72c-51d7-8746-cf93f0b15148.html"
+      "domain": "krmg.com",
+      "url": "https://krmg.com/2026/12/08/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-official-says/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.6,
+      "tonalitaet": -6.3,
       "treffer": [
         "airstrike"
       ],
-      "domain": "batonrougepost.com",
-      "url": "http://www.batonrougepost.com/news/279489917/three-security-personnel-killed-four-injured-in-overnight-pakistani-airstrike-in-afghanistan-nimroz"
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/matter-of-deep-concern-india-condemns-pakistans-airstrikes-in-afghanistan--20261208182610"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.2,
+      "kategorie": "Policy",
+      "tonalitaet": -5.3,
       "treffer": [
-        "hormuz"
+        "sanctions"
       ],
-      "domain": "dailymirror.lk",
-      "url": "https://www.dailymirror.lk/breaking-news/Oil-extends-decline-as-surplus-concern-outweighs-Hormuz-shipping-risk/108-356687"
+      "domain": "kwsn.com",
+      "url": "https://kwsn.com/2026/12/08/athletics-coe-warns-of-tougher-safeguarding-sanctions-after-ethiopian-runners-death/"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -5.1,
+      "kategorie": "Policy",
+      "tonalitaet": -5.3,
       "treffer": [
-        "cyberattack"
+        "sanctions"
       ],
-      "domain": "koreatimes.co.kr",
-      "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack"
+      "domain": "rigzone.com",
+      "url": "https://www.rigzone.com/news/wire/iranlinked_gas_tankers_hit_in_gulf_of_oman-08-dec-2026-185259-article/"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.2,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -4.3,
       "treffer": [
-        "red sea"
+        "central bank"
       ],
-      "domain": "juancole.com",
-      "url": "https://www.juancole.com/2026/12/changed-maritime-ukraine.html"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "newsweek.com",
-      "url": "https://www.newsweek.com/state-department-major-international-companies-hit-by-cyber-attacks-12802703"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.0,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "iheart.com",
-      "url": "https://newsradio967.iheart.com/content/2026-12-08-pentagon-replaces-friendly-fire-with-incorrect-targeting/"
+      "domain": "euobserver.com",
+      "url": "https://euobserver.com/254259/spains-new-leader-must-fix-economic-imbalances-before-a-new-crisis-strikes/"
     },
     {
       "kategorie": "Policy",
       "tonalitaet": -3.2,
       "treffer": [
-        "export controls"
+        "sanctions"
       ],
-      "domain": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/tech/jensen-huang-not-under-investigation-vance-urges-congress-to-tighten-chip-export-controls"
+      "domain": "wyff4.com",
+      "url": "https://www.wyff4.com/article/lawmaker-loses-vote-far-right-german-party-nazi-era/74637836"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.2,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "insurancejournal.com",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/08/894855.htm"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "upr.org",
+      "url": "https://www.upr.org/npr-news/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
     }
   ],
   "gkg_alter_stunden": 0.0

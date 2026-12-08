@@ -1,17 +1,17 @@
-Zustand des Pi -- geschrieben 2026-12-08T09:48:39+01:00
+Zustand des Pi -- geschrieben 2026-12-08T14:48:51+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 1 week, 5 days, 17 hours, 10 minutes
+Betriebsdauer: up 1 week, 5 days, 22 hours, 10 minutes
 Letzter Start: 2026-11-25 16:38:15
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    61.3'C
+Temperatur:    63.7'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       287Mi       1.3Gi        33Mi       340Mi       1.5Gi
+   Mem:           1.8Gi       295Mi       1.3Gi        33Mi       340Mi       1.5Gi
    Swap:             0B          0B          0B
 
 Speicherkarte:
@@ -104,4 +104,4 @@ BETRIEBSSTAND: ABWEICHUNG -- USD_KRW ist 15 Tage alt (2026-11-23), erwartet hoec
 BETRIEBSSTAND: ABWEICHUNG -- USD_je_AUD ist 15 Tage alt (2026-11-23), erwartet hoechstens 14
 BETRIEBSSTAND: ABWEICHUNG -- USD_je_GBP ist 15 Tage alt (2026-11-23), erwartet hoechstens 14
 BETRIEBSSTAND: ABWEICHUNG -- ZAR_je_USD ist 15 Tage alt (2026-11-23), erwartet hoechstens 14
-BETRIEBSSTAND: 9 von 65 Werten auffaellig.
+BETRIEBSSTAND: 9 von 63 Werten auffaellig.

@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-08T09:45:01",
+  "erstellt_am": "2026-12-08T14:45:01",
   "reihen": {
     "HY_OAS": {
       "wert": "3.55",
@@ -12,7 +12,7 @@
       "quelle": "FRED"
     },
     "VIX": {
-      "wert": "22.38",
+      "wert": "22.39",
       "beobachtungsdatum": "2026-12-08",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
@@ -28,7 +28,7 @@
     },
     "SOFR": {
       "wert": "3.91",
-      "beobachtungsdatum": "2026-12-04",
+      "beobachtungsdatum": "2026-12-07",
       "quelle": "FRED"
     },
     "IORB": {
@@ -157,9 +157,9 @@
       "quelle": "FRED"
     },
     "Diesel_Spot_GulfCoast": {
-      "wert": "3.737",
-      "beobachtungsdatum": "2026-12-01",
-      "quelle": "FRED"
+      "wert": "nicht verfügbar",
+      "quelle": "FRED",
+      "fehler": "HTTP Error 500: Internal Server Error"
     },
     "Jet_Spot_GulfCoast": {
       "wert": "3.338",
@@ -168,7 +168,7 @@
     },
     "ECB_Einlagesatz": {
       "wert": "2.5",
-      "beobachtungsdatum": "2026-12-07",
+      "beobachtungsdatum": "2026-12-08",
       "quelle": "FRED"
     },
     "Initial_Claims_Historie": {
@@ -289,7 +289,7 @@
       "werte": [
         {
           "datum": "2026-12-08",
-          "wert": 22.38
+          "wert": 22.39
         },
         {
           "datum": "2026-12-07",
@@ -386,16 +386,16 @@
       "einheit": "MBBL"
     },
     "Hormus_Transit": {
-      "wert": 3,
-      "tanker": 0,
-      "beobachtungsdatum": "2026-11-29",
+      "wert": 2,
+      "tanker": 1,
+      "beobachtungsdatum": "2026-12-06",
       "quelle": "IMF PortWatch",
       "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
     },
     "BabelMandeb_Transit": {
-      "wert": 23,
-      "tanker": 3,
-      "beobachtungsdatum": "2026-11-29",
+      "wert": 26,
+      "tanker": 7,
+      "beobachtungsdatum": "2026-12-06",
       "quelle": "IMF PortWatch",
       "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
     },
@@ -412,6 +412,10 @@
     "SOFR_minus_IORB_Historie": {
       "werte": [
         {
+          "datum": "2026-12-07",
+          "wert": 1.0
+        },
+        {
           "datum": "2026-12-04",
           "wert": 1.0
         },
@@ -426,10 +430,6 @@
         {
           "datum": "2026-12-01",
           "wert": 12.0
-        },
-        {
-          "datum": "2026-11-30",
-          "wert": 13.0
         }
       ],
       "quelle": "FRED (berechnet, letzte 5 gemeinsamen Handelstage)",
@@ -493,20 +493,20 @@
     },
     "SOFR_minus_IORB_bp": {
       "wert": 1.0,
-      "beobachtungsdatum": "2026-12-04",
+      "beobachtungsdatum": "2026-12-07",
       "quelle": "FRED (berechnet)"
     },
     "EU_Funding_Spread_bp": {
       "wert": -5.5,
       "markt_datum": "2026-12-07",
-      "leitzins_datum": "2026-12-07",
+      "leitzins_datum": "2026-12-08",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
     },
     "UK_Funding_Spread_bp": {
       "wert": -1.4,
-      "markt_datum": "2026-12-03",
-      "leitzins_datum": "2026-12-04",
+      "markt_datum": "2026-12-04",
+      "leitzins_datum": "2026-12-07",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
     },
@@ -521,10 +521,7 @@
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell) (berechnet)"
     },
     "Diesel_Crack_USD_bbl": {
-      "wert": 70.23,
-      "beobachtungsdatum": "2026-12-01",
-      "quelle": "FRED/EIA (selbst berechnet, kein fertiger Index)",
-      "formel": "Diesel_Spot_GulfCoast (USD/Gallone) * 42 - WTI_Rohoel (USD/Barrel)"
+      "wert": "nicht berechenbar (kein gemeinsames Datum)"
     },
     "Jet_Crack_USD_bbl": {
       "wert": 53.48,
@@ -542,8 +539,8 @@
   },
   "reihen_international": {
     "DE_Rendite_10J": {
-      "wert": "3.26",
-      "beobachtungsdatum": "2026-12-07",
+      "wert": "3.25",
+      "beobachtungsdatum": "2026-12-08",
       "quelle": "SDMX (BBSIS)"
     },
     "EU_STR": {
@@ -552,18 +549,18 @@
       "quelle": "SDMX (EST)"
     },
     "UK_SONIA": {
-      "wert": "3.986",
-      "beobachtungsdatum": "2026-12-03",
+      "wert": "3.9865",
+      "beobachtungsdatum": "2026-12-04",
       "quelle": "Bank of England IADB"
     },
     "UK_Rendite_10J": {
-      "wert": "5.235",
-      "beobachtungsdatum": "2026-12-03",
+      "wert": "5.1629",
+      "beobachtungsdatum": "2026-12-04",
       "quelle": "Bank of England IADB"
     },
     "UK_Bank_Rate": {
       "wert": "4",
-      "beobachtungsdatum": "2026-12-04",
+      "beobachtungsdatum": "2026-12-07",
       "quelle": "Bank of England IADB"
     },
     "Japan_Tagesgeldsatz": {
@@ -599,12 +596,12 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 90.27,
+      "wert": 90.82,
       "beobachtungsdatum": "2026-12-08",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 81.95,
+      "wert": 82.49,
       "beobachtungsdatum": "2026-12-08",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
