@@ -8,23 +8,23 @@
 # Wer einen Bericht schreibt, MUSS diese Frage ausdruecklich beantworten;
 # ein unbeantworteter Hinweis ist ein Mangel. Siehe die Regeldateien.
 #
-# Geschrieben am: 2026-12-09T14:48:43+01:00
+# Geschrieben am: 2026-12-09T22:49:35+01:00
 
-Snapshot-Stand: 2026-12-09T14:45:02
-🟡 GESAMTLAGE: GELB (56 %)
-  🟡 Kredit: GELB (56 %)
+Snapshot-Stand: 2026-12-09T22:45:01
+🟡 GESAMTLAGE: GELB (55 %)
+  🟡 Kredit: GELB (55 %)
   🟢 Funding: GRUEN (2 %)
-  🟢 Volatilitaet: GRUEN (38 %)
+  🟢 Volatilitaet: GRUEN (34 %)
   ⚪ Arbeitsmarkt: Kontext, stellt keine Ampel
   ⚪ Energie_Geopolitik: Kontext, stellt keine Ampel
-  🟢 Bankensektor: GRUEN (41 %)
+  🟢 Bankensektor: GRUEN (43 %)
   ⚪ Privater_Kredit: Kontext, stellt keine Ampel
   Vergleichsregeln Volatilitaet (Messfeld, OHNE Ampelwirkung):
     Produktion_K4: aus
     K1: aus
     Niveau_22: aus
     Ampel_laufend: aus
-    VIX-Anstieg ueber fuenf Handelstage: +19.8 %
+    VIX-Anstieg ueber fuenf Handelstage: +12.8 %
 Vergleichsregeln: Zeile angehaengt
 Kennzahlen-Verlauf: Zeile angehaengt
 Wochenvergleich: Datei neu geschrieben
