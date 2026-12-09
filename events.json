@@ -1,147 +1,111 @@
 {
-  "erstellt_am": "2026-12-08T22:45:55",
+  "erstellt_am": "2026-12-09T09:45:56",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261208214500",
+  "gkg_stand": "20261209083000",
   "veraltet": false,
-  "anzahl": 15,
+  "anzahl": 11,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -10.7,
+      "kategorie": "Breite",
+      "tonalitaet": -11.8,
       "treffer": [
-        "sanctions"
+        "cyberattack"
       ],
-      "domain": "kkyr.com",
-      "url": "https://kkyr.com/bowie-county-sheriffs-report-arrests/"
+      "domain": "smh.com.au",
+      "url": "https://www.smh.com.au/national/pressure-mounts-on-australian-leaders-as-ai-fuels-global-cyberattack-crisis-20261209-p61l7y.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.9,
+      "tonalitaet": -8.9,
       "treffer": [
         "sanctions"
       ],
-      "domain": "radio.gov.pk",
-      "url": "https://www.radio.gov.pk/08-12-2026/analysts-hail-pak-armed-forces-for-hitting-terrorists"
+      "domain": "juancole.com",
+      "url": "https://www.juancole.com/2026/12/economic-sanctions-just.html"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.6,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -8.4,
       "treffer": [
-        "hormuz",
-        "tanker"
+        "airstrike"
       ],
-      "domain": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/08/782683/two-oil-tankers-violating-irans-regulations-hit-naval-mines-in-strait-of-hormuz-irgc"
+      "domain": "morungexpress.com",
+      "url": "https://www.morungexpress.com/afghanistan-claims-airstrikes-in-pakistans-balochistan-province"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "jewishtimes.com",
-      "url": "https://jewishtimes.com/nadler-dean-of-house-jewish-caucus-walks-back-genocide-charge-against-israel/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -7.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ksat.com",
-      "url": "https://www.ksat.com/news/world/2026/12/08/in-syria-joyful-crowds-mark-2-years-since-assads-fall-amid-a-stubborn-economic-reality/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
       "tonalitaet": -6.0,
       "treffer": [
-        "red sea"
-      ],
-      "domain": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/08/782667/dozens-injured-as-saudi-jets-bomb-substation-gas-facility-across-yemen"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "rferl.org",
-      "url": "https://www.rferl.org/a/us-sanctions-iran-russia-cooperation-missiles-bessent/33915881.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.7,
-      "treffer": [
         "sanctions"
       ],
-      "domain": "sofiaglobe.com",
-      "url": "https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/world/5350593-bessent-says-iran%E2%80%99s-economy-collapsing-more-sanctions-target-oil-transport"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "japanherald.com",
-      "url": "http://www.japanherald.com/news/279491635/russia-warns-japan-over-missile-plans"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.9,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "kyivpost.com",
-      "url": "https://www.kyivpost.com/post/92415"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "kyivpost.com",
-      "url": "https://www.kyivpost.com/post/92409"
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/09/jcb-boss-called-before-mps-over-claims-its-diggers-are-being-sold-to-russia/"
     },
     {
       "kategorie": "Finanzsystem",
-      "tonalitaet": -3.4,
+      "tonalitaet": -5.2,
       "treffer": [
         "central bank"
       ],
-      "domain": "dailypost.ng",
-      "url": "https://dailypost.ng/2026/12/08/exchange-rate-today-december-8-2026-naira-depreciates-against-dollar-across-fx-markets/"
+      "domain": "hurriyetdailynews.com",
+      "url": "https://www.hurriyetdailynews.com/s-p-sees-turkish-bank-margins-improving-in-2027-230332"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "bdnews24.com",
+      "url": "https://bdnews24.com/business/0zcf3n9quq"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "ktvo.com",
+      "url": "https://www.ktvo.com/news/nation-world/iran-backed-houthi-rebels-strike-skyscraper-in-saudi-capital-second-hit-in-less-than-a/article_19e8872f-8202-5215-a164-1c26e196da51.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "waagacusub.net",
+      "url": "http://waagacusub.net/articles/4608/Chinas-reported-military-cooperation-with-Iran-raises-concerns"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.8,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "fox2detroit.com",
+      "url": "https://www.fox2detroit.com/news/chinese-missile-supplier-megaspeed-linked-2-5b-nvidia-server-smuggling-case"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.8,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "dailysabah.com",
+      "url": "https://www.dailysabah.com/world/mid-east/houthis-strike-landmark-saudi-skyscraper-in-fresh-escalation"
     },
     {
       "kategorie": "Breite",
       "tonalitaet": -3.3,
       "treffer": [
-        "cyber attack"
+        "cyberattack"
       ],
-      "domain": "independent.co.uk",
-      "url": "https://www.independent.co.uk/news/world/australasia/australia-post-hacked-cyber-attack-woolworths-b3098759.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "refinery"
-      ],
-      "domain": "kyivpost.com",
-      "url": "https://www.kyivpost.com/post/92419"
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/Uncontrolled-AI-Cyberattacks-Pose-Threat-to-U-S-Security-Analysts-Warn-1784846"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261209083000; erfolglos: 20261209084500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
