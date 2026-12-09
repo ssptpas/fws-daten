@@ -1,64 +1,91 @@
 {
-  "erstellt_am": "2026-12-09T09:45:56",
+  "erstellt_am": "2026-12-09T14:45:37",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261209083000",
+  "gkg_stand": "20261209134500",
   "veraltet": false,
-  "anzahl": 11,
+  "anzahl": 14,
   "ereignisse": [
     {
       "kategorie": "Breite",
-      "tonalitaet": -11.8,
+      "tonalitaet": -9.2,
       "treffer": [
-        "cyberattack"
+        "cyber attack"
       ],
-      "domain": "smh.com.au",
-      "url": "https://www.smh.com.au/national/pressure-mounts-on-australian-leaders-as-ai-fuels-global-cyberattack-crisis-20261209-p61l7y.html"
+      "domain": "mudgeeguardian.com.au",
+      "url": "https://www.mudgeeguardian.com.au/story/9406370/suspected-cyber-attack-hits-big-four-banks-customers/"
     },
     {
-      "kategorie": "Policy",
+      "kategorie": "Breite",
+      "tonalitaet": -9.0,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "batemansbaypost.com.au",
+      "url": "https://www.batemansbaypost.com.au/story/9406370/suspected-cyber-attack-hits-big-four-banks-customers/"
+    },
+    {
+      "kategorie": "Breite",
       "tonalitaet": -8.9,
       "treffer": [
-        "sanctions"
+        "cyber attack"
       ],
-      "domain": "juancole.com",
-      "url": "https://www.juancole.com/2026/12/economic-sanctions-just.html"
+      "domain": "illawarramercury.com.au",
+      "url": "https://www.illawarramercury.com.au/story/9406370/suspected-cyber-attack-hits-big-four-banks-customers/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -8.9,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "northweststar.com.au",
+      "url": "https://www.northweststar.com.au/story/9406370/suspected-cyber-attack-hits-big-four-banks-customers/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -8.4,
       "treffer": [
-        "airstrike"
+        "invasion"
       ],
-      "domain": "morungexpress.com",
-      "url": "https://www.morungexpress.com/afghanistan-claims-airstrikes-in-pakistans-balochistan-province"
+      "domain": "patriotpost.us",
+      "url": "https://patriotpost.us/opinion/1003443-a-border-tragedy"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.0,
+      "tonalitaet": -5.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/09/jcb-boss-called-before-mps-over-claims-its-diggers-are-being-sold-to-russia/"
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation"
     },
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -5.2,
+      "kategorie": "Breite",
+      "tonalitaet": -5.5,
       "treffer": [
-        "central bank"
+        "cyberattack"
       ],
-      "domain": "hurriyetdailynews.com",
-      "url": "https://www.hurriyetdailynews.com/s-p-sees-turkish-bank-margins-improving-in-2027-230332"
+      "domain": "wsls.com",
+      "url": "https://www.wsls.com/news/world/2026/12/09/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company/"
     },
     {
-      "kategorie": "Policy",
+      "kategorie": "Breite",
+      "tonalitaet": -5.4,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "insuranceage.co.uk",
+      "url": "https://www.insuranceage.co.uk/insight/7959291/munich-re-took-systems-offline-after-cyber-attack"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
       "tonalitaet": -4.8,
       "treffer": [
-        "sanctions"
+        "red sea"
       ],
-      "domain": "bdnews24.com",
-      "url": "https://bdnews24.com/business/0zcf3n9quq"
+      "domain": "trend.az",
+      "url": "https://www.trend.az/world/4255685.html"
     },
     {
       "kategorie": "Energie/Chokepoints",
@@ -66,46 +93,45 @@
       "treffer": [
         "red sea"
       ],
-      "domain": "ktvo.com",
-      "url": "https://www.ktvo.com/news/nation-world/iran-backed-houthi-rebels-strike-skyscraper-in-saudi-capital-second-hit-in-less-than-a/article_19e8872f-8202-5215-a164-1c26e196da51.html"
+      "domain": "upr.org",
+      "url": "https://www.upr.org/npr-news/2026-12-09/iran-backed-houthi-rebels-strike-skyscraper-in-saudi-capital"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.0,
+      "tonalitaet": -4.1,
       "treffer": [
         "sanctions"
       ],
-      "domain": "waagacusub.net",
-      "url": "http://waagacusub.net/articles/4608/Chinas-reported-military-cooperation-with-Iran-raises-concerns"
+      "domain": "ohiostandard.com",
+      "url": "http://www.ohiostandard.com/news/279492810/aggressor-harbour-hatred-iran-supreme-leader-khamenei-condemns-us-israeli-strikes-on-iranian-communities"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.8,
+      "kategorie": "Policy",
+      "tonalitaet": -4.1,
       "treffer": [
-        "missile"
+        "sanctions"
       ],
-      "domain": "fox2detroit.com",
-      "url": "https://www.fox2detroit.com/news/chinese-missile-supplier-megaspeed-linked-2-5b-nvidia-server-smuggling-case"
+      "domain": "prairiepublic.org",
+      "url": "https://news.prairiepublic.org/news-from-npr/2026-12-09/syrians-celebrate-the-anniversary-of-the-fall-of-a-dictator"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.8,
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
       "treffer": [
-        "red sea"
+        "sanctions"
       ],
-      "domain": "dailysabah.com",
-      "url": "https://www.dailysabah.com/world/mid-east/houthis-strike-landmark-saudi-skyscraper-in-fresh-escalation"
+      "domain": "patriotpost.us",
+      "url": "https://patriotpost.us/opinion/1003435-united-by-grievance-divided-by-values"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -3.3,
+      "kategorie": "Policy",
+      "tonalitaet": -3.1,
       "treffer": [
-        "cyberattack"
+        "sanctions"
       ],
-      "domain": "econotimes.com",
-      "url": "https://econotimes.com/Uncontrolled-AI-Cyberattacks-Pose-Threat-to-U-S-Security-Analysts-Warn-1784846"
+      "domain": "wsls.com",
+      "url": "https://www.wsls.com/news/world/2026/12/09/germany-shaken-as-afd-wins-post-as-state-governor-a-first-for-a-far-right-party-since-nazis/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261209083000; erfolglos: 20261209084500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
