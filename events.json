@@ -1,57 +1,66 @@
 {
-  "erstellt_am": "2026-12-10T09:45:40",
+  "erstellt_am": "2026-12-10T14:45:49",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261210083000",
+  "gkg_stand": "20261210133000",
   "veraltet": false,
-  "anzahl": 5,
+  "anzahl": 6,
   "ereignisse": [
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -8.6,
+      "kategorie": "Policy",
+      "tonalitaet": -7.9,
       "treffer": [
-        "central bank"
+        "sanctions"
       ],
-      "domain": "trend.az",
-      "url": "https://www.trend.az/azerbaijan/4255981.html"
+      "domain": "asiabulletin.com",
+      "url": "http://www.asiabulletin.com/news/279493525/fuel-shortages-flu-outbreak-deepen-iran-s-winter-crisis"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.3,
+      "kategorie": "Policy",
+      "tonalitaet": -6.2,
       "treffer": [
-        "tanker"
+        "sanctions"
       ],
-      "domain": "thenationalnews.com",
-      "url": "https://www.thenationalnews.com/news/uk/2026/12/10/uk-companies-used-by-sanction-busters-to-run-tankers-smuggling-iranian-oil/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.5,
-      "treffer": [
-        "refinery"
-      ],
-      "domain": "silverbirdtv.com",
-      "url": "http://silverbirdtv.com/petroleum-marketers-initiate-independent-petrol-imports-as-prices-near-n1000-per-litre/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.4,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "siasat.com",
-      "url": "https://www.siasat.com/saudi-arabia-issues-potential-danger-alerts-in-three-regions-3597593/"
+      "domain": "washingtonexaminer.com",
+      "url": "https://www.washingtonexaminer.com/op-eds/4825137/state-department-reform-offensive-sanctions-diplomacy-geostrategic-impact-metrics/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.1,
+      "tonalitaet": -5.6,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "smh.com.au",
-      "url": "https://www.smh.com.au/national/bunnings-hit-by-cyberattack-20261210-p61lj4.html"
+      "domain": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/britain-russia-war-putin-cyberattack-uk-military-chief-homing-pigeons-1837937"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "indiablooms.com",
+      "url": "https://www.indiablooms.com/world/canada-warns-pakistan-against-harassment-of-citizens-after-intelligence-agency-flags-foreign-interference/details"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/swiss-economy/nestl%C3%A9-confirms-we-have-been-the-victim-of-a-cyber-attack/92520114"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "government shutdown"
+      ],
+      "domain": "mynspr.org",
+      "url": "https://www.mynspr.org/2026-12-10/with-deadline-looming-lawmakers-race-to-make-deal-to-avert-government-shutdown"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261210083000; erfolglos: 20261210084500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261210133000; erfolglos: 20261210134500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
