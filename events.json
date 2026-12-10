@@ -1,111 +1,57 @@
 {
-  "erstellt_am": "2026-12-09T22:45:48",
+  "erstellt_am": "2026-12-10T09:45:40",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261209213000",
+  "gkg_stand": "20261210083000",
   "veraltet": false,
-  "anzahl": 11,
+  "anzahl": 5,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -9.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "taipeitimes.com",
-      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/10/2003869190"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -8.1,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "oberonreview.com.au",
-      "url": "https://www.oberonreview.com.au/story/9406427/nab-online-services-restored-after-cyber-attack/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.0,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "14news.com",
-      "url": "https://www.14news.com/2026/12/09/armed-dangerous-suspect-run-after-home-invasion-owensboro-one-suspect-custody/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -7.9,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "armidaleexpress.com.au",
-      "url": "https://www.armidaleexpress.com.au/story/9406427/nab-online-services-restored-after-cyber-attack/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -7.9,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "dungogchronicle.com.au",
-      "url": "https://www.dungogchronicle.com.au/story/9406427/nab-online-services-restored-after-cyber-attack/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.6,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "nature.com",
-      "url": "https://www.nature.com/articles/d41586-026-03457-6"
-    },
-    {
       "kategorie": "Finanzsystem",
-      "tonalitaet": -3.9,
+      "tonalitaet": -8.6,
       "treffer": [
         "central bank"
       ],
-      "domain": "scoop.co.nz",
-      "url": "https://www.scoop.co.nz/stories/HL2612/S00040/open-letter-to-the-us-and-european-economies-and-central-banks.htm"
+      "domain": "trend.az",
+      "url": "https://www.trend.az/azerbaijan/4255981.html"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -3.1,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.3,
       "treffer": [
-        "sanctions"
+        "tanker"
       ],
-      "domain": "iheart.com",
-      "url": "https://ktsmradio.iheart.com/content/2026-12-09-rubio-holds-year-end-press-event-amid-global-tensions/"
+      "domain": "thenationalnews.com",
+      "url": "https://www.thenationalnews.com/news/uk/2026/12/10/uk-companies-used-by-sanction-busters-to-run-tankers-smuggling-iranian-oil/"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -3.1,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.5,
       "treffer": [
-        "sanctions"
+        "refinery"
       ],
-      "domain": "aol.com",
-      "url": "https://www.aol.com/articles/hearing-notice-matter-roberto-daniel-203000000.html"
+      "domain": "silverbirdtv.com",
+      "url": "http://silverbirdtv.com/petroleum-marketers-initiate-independent-petrol-imports-as-prices-near-n1000-per-litre/"
     },
     {
-      "kategorie": "Policy",
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "siasat.com",
+      "url": "https://www.siasat.com/saudi-arabia-issues-potential-danger-alerts-in-three-regions-3597593/"
+    },
+    {
+      "kategorie": "Breite",
       "tonalitaet": -3.1,
       "treffer": [
-        "sanctions"
+        "cyberattack"
       ],
-      "domain": "thetelegram.com",
-      "url": "https://thetelegram.com/press-releases/pr-newswire/hearing-notice-in-the-matter-of-roberto-daniel-chu-motion-hearing/"
+      "domain": "smh.com.au",
+      "url": "https://www.smh.com.au/national/bunnings-hit-by-cyberattack-20261210-p61lj4.html"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261209213000; erfolglos: 20261209214500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261210083000; erfolglos: 20261210084500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
