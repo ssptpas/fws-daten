@@ -1,66 +1,93 @@
 {
-  "erstellt_am": "2026-12-10T14:45:49",
+  "erstellt_am": "2026-12-10T22:45:43",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261210133000",
+  "gkg_stand": "20261210211500",
   "veraltet": false,
-  "anzahl": 6,
+  "anzahl": 9,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.9,
+      "tonalitaet": -11.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "asiabulletin.com",
-      "url": "http://www.asiabulletin.com/news/279493525/fuel-shortages-flu-outbreak-deepen-iran-s-winter-crisis"
+      "domain": "nbcnews.com",
+      "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-placed-special-housing-unit-attempting-smuggle-flash-dr-rcna613950"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -9.5,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "keyt.com",
+      "url": "https://keyt.com/news/national-world/cnn-world/2026/12/10/for-the-first-time-the-uk-has-banned-citizens-of-an-entire-country-from-visiting/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.2,
+      "tonalitaet": -7.3,
       "treffer": [
         "sanctions"
       ],
-      "domain": "washingtonexaminer.com",
-      "url": "https://www.washingtonexaminer.com/op-eds/4825137/state-department-reform-offensive-sanctions-diplomacy-geostrategic-impact-metrics/"
+      "domain": "foreignpolicy.com",
+      "url": "https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.9,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "gcaptain.com",
+      "url": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.2,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "gcaptain.com",
+      "url": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "hexham-courant.co.uk",
+      "url": "https://www.hexham-courant.co.uk/news/national/26808410.eritrea-visa-ban-message-nations-co-operate-migrant-returns---turley/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -5.6,
+      "tonalitaet": -4.6,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "ibtimes.co.uk",
-      "url": "https://www.ibtimes.co.uk/britain-russia-war-putin-cyberattack-uk-military-chief-homing-pigeons-1837937"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "indiablooms.com",
-      "url": "https://www.indiablooms.com/world/canada-warns-pakistan-against-harassment-of-citizens-after-intelligence-agency-flags-foreign-interference/details"
+      "domain": "iheart.com",
+      "url": "https://600wmtradio.iheart.com/content/2026-12-10-cyberattacks-shut-down-unemployment-sites-in-multiple-states/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.4,
+      "tonalitaet": -4.2,
       "treffer": [
-        "cyber attack"
+        "cyberattack"
       ],
-      "domain": "swissinfo.ch",
-      "url": "https://www.swissinfo.ch/eng/swiss-economy/nestl%C3%A9-confirms-we-have-been-the-victim-of-a-cyber-attack/92520114"
+      "domain": "kcrg.com",
+      "url": "https://www.kcrg.com/2026/12/10/officials-multiple-states-say-employee-paychecks-might-be-delayed-because-cyberattacks/"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -3.4,
+      "kategorie": "Breite",
+      "tonalitaet": -3.8,
       "treffer": [
-        "government shutdown"
+        "cyberattack"
       ],
-      "domain": "mynspr.org",
-      "url": "https://www.mynspr.org/2026-12-10/with-deadline-looming-lawmakers-race-to-make-deal-to-avert-government-shutdown"
+      "domain": "standard.net",
+      "url": "https://www.standard.net/top-headlines/2026/dec/10/cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multiple-states/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261210133000; erfolglos: 20261210134500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261210211500; erfolglos: 20261210214500: HTTP Error 404: Not Found | 20261210213000: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.5
 }
