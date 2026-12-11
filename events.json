@@ -1,111 +1,129 @@
 {
-  "erstellt_am": "2026-12-11T14:45:38",
+  "erstellt_am": "2026-12-11T22:45:41",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261211133000",
+  "gkg_stand": "20261211210000",
   "veraltet": false,
-  "anzahl": 11,
+  "anzahl": 13,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -10.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "theyeshivaworld.com",
-      "url": "https://www.theyeshivaworld.com/news/general/2635620/luigi-mangione-thrown-into-solitary-confinement-at-brooklyn-federal-jail-over-alleged-usb-smuggling.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -8.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "morungexpress.com",
-      "url": "https://www.morungexpress.com/asian-scam-centres-stole-182-billion-from-americans"
-    },
-    {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.9,
+      "tonalitaet": -11.0,
       "treffer": [
-        "invasion"
+        "military strike"
       ],
-      "domain": "foxnews.com",
-      "url": "https://www.foxnews.com/us/suspects-disguised-amazon-drivers-tie-up-teen-home-invasion-sparking-urgent-holiday-warning-police"
+      "domain": "news4jax.com",
+      "url": "https://www.news4jax.com/news/politics/2026/12/11/latest-us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-eastern-pacific-kills-2-people/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -10.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "iheart.com",
+      "url": "https://wflaorlando.iheart.com/content/2026-12-11-luigi-mangione-moved-to-solitary-after-alleged-smuggling-attempt/"
     },
     {
       "kategorie": "Finanzsystem",
-      "tonalitaet": -6.3,
+      "tonalitaet": -6.4,
       "treffer": [
-        "central bank"
+        "insolvency"
       ],
-      "domain": "russiaherald.com",
-      "url": "http://www.russiaherald.com/news/279497470/ukrainian-central-bank-chief-resigns"
+      "domain": "derbytelegraph.co.uk",
+      "url": "https://www.derbytelegraph.co.uk/news/derby-news/shameless-liar-created-false-identities-11277028"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.1,
+      "tonalitaet": -6.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "cubaheadlines.com",
-      "url": "https://www.cubaheadlines.com/articles/347827"
+      "domain": "channel4.com",
+      "url": "https://www.channel4.com/news/chancellor-john-healey-threatens-iran-with-more-sanctions"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -4.3,
+      "tonalitaet": -5.7,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "newcastleherald.com.au",
-      "url": "https://www.newcastleherald.com.au/story/9407800/czech-interior-ministry-faces-serious-cyberattack/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.0,
-      "treffer": [
-        "hormuz"
-      ],
-      "domain": "dominicanrepublicpost.com",
-      "url": "https://dominicanrepublicpost.com/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know/"
+      "domain": "dailygazette.com",
+      "url": "https://www.dailygazette.com/the_recorder/ap/business/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/article_cac38e74-13df-5452-9ac6-e36dfa1426dc.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.0,
+      "tonalitaet": -5.0,
       "treffer": [
-        "government shutdown"
+        "sanctions"
       ],
-      "domain": "indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/world/us/government-shutdown-2026-explained-why-the-senate-faces-a-midnight-deadline-how-the-funding-bill-could-keep-agencies-open-until-march-19-trumps-role-and-what-happens-next/articleshow/136654632.cms"
+      "domain": "jpost.com",
+      "url": "http://www.jpost.com/opinion/article-917780"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "newser.com",
+      "url": "https://www.newser.com/story/401539/maryland-declares-emergency-in-cyber-attack.html"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "ktvu.com",
+      "url": "https://www.ktvu.com/news/some-unemployment-checks-delayed-cyberattacks-what-know"
     },
     {
       "kategorie": "Finanzsystem",
-      "tonalitaet": -3.5,
+      "tonalitaet": -3.8,
       "treffer": [
         "central bank"
       ],
-      "domain": "hedgeweek.com",
-      "url": "https://hedgeweek.com/news/dutch-treasury-warns-rising-hedge-fund-activity-threatens-bond-market-stability"
+      "domain": "investinglive.com",
+      "url": "https://investinglive.com/central-banks/fed-s-waller-says-he-supported-25-bps-instead-of-50-bps-because-dot-plot-was-appropriately-hawkish/"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.1,
+      "kategorie": "Breite",
+      "tonalitaet": -3.4,
       "treffer": [
-        "red sea"
+        "cyberattack"
       ],
-      "domain": "morungexpress.com",
-      "url": "https://www.morungexpress.com/saudi-led-coalition-announces-destruction-of-houthi-training-camp-military-site"
+      "domain": "news4jax.com",
+      "url": "https://www.news4jax.com/business/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
     },
     {
-      "kategorie": "Energie/Chokepoints",
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "omanobserver.om",
+      "url": "https://www.omanobserver.om/article/1201006/world/region/israeli-change-of-govt-important-chance-for-peace-un"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "kyivpost.com",
+      "url": "https://www.kyivpost.com/post/92736"
+    },
+    {
+      "kategorie": "Breite",
       "tonalitaet": -3.1,
       "treffer": [
-        "crude oil"
+        "cyberattack"
       ],
-      "domain": "tribuneindia.com",
-      "url": "https://www.tribuneindia.com/news/business/sensex-jumps-765-points-nifty-reclaims-25900-on-lower-crude-oil-prices-auto-bank-stocks-rally/"
+      "domain": "whio.com",
+      "url": "https://www.whio.com/news/trending/maryland-first-state-declare-emergency-over-agency-cyberattacks/XHMUBEL7VZE4VFAZOJO2PHIA7U/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261211133000; erfolglos: 20261211134500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261211210000; erfolglos: 20261211214500: HTTP Error 404: Not Found | 20261211213000: HTTP Error 404: Not Found | 20261211211500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.8
 }
