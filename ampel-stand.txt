@@ -8,24 +8,23 @@
 # Wer einen Bericht schreibt, MUSS diese Frage ausdruecklich beantworten;
 # ein unbeantworteter Hinweis ist ein Mangel. Siehe die Regeldateien.
 #
-# Geschrieben am: 2026-12-10T22:49:49+01:00
+# Geschrieben am: 2026-12-11T09:49:22+01:00
 
-Snapshot-Stand: 2026-12-10T22:45:01
+Snapshot-Stand: 2026-12-11T09:45:01
 🟡 GESAMTLAGE: GELB (62 %)
-  ⚪ Kredit: nicht bewertbar
+  🟡 Kredit: GELB (58 %)
   🟢 Funding: GRUEN (2 %)
   🟡 Volatilitaet: GELB (62 %)
   ⚪ Arbeitsmarkt: Kontext, stellt keine Ampel
   ⚪ Energie_Geopolitik: Kontext, stellt keine Ampel
   🟡 Bankensektor: GELB (50 %)
   ⚪ Privater_Kredit: Kontext, stellt keine Ampel
-  Achtung: Kredit nicht bewertbar -- die Leitgroesse fehlt. Ein nicht bewertbarer Kanal zaehlt in Fall (b) der Rot-Regel NICHT mit; eine ausbleibende Hinweis-Zeile ist deshalb kein Entwarnungssignal. Pruefe den letzten BESTAETIGTEN Wert von Hand und beantworte die Frage im Bericht.
   Vergleichsregeln Volatilitaet (Messfeld, OHNE Ampelwirkung):
-    Produktion_K4: aus
-    K1: aus
-    Niveau_22: aus
+    Produktion_K4: an
+    K1: an
+    Niveau_22: an
     Ampel_laufend: an
-    VIX-Anstieg ueber fuenf Handelstage: +42.1 %
+    VIX-Anstieg ueber fuenf Handelstage: +26.9 %
 Vergleichsregeln: Zeile angehaengt
 Kennzahlen-Verlauf: Zeile angehaengt
 Wochenvergleich: Datei neu geschrieben

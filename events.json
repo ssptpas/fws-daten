@@ -1,82 +1,46 @@
 {
-  "erstellt_am": "2026-12-10T22:45:43",
+  "erstellt_am": "2026-12-11T09:45:37",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261210211500",
+  "gkg_stand": "20261211083000",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 7,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -11.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "nbcnews.com",
-      "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-placed-special-housing-unit-attempting-smuggle-flash-dr-rcna613950"
-    },
-    {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -9.5,
+      "tonalitaet": -6.6,
       "treffer": [
-        "red sea"
+        "tanker"
       ],
-      "domain": "keyt.com",
-      "url": "https://keyt.com/news/national-world/cnn-world/2026/12/10/for-the-first-time-the-uk-has-banned-citizens-of-an-entire-country-from-visiting/"
+      "domain": "sentinelassam.com",
+      "url": "https://www.sentinelassam.com/breakingnews/kaliabor-bus-accident-several-injured-as-night-bus-hits-oil-tanker"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "foreignpolicy.com",
-      "url": "https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.9,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "gcaptain.com",
-      "url": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -5.2,
       "treffer": [
-        "drone strike"
+        "sanctions"
       ],
-      "domain": "gcaptain.com",
-      "url": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/"
+      "domain": "stopthedrugwar.org",
+      "url": "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-10-2026"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.8,
+      "tonalitaet": -4.9,
       "treffer": [
         "sanctions"
       ],
-      "domain": "hexham-courant.co.uk",
-      "url": "https://www.hexham-courant.co.uk/news/national/26808410.eritrea-visa-ban-message-nations-co-operate-migrant-returns---turley/"
+      "domain": "morungexpress.com",
+      "url": "https://www.morungexpress.com/us-sanctions-two-senior-al-qaeda-leaders-as-global-terrorists"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -4.6,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.4,
       "treffer": [
-        "cyberattack"
+        "refinery"
       ],
-      "domain": "iheart.com",
-      "url": "https://600wmtradio.iheart.com/content/2026-12-10-cyberattacks-shut-down-unemployment-sites-in-multiple-states/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "kcrg.com",
-      "url": "https://www.kcrg.com/2026/12/10/officials-multiple-states-say-employee-paychecks-might-be-delayed-because-cyberattacks/"
+      "domain": "leadership.ng",
+      "url": "https://leadership.ng/investors-lose-n13-6trn-in-4-days-as-all-share-index-hits-8-month-low/"
     },
     {
       "kategorie": "Breite",
@@ -84,10 +48,28 @@
       "treffer": [
         "cyberattack"
       ],
-      "domain": "standard.net",
-      "url": "https://www.standard.net/top-headlines/2026/dec/10/cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multiple-states/"
+      "domain": "fox21online.com",
+      "url": "https://www.fox21online.com/news/us-world/cyberattacks-are-hitting-state-agencies-many-have-lost-grant-funding-for-web-security/article_492149e6-8d35-5e02-bf9e-1a7f79190588.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/11/the-day-ghanas-payments-faltered-what-must-change-before-the-next-attack-senyo-hosi-writes/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "cairnspost.com.au",
+      "url": "https://www.cairnspost.com.au/business/leaked-memo-reveals-full-scale-of-woolworths-store-chaos-after-massive-cyber-attack/news-story/2cd1f447a5d436dea5dc5fd63652c8bb&memtype=anonymous&mode=premium&nk=020dfffc53df0cc2fbbbac2f1405ce2c-1796977011"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261210211500; erfolglos: 20261210214500: HTTP Error 404: Not Found | 20261210213000: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.5
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261211083000; erfolglos: 20261211084500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
