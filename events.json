@@ -1,75 +1,111 @@
 {
-  "erstellt_am": "2026-12-11T09:45:37",
+  "erstellt_am": "2026-12-11T14:45:38",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261211083000",
+  "gkg_stand": "20261211133000",
   "veraltet": false,
-  "anzahl": 7,
+  "anzahl": 11,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.6,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "sentinelassam.com",
-      "url": "https://www.sentinelassam.com/breakingnews/kaliabor-bus-accident-several-injured-as-night-bus-hits-oil-tanker"
-    },
-    {
       "kategorie": "Policy",
-      "tonalitaet": -5.2,
+      "tonalitaet": -10.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "stopthedrugwar.org",
-      "url": "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-10-2026"
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/general/2635620/luigi-mangione-thrown-into-solitary-confinement-at-brooklyn-federal-jail-over-alleged-usb-smuggling.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.9,
+      "tonalitaet": -8.3,
       "treffer": [
         "sanctions"
       ],
       "domain": "morungexpress.com",
-      "url": "https://www.morungexpress.com/us-sanctions-two-senior-al-qaeda-leaders-as-global-terrorists"
+      "url": "https://www.morungexpress.com/asian-scam-centres-stole-182-billion-from-americans"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.4,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.9,
       "treffer": [
-        "refinery"
+        "invasion"
       ],
-      "domain": "leadership.ng",
-      "url": "https://leadership.ng/investors-lose-n13-6trn-in-4-days-as-all-share-index-hits-8-month-low/"
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/us/suspects-disguised-amazon-drivers-tie-up-teen-home-invasion-sparking-urgent-holiday-warning-police"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -3.8,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -6.3,
       "treffer": [
-        "cyberattack"
+        "central bank"
       ],
-      "domain": "fox21online.com",
-      "url": "https://www.fox21online.com/news/us-world/cyberattacks-are-hitting-state-agencies-many-have-lost-grant-funding-for-web-security/article_492149e6-8d35-5e02-bf9e-1a7f79190588.html"
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279497470/ukrainian-central-bank-chief-resigns"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.6,
+      "tonalitaet": -5.1,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/11/the-day-ghanas-payments-faltered-what-must-change-before-the-next-attack-senyo-hosi-writes/"
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/347827"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.4,
+      "tonalitaet": -4.3,
       "treffer": [
-        "cyber attack"
+        "cyberattack"
       ],
-      "domain": "cairnspost.com.au",
-      "url": "https://www.cairnspost.com.au/business/leaked-memo-reveals-full-scale-of-woolworths-store-chaos-after-massive-cyber-attack/news-story/2cd1f447a5d436dea5dc5fd63652c8bb&memtype=anonymous&mode=premium&nk=020dfffc53df0cc2fbbbac2f1405ce2c-1796977011"
+      "domain": "newcastleherald.com.au",
+      "url": "https://www.newcastleherald.com.au/story/9407800/czech-interior-ministry-faces-serious-cyberattack/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.0,
+      "treffer": [
+        "hormuz"
+      ],
+      "domain": "dominicanrepublicpost.com",
+      "url": "https://dominicanrepublicpost.com/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.0,
+      "treffer": [
+        "government shutdown"
+      ],
+      "domain": "indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/world/us/government-shutdown-2026-explained-why-the-senate-faces-a-midnight-deadline-how-the-funding-bill-could-keep-agencies-open-until-march-19-trumps-role-and-what-happens-next/articleshow/136654632.cms"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.5,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "hedgeweek.com",
+      "url": "https://hedgeweek.com/news/dutch-treasury-warns-rising-hedge-fund-activity-threatens-bond-market-stability"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "morungexpress.com",
+      "url": "https://www.morungexpress.com/saudi-led-coalition-announces-destruction-of-houthi-training-camp-military-site"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "crude oil"
+      ],
+      "domain": "tribuneindia.com",
+      "url": "https://www.tribuneindia.com/news/business/sensex-jumps-765-points-nifty-reclaims-25900-on-lower-crude-oil-prices-auto-bank-stocks-rally/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261211083000; erfolglos: 20261211084500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261211133000; erfolglos: 20261211134500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
