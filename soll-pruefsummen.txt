@@ -28,7 +28,7 @@ fc8cca748e1893705df49042581a6041  gdelt_fetch.py
 
 f9b9f4e7548d695d556c5fc6a49bd0c7  fws-daten/erwartetes-alter.txt
 
-046ad46b6e58f0934d7fb726730fdf41  fws-daten/regeln-1-tagesvollcheck-de.md
+8847cd5110344a55ad32792270fd1115  fws-daten/regeln-1-tagesvollcheck-de.md
 902f9e878d52cbe119a3a4adcdf0c670  fws-daten/regeln-2-mittags-de.md
 7a78c81903862a8b084e77737a24a623  fws-daten/regeln-3-abendlauf-de.md
 912e5278112b8cb8be426929b80c19ce  fws-daten/regeln-4-wochencheck-de.md
