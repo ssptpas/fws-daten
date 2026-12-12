@@ -1,30 +1,21 @@
 {
-  "erstellt_am": "2026-12-12T12:06:49",
+  "erstellt_am": "2026-12-12T14:45:33",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261212111500",
+  "gkg_stand": "20261212130000",
   "veraltet": false,
-  "anzahl": 2,
+  "anzahl": 1,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.5,
+      "kategorie": "Policy",
+      "tonalitaet": -3.2,
       "treffer": [
-        "mandeb",
-        "red sea"
+        "government shutdown"
       ],
-      "domain": "dominicanrepublicpost.com",
-      "url": "https://dominicanrepublicpost.com/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.3,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "siasat.com",
-      "url": "https://www.siasat.com/saudi-arabia-intercepts-houthi-missiles-drones-targeting-riyadh-3599024/"
+      "domain": "wtae.com",
+      "url": "https://www.wtae.com/article/congress-averts-government-shutdown-but-major-legislative-battles-remain/74683419"
     }
   ],
-  "gkg_alter_stunden": -0.1
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261212130000; erfolglos: 20261212134500: HTTP Error 404: Not Found | 20261212133000: HTTP Error 404: Not Found | 20261212131500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.8
 }
