@@ -1,22 +1,22 @@
 Wochenvergleich der Kennzahlen -- auf dem Pi gerechnet, nicht geschaetzt.
-Erzeugt: 2026-12-11T22:45:02
-Vergleich: Lauf vom 2026-11-13T09:45:01 gegen Lauf vom 2026-12-11T22:45:02, tatsaechlicher Abstand 28 Tage
+Erzeugt: 2026-12-12T09:45:02
+Vergleich: Lauf vom 2026-11-14T09:45:01 gegen Lauf vom 2026-12-12T09:45:02, tatsaechlicher Abstand 28 Tage
 Angefragt waren 28 Tage; genommen wurde der naechstgelegene vorhandene Lauf.
 Die Daten in Klammern sind BEOBACHTUNGSDATEN der Werte, nicht die Laufzeitpunkte.
 
-hy_oas                              3.3 (2026-11-11)  ->          3.76 (2026-12-10)   +0.46 Prozentpunkte
-ig_oas                              0.9 (2026-11-11)  ->          0.97 (2026-12-10)   +0.07 Prozentpunkte
-sofr_iorb_bp                       -1.0 (2026-11-10)  ->           0.0 (2026-12-10)   +1 bp
-us_rendite_10j                     4.98 (2026-11-10)  ->          4.93 (2026-12-10)   -0.05 Prozentpunkte
-kbe_drawdown_pct                   -4.5 (2026-11-12)  ->         -14.8 (2026-12-11)   -10.3 Prozentpunkte
-kre_drawdown_pct                   -3.7 (2026-11-12)  ->         -15.6 (2026-12-11)   -11.9 Prozentpunkte
-arcc_drawdown_pct                  -4.8 (2026-11-12)  ->          -5.2 (2026-12-11)   -0.4 Prozentpunkte
-bizd_drawdown_pct                  -7.9 (2026-11-12)  ->         -10.3 (2026-12-11)   -2.4 Prozentpunkte
-vix                               18.94 (2026-11-13)  ->         23.25 (2026-12-11)   +4.31 Punkte  (+22.8 % von 18.94)
-vix_vix3m_ratio                  0.9322 (2026-11-12)  ->          0.96 (2026-12-11)   +0.0278   (+3.0 % von 0.9322)
-rsp_spy_ratio                    0.2915 (2026-11-12)  ->        0.3005 (2026-12-11)   +0.009   (+3.1 % von 0.2915)
+hy_oas                              3.2 (2026-11-12)  ->          3.76 (2026-12-10)   +0.56 Prozentpunkte
+ig_oas                             0.89 (2026-11-12)  ->          0.97 (2026-12-10)   +0.08 Prozentpunkte
+sofr_iorb_bp                        0.0 (2026-11-12)  ->           0.0 (2026-12-10)   +0 bp
+us_rendite_10j                      5.1 (2026-11-12)  ->          4.93 (2026-12-10)   -0.17 Prozentpunkte
+kbe_drawdown_pct                   -4.2 (2026-11-13)  ->         -14.8 (2026-12-11)   -10.6 Prozentpunkte
+kre_drawdown_pct                   -3.4 (2026-11-13)  ->         -15.6 (2026-12-11)   -12.2 Prozentpunkte
+arcc_drawdown_pct                  -4.5 (2026-11-13)  ->          -5.2 (2026-12-11)   -0.7 Prozentpunkte
+bizd_drawdown_pct                  -7.5 (2026-11-13)  ->         -10.3 (2026-12-11)   -2.8 Prozentpunkte
+vix                                19.3 (2026-11-13)  ->         23.25 (2026-12-11)   +3.95 Punkte  (+20.5 % von 19.3)
+vix_vix3m_ratio                   0.936 (2026-11-13)  ->          0.96 (2026-12-11)   +0.024   (+2.6 % von 0.936)
+rsp_spy_ratio                    0.2932 (2026-11-13)  ->        0.3005 (2026-12-11)   +0.0073   (+2.5 % von 0.2932)
 brent_spot                        92.14 (2026-11-11)  ->        101.36 (2026-12-08)   +9.22 USD/Barrel  (+10.0 % von 92.14)
-brent_termin                      96.33 (2026-11-13)  ->         82.82 (2026-12-11)   -13.51 USD/Barrel  (-14.0 % von 96.33)
+brent_termin                      95.84 (2026-11-13)  ->         84.77 (2026-12-11)   -11.07 USD/Barrel  (-11.6 % von 95.84)
 diesel_crack                      82.83 (2026-11-11)  ->          50.9 (2026-12-08)   -31.93 USD/Barrel  (-38.5 % von 82.83)
 initial_claims                   200000 (2026-11-07)  ->      193000.0 (2026-12-05)   -7000 Antraege  (-3.5 % von 200000)
 hormus_transit_ais                    3 (2026-11-08)  ->             2 (2026-12-06)   -1 Schiffe/Tag (AIS-sichtbar)  (-33.3 % von 3)
