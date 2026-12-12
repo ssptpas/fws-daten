@@ -14,7 +14,7 @@
 # Format: md5-Summe, Leerraum, Pfad relativ zu /home/chris. # ist Kommentar.
 # Die Regeldateien stehen mit ihrer Fassung AUF GITHUB, nicht der auf dem Mac.
 
-c1ade26300f6c91c9665a334183bc79d  ampel_logik.py
+005845a1d48ccb290c7530d2f922b817  ampel_logik.py
 2d09148a199a00752b0855e9d87af6f8  test-skript.py
 b2d78c1b0fcb5d55655ebe0bb6864a3c  oel-fortschreiben.py
 a9ba9e113b8cda533da0d798d59a8048  ausgangskontrolle.py
