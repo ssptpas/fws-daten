@@ -1,39 +1,30 @@
 {
-  "erstellt_am": "2026-12-12T11:42:09",
+  "erstellt_am": "2026-12-12T12:06:49",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261212100000",
+  "gkg_stand": "20261212111500",
   "veraltet": false,
-  "anzahl": 3,
+  "anzahl": 2,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.1,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.5,
       "treffer": [
-        "drone strike"
+        "mandeb",
+        "red sea"
       ],
-      "domain": "afghanistannews.net",
-      "url": "http://www.afghanistannews.net/news/279498373/iea-says-ukraine-drone-strikes-cut-russian-oil-output-sharply"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "wardheernews.com",
-      "url": "https://wardheernews.com/the-human-cost-of-authoritarian-legalism-part-vi-consolidating-power-unravelling-somalia/"
+      "domain": "dominicanrepublicpost.com",
+      "url": "https://dominicanrepublicpost.com/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.3,
+      "tonalitaet": -6.3,
       "treffer": [
-        "nuclear weapon"
+        "missile"
       ],
-      "domain": "nuclear-news.net",
-      "url": "https://nuclear-news.net/2026/12/11/2-b1-second-uk-nuclear-weapons-system-calls-spark-backlash-in-scotland/"
+      "domain": "siasat.com",
+      "url": "https://www.siasat.com/saudi-arabia-intercepts-houthi-missiles-drones-targeting-riyadh-3599024/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261212100000; erfolglos: 20261212104500: HTTP Error 404: Not Found | 20261212103000: HTTP Error 404: Not Found | 20261212101500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.7
+  "gkg_alter_stunden": -0.1
 }

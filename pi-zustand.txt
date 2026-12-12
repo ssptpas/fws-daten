@@ -1,17 +1,17 @@
-Zustand des Pi -- geschrieben 2026-12-12T11:43:55+01:00
+Zustand des Pi -- geschrieben 2026-12-12T12:07:15+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 20 minutes
-Letzter Start: 2026-12-12 11:23:52
+Betriebsdauer: up 6 minutes
+Letzter Start: 2026-12-12 12:00:28
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    61.8'C
+Temperatur:    61.3'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       255Mi       1.4Gi       5.6Mi       220Mi       1.6Gi
+   Mem:           1.8Gi       249Mi       1.4Gi       5.6Mi       217Mi       1.6Gi
    Swap:          1.8Gi          0B       1.8Gi
 
 Speicherkarte:
@@ -20,46 +20,46 @@ Speicherkarte:
    /dev/mmcblk0p1  505M   68M  437M  14% /boot/firmware
 
 Kartenmeldungen des Systems (mmc/mmcblk), letzte 10:
-   [    1.113384] mmc-bcm2835 fe300000.mmcnr: DMA channel allocated
-   [    1.178082] mmc0: SDHCI controller on fe340000.mmc [fe340000.mmc] using ADMA
-   [    1.215417] mmc1: new high speed SDIO card at address 0001
-   [    1.331646] mmc0: new UHS-I speed DDR50 SDXC card at address aaaa
-   [    1.332533] mmcblk0: mmc0:aaaa SK64G 59.5 GiB
-   [    1.340028]  mmcblk0: p1 p2
-   [    1.343373] mmcblk0: mmc0:aaaa SK64G 59.5 GiB (quirks 0x00004000)
-   [    2.331547] EXT4-fs (mmcblk0p2): orphan cleanup on readonly fs
-   [    2.332034] EXT4-fs (mmcblk0p2): mounted filesystem 02f61d5e-92cb-4f9c-a781-099d97795020 ro with ordered data mode. Quota mode: none.
-   [    8.369185] EXT4-fs (mmcblk0p2): re-mounted 02f61d5e-92cb-4f9c-a781-099d97795020 r/w.
+   [    1.123716] mmc-bcm2835 fe300000.mmcnr: DMA channel allocated
+   [    1.188149] mmc0: SDHCI controller on fe340000.mmc [fe340000.mmc] using ADMA
+   [    1.230235] mmc1: new high speed SDIO card at address 0001
+   [    1.336913] mmc0: new UHS-I speed DDR50 SDXC card at address aaaa
+   [    1.337794] mmcblk0: mmc0:aaaa SK64G 59.5 GiB
+   [    1.339582]  mmcblk0: p1 p2
+   [    1.339920] mmcblk0: mmc0:aaaa SK64G 59.5 GiB (quirks 0x00004000)
+   [    2.366919] EXT4-fs (mmcblk0p2): orphan cleanup on readonly fs
+   [    2.367424] EXT4-fs (mmcblk0p2): mounted filesystem 02f61d5e-92cb-4f9c-a781-099d97795020 ro with ordered data mode. Quota mode: none.
+   [    8.313779] EXT4-fs (mmcblk0p2): re-mounted 02f61d5e-92cb-4f9c-a781-099d97795020 r/w.
 
 Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
-   Dec 12 11:02:25 RaspberryPi-4b kernel: pci_bus 0000:01: supply vpcie3v3 not found, using dummy regulator
-   Dec 12 11:02:25 RaspberryPi-4b kernel: pci_bus 0000:01: supply vpcie3v3aux not found, using dummy regulator
-   Dec 12 11:02:25 RaspberryPi-4b kernel: pci_bus 0000:01: supply vpcie12v not found, using dummy regulator
-   Dec 12 11:02:26 RaspberryPi-4b systemd-udevd[342]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
-   Dec 12 11:02:26 RaspberryPi-4b systemd-udevd[342]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 The line has no effect any more, dropping.
-   Dec 12 11:02:26 RaspberryPi-4b systemd-udevd[342]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
-   Dec 12 11:02:26 RaspberryPi-4b systemd-udevd[342]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 The line has no effect any more, dropping.
-   Dec 12 11:02:26 RaspberryPi-4b kernel: snd_bcm2835: module is from the staging directory, the quality is unknown, you have been warned.
-   Dec 12 11:02:27 RaspberryPi-4b kernel: hci_uart_bcm serial0-0: supply vbat not found, using dummy regulator
-   Dec 12 11:02:27 RaspberryPi-4b kernel: hci_uart_bcm serial0-0: supply vddio not found, using dummy regulator
-   Dec 12 11:02:27 RaspberryPi-4b kernel: vc_sm_cma: module is from the staging directory, the quality is unknown, you have been warned.
-   Dec 12 11:02:27 RaspberryPi-4b kernel: bcm2835_mmal_vchiq: module is from the staging directory, the quality is unknown, you have been warned.
-   Dec 12 11:02:27 RaspberryPi-4b kernel: bcm2835_v4l2: module is from the staging directory, the quality is unknown, you have been warned.
-   Dec 12 11:02:27 RaspberryPi-4b kernel: bcm2835_codec: module is from the staging directory, the quality is unknown, you have been warned.
-   Dec 12 11:02:27 RaspberryPi-4b kernel: bcm2835_isp: module is from the staging directory, the quality is unknown, you have been warned.
-   Dec 12 11:02:33 RaspberryPi-4b (uetoothd)[554]: bluetooth.service: ConfigurationDirectory 'bluetooth' already exists but the mode is different. (File system: 755 ConfigurationDirectoryMode: 555)
-   Dec 12 11:02:35 RaspberryPi-4b bluetoothd[554]: Failed to set mode: Failed (0x03)
-   Dec 12 11:02:40 RaspberryPi-4b generate[682]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
-   Dec 12 11:02:42 RaspberryPi-4b generate[774]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
-   Dec 12 11:02:44 RaspberryPi-4b generate[866]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
-   Dec 12 11:02:45 RaspberryPi-4b generate[958]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
-   Dec 12 11:02:47 RaspberryPi-4b wpa_supplicant[618]: nl80211: kernel reports: Registration to specific type not supported
-   Dec 12 11:02:50 RaspberryPi-4b wpa_supplicant[618]: bgscan simple: Failed to enable signal strength monitoring
-   Dec 12 11:02:53 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
-   Dec 12 11:02:53 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
-   Dec 12 11:02:53 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
-   Dec 12 11:02:53 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
-   Dec 12 11:02:54 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
+   Dec 12 11:48:05 RaspberryPi-4b kernel: pci_bus 0000:01: supply vpcie3v3 not found, using dummy regulator
+   Dec 12 11:48:05 RaspberryPi-4b kernel: pci_bus 0000:01: supply vpcie3v3aux not found, using dummy regulator
+   Dec 12 11:48:05 RaspberryPi-4b kernel: pci_bus 0000:01: supply vpcie12v not found, using dummy regulator
+   Dec 12 11:48:05 RaspberryPi-4b systemd-udevd[348]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+   Dec 12 11:48:05 RaspberryPi-4b systemd-udevd[348]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 The line has no effect any more, dropping.
+   Dec 12 11:48:05 RaspberryPi-4b systemd-udevd[348]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+   Dec 12 11:48:05 RaspberryPi-4b systemd-udevd[348]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 The line has no effect any more, dropping.
+   Dec 12 11:48:06 RaspberryPi-4b kernel: snd_bcm2835: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 11:48:06 RaspberryPi-4b kernel: hci_uart_bcm serial0-0: supply vbat not found, using dummy regulator
+   Dec 12 11:48:06 RaspberryPi-4b kernel: hci_uart_bcm serial0-0: supply vddio not found, using dummy regulator
+   Dec 12 11:48:06 RaspberryPi-4b kernel: vc_sm_cma: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 11:48:07 RaspberryPi-4b kernel: bcm2835_mmal_vchiq: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 11:48:07 RaspberryPi-4b kernel: bcm2835_v4l2: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 11:48:07 RaspberryPi-4b kernel: bcm2835_isp: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 11:48:07 RaspberryPi-4b kernel: bcm2835_codec: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 11:48:13 RaspberryPi-4b (uetoothd)[555]: bluetooth.service: ConfigurationDirectory 'bluetooth' already exists but the mode is different. (File system: 755 ConfigurationDirectoryMode: 555)
+   Dec 12 11:48:15 RaspberryPi-4b bluetoothd[555]: Failed to set mode: Failed (0x03)
+   Dec 12 11:48:21 RaspberryPi-4b generate[684]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+   Dec 12 11:48:22 RaspberryPi-4b generate[776]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+   Dec 12 11:48:24 RaspberryPi-4b generate[868]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+   Dec 12 11:48:26 RaspberryPi-4b generate[960]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+   Dec 12 11:48:27 RaspberryPi-4b wpa_supplicant[620]: nl80211: kernel reports: Registration to specific type not supported
+   Dec 12 11:48:30 RaspberryPi-4b wpa_supplicant[620]: bgscan simple: Failed to enable signal strength monitoring
+   Dec 12 11:48:35 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
+   Dec 12 11:48:35 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
+   Dec 12 11:48:35 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
+   Dec 12 11:48:35 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
+   Dec 12 11:48:35 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
 
 Fehlgeschlagene Dienste:
      UNIT LOAD ACTIVE SUB DESCRIPTION
@@ -80,7 +80,7 @@ Pruefsummen der Regeldateien (md5, Fassung wie auf GitHub):
 912e5278112b8cb8be426929b80c19ce  regeln-4-wochencheck-de.md
 
 Pruefsummen der Skripte (md5, Fassung wie auf dem Pi):
-c1ade26300f6c91c9665a334183bc79d  ampel_logik.py
+005845a1d48ccb290c7530d2f922b817  ampel_logik.py
 2d09148a199a00752b0855e9d87af6f8  test-skript.py
 b2d78c1b0fcb5d55655ebe0bb6864a3c  oel-fortschreiben.py
 260f7593f36ce7366649f7c22de85a2e  fruehwarnsystem.sh
