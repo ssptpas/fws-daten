@@ -1,10 +1,10 @@
 {
-  "erstellt_am": "2026-12-12T09:45:34",
+  "erstellt_am": "2026-12-12T11:42:09",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261212084500",
+  "gkg_stand": "20261212100000",
   "veraltet": false,
-  "anzahl": 11,
+  "anzahl": 3,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
@@ -12,103 +12,28 @@
       "treffer": [
         "drone strike"
       ],
-      "domain": "shanghainews.net",
-      "url": "http://www.shanghainews.net/news/279498373/iea-says-ukraine-drone-strikes-cut-russian-oil-output-sharply"
+      "domain": "afghanistannews.net",
+      "url": "http://www.afghanistannews.net/news/279498373/iea-says-ukraine-drone-strikes-cut-russian-oil-output-sharply"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.8,
+      "tonalitaet": -5.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "london-now.co.uk",
-      "url": "https://www.london-now.co.uk/news/26795801.international-court-rules-myanmar-committed-genocide/"
+      "domain": "wardheernews.com",
+      "url": "https://wardheernews.com/the-human-cost-of-authoritarian-legalism-part-vi-consolidating-power-unravelling-somalia/"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -5.7,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.3,
       "treffer": [
-        "public health emergency"
+        "nuclear weapon"
       ],
-      "domain": "cyprus-mail.com",
-      "url": "https://cyprus-mail.com/2026/12/12/powerful-explosion-rips-through-industrial-area-in-serbia"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "chronicle.lu",
-      "url": "https://www.chronicle.lu/category/international/65216"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/world/5351787-us-steps-pressure-change-cuban-leadership"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "mandeb",
-        "red sea"
-      ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/arab-world/5351789-al-alimi-yemenis-chose-defend-their-freedom-against-iranian-project"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "hormuz",
-        "red sea"
-      ],
-      "domain": "indiatimes.com",
-      "url": "https://timesofindia.indiatimes.com/defence/international/radar-lock-mistaken-identity-what-may-have-caused-us-f-16-loss-near-hormuz/articleshow/136675285.cms"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "hormuz",
-        "mandeb",
-        "red sea"
-      ],
-      "domain": "geo.tv",
-      "url": "https://www.geo.tv/latest/694794-instability-in-hormuz-red-sea-grave-threat-to-global-energy-security-pakistan-warns-un"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "azfamily.com",
-      "url": "https://www.azfamily.com/2026/12/12/arizona-cybersecurity-chief-says-cyberattack-attempts-state-are-constant/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "singletonargus.com.au",
-      "url": "https://www.singletonargus.com.au/story/9407913/woolworths-cyber-attacks-disrupt-livestock-supply-chain/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "livemint.com",
-      "url": "https://www.livemint.com/opinion/online-views/israel-govt-netanyahu-exit-trump-cuba-ai-models-pm-modi-data-breach-11797055049349.html"
+      "domain": "nuclear-news.net",
+      "url": "https://nuclear-news.net/2026/12/11/2-b1-second-uk-nuclear-weapons-system-calls-spark-backlash-in-scotland/"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261212100000; erfolglos: 20261212104500: HTTP Error 404: Not Found | 20261212103000: HTTP Error 404: Not Found | 20261212101500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.7
 }

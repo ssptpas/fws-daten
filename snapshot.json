@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-12T09:45:02",
+  "erstellt_am": "2026-12-12T11:41:40",
   "reihen": {
     "HY_OAS": {
       "wert": "3.76",
@@ -318,6 +318,7 @@
         }
       ],
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell) (letzte 7 Handelstage)",
+      "kalender": "Tage ohne US-Aktienhandel (NYSE-Feiertage, Wochenende) ausgeschlossen, Liste bis 2028-12-31",
       "hinweis": "fuer die Alarm-Persistenzregel (zwei Schlusskurse in Folge ueber 30) und fuer die Vergleichsregeln (Anstieg ueber fuenf Handelstage an zwei Schlusskursen); nie aus dem Gedaechtnis schaetzen"
     },
     "HY_OAS_Historie": {
