@@ -1,47 +1,94 @@
 {
-  "erstellt_am": "2026-12-13T09:45:32",
+  "erstellt_am": "2026-12-13T14:45:35",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261213084500",
+  "gkg_stand": "20261213130000",
   "veraltet": false,
-  "anzahl": 4,
+  "anzahl": 9,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -12.7,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "local12.com",
-      "url": "https://local12.com/news/local/cincinnati-man-laseneca-baber-charged-after-child-shot-during-mount-airy-home-invasion"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -12.5,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "theage.com.au",
-      "url": "https://www.theage.com.au/national/shelves-empty-after-cyberattack-20261213-p61m3t.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.4,
-      "treffer": [
-        "refinery"
-      ],
-      "domain": "sentinelassam.com",
-      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/illegal-sand-mining-ravages-golaghat-rivers-threatens-lives-and-wildlife"
-    },
-    {
       "kategorie": "Policy",
-      "tonalitaet": -4.6,
+      "tonalitaet": -8.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "zerohedge.com",
-      "url": "https://www.zerohedge.com/geopolitical/sarkozy-did-it-libya-now-macron-admits-french-personnel-are-ukraine"
+      "domain": "islamicinvitationturkey.com",
+      "url": "https://www.islamicinvitationturkey.com/irans-baqaei-condemns-us-economic-pressure-as-white-collar-crime/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -7.0,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "dailyrecord.co.uk",
+      "url": "https://www.dailyrecord.co.uk/news/uk-world-news/six-children-elderly-man-killed-37973077"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "islamicinvitationturkey.com",
+      "url": "https://www.islamicinvitationturkey.com/irgc-three-more-tankers-suffer-explosions-in-strait-of-hormuz-despite-u-s-military-escort/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279501058/what-to-know-about-the-eu-split-on-russian-visa-restrictions"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279501058/what-to-know-about-the-eu-split-on-russian-visa-restrictions"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "krmg.com",
+      "url": "https://krmg.com/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279501077/world-uyghur-congress-intensifies-international-campaign-against-china-over-human-rights-concerns"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "malaysiasun.com",
+      "url": "http://www.malaysiasun.com/news/279501077/world-uyghur-congress-intensifies-international-campaign-against-china-over-human-rights-concerns"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "ballistic"
+      ],
+      "domain": "bostonglobe.com",
+      "url": "https://www.bostonglobe.com/2026/12/13/nation/ai-police-tools-solve-gun-crime/"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261213130000; erfolglos: 20261213134500: HTTP Error 404: Not Found | 20261213133000: HTTP Error 404: Not Found | 20261213131500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.8
 }
