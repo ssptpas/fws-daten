@@ -1,94 +1,48 @@
 {
-  "erstellt_am": "2026-12-13T14:45:35",
+  "erstellt_am": "2026-12-13T22:45:34",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261213130000",
+  "gkg_stand": "20261213210000",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 4,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -8.0,
+      "tonalitaet": -10.3,
       "treffer": [
         "sanctions"
       ],
-      "domain": "islamicinvitationturkey.com",
-      "url": "https://www.islamicinvitationturkey.com/irans-baqaei-condemns-us-economic-pressure-as-white-collar-crime/"
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/liveblogs/live-blog/2636053/iran-shutdown-tehran-orders-second-nationwide-closure-this-week-as-trump-maintains-economic-pressure.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.9,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.0,
+      "tonalitaet": -5.9,
       "treffer": [
         "red sea"
       ],
-      "domain": "dailyrecord.co.uk",
-      "url": "https://www.dailyrecord.co.uk/news/uk-world-news/six-children-elderly-man-killed-37973077"
+      "domain": "abc30.com",
+      "url": "https://abc30.com/post/new-israel-prime-minister-gadi-eisenkot-announces-inquiry-security-failures-during-october-7th-attack/20157696/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.6,
+      "tonalitaet": -3.4,
       "treffer": [
-        "hormuz",
-        "tanker"
+        "oil field"
       ],
-      "domain": "islamicinvitationturkey.com",
-      "url": "https://www.islamicinvitationturkey.com/irgc-three-more-tankers-suffer-explosions-in-strait-of-hormuz-despite-u-s-military-escort/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279501058/what-to-know-about-the-eu-split-on-russian-visa-restrictions"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "russiaherald.com",
-      "url": "http://www.russiaherald.com/news/279501058/what-to-know-about-the-eu-split-on-russian-visa-restrictions"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "krmg.com",
-      "url": "https://krmg.com/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279501077/world-uyghur-congress-intensifies-international-campaign-against-china-over-human-rights-concerns"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "malaysiasun.com",
-      "url": "http://www.malaysiasun.com/news/279501077/world-uyghur-congress-intensifies-international-campaign-against-china-over-human-rights-concerns"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "ballistic"
-      ],
-      "domain": "bostonglobe.com",
-      "url": "https://www.bostonglobe.com/2026/12/13/nation/ai-police-tools-solve-gun-crime/"
+      "domain": "maritime-executive.com",
+      "url": "https://maritime-executive.com/article/cross-gulf-smuggling-continues-despite-the-war"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261213130000; erfolglos: 20261213134500: HTTP Error 404: Not Found | 20261213133000: HTTP Error 404: Not Found | 20261213131500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261213210000; erfolglos: 20261213214500: HTTP Error 404: Not Found | 20261213213000: HTTP Error 404: Not Found | 20261213211500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.8
 }
