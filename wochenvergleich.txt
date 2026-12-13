@@ -1,6 +1,6 @@
 Wochenvergleich der Kennzahlen -- auf dem Pi gerechnet, nicht geschaetzt.
-Erzeugt: 2026-12-12T22:45:01
-Vergleich: Lauf vom 2026-11-14T09:45:01 gegen Lauf vom 2026-12-12T22:45:01, tatsaechlicher Abstand 28 Tage
+Erzeugt: 2026-12-13T09:45:02
+Vergleich: Lauf vom 2026-11-15T09:45:02 gegen Lauf vom 2026-12-13T09:45:02, tatsaechlicher Abstand 28 Tage
 Angefragt waren 28 Tage; genommen wurde der naechstgelegene vorhandene Lauf.
 Die Daten in Klammern sind BEOBACHTUNGSDATEN der Werte, nicht die Laufzeitpunkte.
 
@@ -16,7 +16,7 @@ vix                                19.3 (2026-11-13)  ->         23.25 (2026-12-
 vix_vix3m_ratio                   0.936 (2026-11-13)  ->          0.96 (2026-12-11)   +0.024   (+2.6 % von 0.936)
 rsp_spy_ratio                    0.2932 (2026-11-13)  ->        0.3005 (2026-12-11)   +0.0073   (+2.5 % von 0.2932)
 brent_spot                        92.14 (2026-11-11)  ->        101.36 (2026-12-08)   +9.22 USD/Barrel  (+10.0 % von 92.14)
-brent_termin                      95.84 (2026-11-13)  ->         84.77 (2026-12-11)   -11.07 USD/Barrel  (-11.6 % von 95.84)
+brent_termin                      95.84 (2026-11-13)  ->         83.04 (2026-12-11)   -12.8 USD/Barrel  (-13.4 % von 95.84)
 diesel_crack                      82.83 (2026-11-11)  ->          50.9 (2026-12-08)   -31.93 USD/Barrel  (-38.5 % von 82.83)
 initial_claims                   200000 (2026-11-07)  ->      193000.0 (2026-12-05)   -7000 Antraege  (-3.5 % von 200000)
 hormus_transit_ais                    3 (2026-11-08)  ->             2 (2026-12-06)   -1 Schiffe/Tag (AIS-sichtbar)  (-33.3 % von 3)

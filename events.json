@@ -1,93 +1,47 @@
 {
-  "erstellt_am": "2026-12-12T22:45:34",
+  "erstellt_am": "2026-12-13T09:45:32",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261212210000",
+  "gkg_stand": "20261213084500",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 4,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.9,
+      "tonalitaet": -12.7,
       "treffer": [
         "invasion"
       ],
-      "domain": "pjmedia.com",
-      "url": "https://pjmedia.com/catherinesalgado/2026/12/12/election-reform-trump-administration-aims-to-remove-illegal-aliens-from-census-n4960313"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "nvdaily.com",
-      "url": "https://www.nvdaily.com/associated_press_national/heres-what-to-know-about-the-deadly-blasts-at-a-serbian-explosives-factory/article_926b2103-7c64-5693-b30a-e028ed7d7003.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "aol.com",
-      "url": "https://www.aol.com/articles/deadly-blasts-level-explosives-factory-184932000.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "thedailyblog.co.nz",
-      "url": "https://thedailyblog.co.nz/un-rights-chief-warns-of-worsening-conflicts-shrinking-freedoms-un-news/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "chinanationalnews.com",
-      "url": "http://www.chinanationalnews.com/news/279499932/china-expanding-economic-retaliation-toolkit-raises-risks-for-us-supply-chains-report"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "breitbart.com",
-      "url": "https://www.breitbart.com/middle-east/2026/12/12/watch-nycs-muslim-mayor-zohran-mamdani-botches-hanukkah-speech-blames-jewish-speechwriter/"
+      "domain": "local12.com",
+      "url": "https://local12.com/news/local/cincinnati-man-laseneca-baber-charged-after-child-shot-during-mount-airy-home-invasion"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -4.0,
+      "tonalitaet": -12.5,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "portstephensexaminer.com.au",
-      "url": "https://www.portstephensexaminer.com.au/story/9407950/fears-cyberattacks-here-to-stay-as-hacks-deepen/"
+      "domain": "theage.com.au",
+      "url": "https://www.theage.com.au/national/shelves-empty-after-cyberattack-20261213-p61m3t.html"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -4.0,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.4,
       "treffer": [
-        "cyberattack"
+        "refinery"
       ],
-      "domain": "moreechampion.com.au",
-      "url": "https://www.moreechampion.com.au/story/9407950/fears-cyberattacks-here-to-stay-as-hacks-deepen/"
+      "domain": "sentinelassam.com",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/illegal-sand-mining-ravages-golaghat-rivers-threatens-lives-and-wildlife"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.1,
+      "tonalitaet": -4.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "chinanationalnews.com",
-      "url": "http://www.chinanationalnews.com/news/279499775/wuc-condemns-new-chinese-regulations-restricting-uyghur-language-religious-freedom"
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/geopolitical/sarkozy-did-it-libya-now-macron-admits-french-personnel-are-ukraine"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261212210000; erfolglos: 20261212214500: HTTP Error 404: Not Found | 20261212213000: HTTP Error 404: Not Found | 20261212211500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.8
+  "gkg_alter_stunden": 0.0
 }

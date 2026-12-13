@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-12T22:45:01",
+  "erstellt_am": "2026-12-13T09:45:02",
   "reihen": {
     "HY_OAS": {
       "wert": "3.76",
@@ -33,7 +33,7 @@
     },
     "IORB": {
       "wert": "4.15",
-      "beobachtungsdatum": "2026-12-12",
+      "beobachtungsdatum": "2026-12-13",
       "quelle": "FRED",
       "hinweis": "FRED fuehrt bereits einen Wert zum 2026-12-14; hier steht der heute gueltige"
     },
@@ -601,7 +601,7 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 84.77,
+      "wert": 83.04,
       "beobachtungsdatum": "2026-12-11",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
