@@ -1,177 +1,148 @@
 {
-  "erstellt_am": "2026-12-14T09:45:33",
+  "erstellt_am": "2026-12-14T14:46:08",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261214081500",
+  "gkg_stand": "20261214130000",
   "veraltet": false,
-  "anzahl": 18,
+  "anzahl": 15,
   "ereignisse": [
     {
-      "kategorie": "Breite",
-      "tonalitaet": -17.1,
+      "kategorie": "Policy",
+      "tonalitaet": -7.9,
       "treffer": [
-        "cyber attack"
+        "sanctions"
       ],
-      "domain": "cedarnews.net",
-      "url": "https://cedarnews.net/newstasks/1280904/woolworths-shares-tumble-financial-fallout-cyber-attack/"
+      "domain": "businessden.com",
+      "url": "https://businessden.com/judge-blocks-the-4m-sale-of-vail-condos-after-court-challenge/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "dominicanrepublicpost.com",
+      "url": "https://dominicanrepublicpost.com/uk-accuses-russia-of-cyberattack-on-energy-sector/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.6,
+      "tonalitaet": -5.0,
       "treffer": [
-        "red sea"
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "trinidadtimes.com",
+      "url": "http://www.trinidadtimes.com/news/279502565/us-denies-iranian-claims-of-five-oil-tankers-hitting-mines-in-strait-of-hormuz"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "dailyadvertiser.com.au",
+      "url": "https://www.dailyadvertiser.com.au/story/9409098/uk-leader-blames-russia-for-energy-sector-cyberattack/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "krmg.com",
+      "url": "https://krmg.com/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "sanctions"
       ],
       "domain": "hngnews.com",
-      "url": "http://www.hngnews.com/nation_world/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military/article_477ee900-f994-5c5e-821c-4f4a57a8853b.html"
+      "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-7-24-a-m-est/article_2b7dba43-44f0-5140-b99c-00d651c0bc39.html"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.5,
+      "kategorie": "Policy",
+      "tonalitaet": -4.2,
       "treffer": [
-        "red sea"
-      ],
-      "domain": "wral.com",
-      "url": "https://www.wral.com/news/ap/9d585-iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -8.3,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/arab-world/5352416-pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-rallies-expand"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.3,
-      "treffer": [
-        "red sea"
+        "sanctions"
       ],
       "domain": "clickondetroit.com",
-      "url": "https://www.clickondetroit.com/news/world/2026/12/14/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-us-military-and-other-mideast-news/"
+      "url": "https://www.clickondetroit.com/news/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.1,
+      "kategorie": "Policy",
+      "tonalitaet": -4.1,
       "treffer": [
-        "red sea"
+        "sanctions"
       ],
-      "domain": "dailytimes.com.pk",
-      "url": "https://dailytimes.com.pk/1595713/saudi-led-coalition-says-houthi-drone-intercepted-over-riyadh/"
+      "domain": "durangoherald.com",
+      "url": "https://www.durangoherald.com/articles/associated-press/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.1,
+      "kategorie": "Policy",
+      "tonalitaet": -4.0,
       "treffer": [
-        "hormuz",
-        "tanker"
+        "sanctions"
       ],
-      "domain": "dailytimes.com.pk",
-      "url": "https://dailytimes.com.pk/1595771/three-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/"
+      "domain": "channelnewsasia.com",
+      "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.0,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "nzherald.co.nz",
+      "url": "https://www.nzherald.co.nz/world/uk-accuses-russia-of-cyberattack-on-energy-sector/5HQE2N6YRVD5LBAB4GRIM7CWJI/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "huffingtonpost.co.uk",
+      "url": "https://www.huffingtonpost.co.uk/entry/britain-not-ready-for-war-in-1000-days-just-as-burnham-confirms-russian-cyberattack_uk_6b1fa6d4e4b06df78a80ffa7"
     },
     {
       "kategorie": "Finanzsystem",
-      "tonalitaet": -6.9,
+      "tonalitaet": -3.3,
       "treffer": [
         "central bank"
       ],
-      "domain": "jpost.com",
-      "url": "https://www.jpost.com/middle-east/article-918099"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -6.6,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "theguardian.com",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict"
+      "domain": "punchng.com",
+      "url": "https://punchng.com/inec-to-release-voter-register-tuesday/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.3,
+      "tonalitaet": -3.1,
       "treffer": [
         "sanctions"
       ],
-      "domain": "greekherald.com",
-      "url": "http://www.greekherald.com/news/279502282/iran-will-never-yield-to-us-economic-pressure-sanctions-or-blockade-araghchi"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.3,
-      "treffer": [
-        "hormuz",
-        "tanker"
-      ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/gulf/5352395-kuwait-condemns-iranian-attacks-its-territory-tanker-hit-near-strait-hormuz"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "wtok.com",
-      "url": "https://www.wtok.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "refinery",
-        "tanker"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/14/nupeng-tanker-drivers-branch-takes-back-10-dissidents-2/"
+      "domain": "actmedia.eu",
+      "url": "https://actmedia.eu/financial-and-banking/competition-council-wins-all-lawsuits-concerning-suspension-of-decision-to-sanction-10-banks/123148"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.6,
+      "tonalitaet": -3.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "moneycontrol.com",
-      "url": "https://www.moneycontrol.com/world/uk-almost-certain-russia-behind-cyberattack-on-energy-sector-says-burnham-article-14103241.html"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.5,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "techtimes.com",
-      "url": "https://www.techtimes.com/articles/332536/20261214/after-cyberattacks-17-states-trump-cybersecurity-memo-orders-30-day-system-map-no-new-funding.htm"
+      "domain": "wesh.com",
+      "url": "https://www.wesh.com/article/british-leader-russia-cyberattack-june/74693010"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.4,
+      "tonalitaet": -3.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "politico.eu",
-      "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.4,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "wral.com",
-      "url": "https://www.wral.com/news/ap/be2cb-the-saudi-crown-prince-is-missing-the-g20-in-florida-as-houthi-attacks-hurt-the-kingdoms-economy/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.2,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "sydneysun.com",
-      "url": "http://www.sydneysun.com/news/279501981/australian-retail-giant-woolworths-reports-117-mln-usd-in-lost-sales-following-cyberattack"
+      "domain": "mynbc5.com",
+      "url": "https://www.mynbc5.com/article/british-leader-russia-cyberattack-june/74693010"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261214081500; erfolglos: 20261214084500: HTTP Error 404: Not Found | 20261214083000: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.5
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261214130000; erfolglos: 20261214134500: HTTP Error 404: Not Found | 20261214133000: HTTP Error 404: Not Found | 20261214131500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.8
 }
