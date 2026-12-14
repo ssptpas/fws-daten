@@ -1,48 +1,177 @@
 {
-  "erstellt_am": "2026-12-13T22:45:34",
+  "erstellt_am": "2026-12-14T09:45:33",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261213210000",
+  "gkg_stand": "20261214081500",
   "veraltet": false,
-  "anzahl": 4,
+  "anzahl": 18,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -10.3,
+      "kategorie": "Breite",
+      "tonalitaet": -17.1,
       "treffer": [
-        "sanctions"
+        "cyber attack"
       ],
-      "domain": "theyeshivaworld.com",
-      "url": "https://www.theyeshivaworld.com/news/liveblogs/live-blog/2636053/iran-shutdown-tehran-orders-second-nationwide-closure-this-week-as-trump-maintains-economic-pressure.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade"
+      "domain": "cedarnews.net",
+      "url": "https://cedarnews.net/newstasks/1280904/woolworths-shares-tumble-financial-fallout-cyber-attack/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.9,
+      "tonalitaet": -8.6,
       "treffer": [
         "red sea"
       ],
-      "domain": "abc30.com",
-      "url": "https://abc30.com/post/new-israel-prime-minister-gadi-eisenkot-announces-inquiry-security-failures-during-october-7th-attack/20157696/"
+      "domain": "hngnews.com",
+      "url": "http://www.hngnews.com/nation_world/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military/article_477ee900-f994-5c5e-821c-4f4a57a8853b.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.5,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "wral.com",
+      "url": "https://www.wral.com/news/ap/9d585-iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -8.3,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "aawsat.com",
+      "url": "https://english.aawsat.com/arab-world/5352416-pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-rallies-expand"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.3,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "clickondetroit.com",
+      "url": "https://www.clickondetroit.com/news/world/2026/12/14/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-us-military-and-other-mideast-news/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.1,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "dailytimes.com.pk",
+      "url": "https://dailytimes.com.pk/1595713/saudi-led-coalition-says-houthi-drone-intercepted-over-riyadh/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -7.1,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "dailytimes.com.pk",
+      "url": "https://dailytimes.com.pk/1595771/three-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -6.9,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "jpost.com",
+      "url": "https://www.jpost.com/middle-east/article-918099"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -6.6,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "greekherald.com",
+      "url": "http://www.greekherald.com/news/279502282/iran-will-never-yield-to-us-economic-pressure-sanctions-or-blockade-araghchi"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.3,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "aawsat.com",
+      "url": "https://english.aawsat.com/gulf/5352395-kuwait-condemns-iranian-attacks-its-territory-tanker-hit-near-strait-hormuz"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -5.4,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "wtok.com",
+      "url": "https://www.wtok.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "refinery",
+        "tanker"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/14/nupeng-tanker-drivers-branch-takes-back-10-dissidents-2/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/world/uk-almost-certain-russia-behind-cyberattack-on-energy-sector-says-burnham-article-14103241.html"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.5,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "techtimes.com",
+      "url": "https://www.techtimes.com/articles/332536/20261214/after-cyberattacks-17-states-trump-cybersecurity-memo-orders-30-day-system-map-no-new-funding.htm"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "politico.eu",
+      "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/"
     },
     {
       "kategorie": "Energie/Chokepoints",
       "tonalitaet": -3.4,
       "treffer": [
-        "oil field"
+        "red sea"
       ],
-      "domain": "maritime-executive.com",
-      "url": "https://maritime-executive.com/article/cross-gulf-smuggling-continues-despite-the-war"
+      "domain": "wral.com",
+      "url": "https://www.wral.com/news/ap/be2cb-the-saudi-crown-prince-is-missing-the-g20-in-florida-as-houthi-attacks-hurt-the-kingdoms-economy/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.2,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "sydneysun.com",
+      "url": "http://www.sydneysun.com/news/279501981/australian-retail-giant-woolworths-reports-117-mln-usd-in-lost-sales-following-cyberattack"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261213210000; erfolglos: 20261213214500: HTTP Error 404: Not Found | 20261213213000: HTTP Error 404: Not Found | 20261213211500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.8
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261214081500; erfolglos: 20261214084500: HTTP Error 404: Not Found | 20261214083000: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.5
 }
