@@ -1,175 +1,121 @@
 {
-  "erstellt_am": "2026-12-14T22:46:30",
+  "erstellt_am": "2026-12-15T09:46:18",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261214210000",
+  "gkg_stand": "20261215080000",
   "veraltet": false,
-  "anzahl": 18,
+  "anzahl": 12,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -9.4,
+      "tonalitaet": -6.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "weeklyblitz.net",
-      "url": "https://weeklyblitz.net/2026/12/15/uk-commodore-explains-why-eu-nato-wont-be-ready-for-war-even-in-10-years/"
+      "domain": "geo.tv",
+      "url": "https://www.geo.tv/latest/695139-pakistan-saudi-arabia-among-eight-nations-raise-alarm-over-military-escalation-in-sudan"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -9.3,
+      "tonalitaet": -6.2,
       "treffer": [
         "sanctions"
       ],
-      "domain": "dunyanews.tv",
-      "url": "https://dunyanews.tv/en/World/988297-kuwait-condemns-iranian-strikes-vows-to-protect-sovereignty-and-vital"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -8.9,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "algemeiner.com",
-      "url": "https://www.algemeiner.com/2026/12/14/pro-hezbollah-rioters-block-roads-near-lebanons-central-bank-rallies-spread/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.5,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-14-saudi-airstrikes-worsen-yemens-humanitarian-energy-crises.html"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -7.2,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "wmur.com",
-      "url": "https://www.wmur.com/article/nasa-agencies-hit-by-ai-assisted-cyberattacks/74696802"
+      "domain": "malverngazette.co.uk",
+      "url": "https://www.malverngazette.co.uk/news/26815224.west-mercia-police-officer-nick-peacock-sex-suspect-duty/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.0,
+      "tonalitaet": -6.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "breitbart.com",
-      "url": "https://www.breitbart.com/europe/2026/12/14/britain-says-it-detected-first-known-cyber-attack-by-russia-against-its-energy-system/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.5,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "goskagit.com",
-      "url": "http://www.goskagit.com/news/nation/iran-says-its-behind-a-drone-attack-on-air-base-in-kuwait-used-by-us/article_62480c9c-e348-5cab-a62a-f0fb3eda0a69.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.5,
-      "treffer": [
-        "refinery"
-      ],
-      "domain": "finchannel.com",
-      "url": "https://finchannel.com/texas-mass-tort-claims-the-difference-between-a-crowd-of-lawsuits-and-a-proven-case/145198/americas/america/2026/12/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "koreaherald.com",
-      "url": "https://www.koreaherald.com/article/10969090"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.7,
-      "treffer": [
-        "mandeb",
-        "red sea"
-      ],
-      "domain": "socialistalternative.org",
-      "url": "https://www.socialistalternative.org/2026/12/14/the-era-of-imperialist-decline-marxist-perspectives/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "weeklyblitz.net",
-      "url": "https://weeklyblitz.net/2026/12/15/why-is-kaliningrad-becoming-a-potential-flashpoint-between-russia-and-nato/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "koreaherald.com",
-      "url": "https://www.koreaherald.com/article/10969106"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "foxnews.com",
-      "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.3,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "courant.com",
-      "url": "https://www.courant.com/2026/12/14/ct-unemployment-system-down-after-possible-cyberattack-payments-on-hold/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "jpost.com",
-      "url": "https://www.jpost.com/middle-east/article-918197"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "econotimes.com",
-      "url": "https://econotimes.com/Robbins-Geller-Notice-Lists-Jan-19-Alibaba-Lead-Plaintiff-Deadline-1786470"
+      "domain": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/trump-putin-zelenskyy-end-ukraine-war-1838722"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.3,
+      "tonalitaet": -5.9,
       "treffer": [
         "missile"
       ],
-      "domain": "washingtonexaminer.com",
-      "url": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4831830/nato-response-russian-missiles-poland-deterrence-by-punishment-imposes-costs/"
+      "domain": "ktvo.com",
+      "url": "https://www.ktvo.com/news/nation-world/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/article_1173274a-ba29-5483-b25e-dc4090f60440.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.8,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "goskagit.com",
+      "url": "http://www.goskagit.com/news/nation/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/article_9d26d712-0783-50f1-92d5-1b659583bd94.html"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.9,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/empty-shelves-online-shopping-halted-cyberattack-disrupts-stores-across-australia/articleshow/136749262.cms"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.0,
+      "tonalitaet": -4.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "themunicheye.com",
-      "url": "https://themunicheye.com/eu-foreign-ministers-plan-new-sanctions-package-against-russia-35609"
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279503389/uk-sanctions-russian-security-agency-over-cyberattack"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "siasat.com",
+      "url": "https://www.siasat.com/qatari-tanker-hit-in-hormuz-iran-to-break-us-naval-blockade-3601672/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "theuknews.com",
+      "url": "http://www.theuknews.com/news/279504522/g20-exposes-competing-approaches-to-ending-russia-war-in-ukraine"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "opec"
+      ],
+      "domain": "iranoilgas.com",
+      "url": "https://www.iranoilgas.com/news/details.aspx?id=29284&title=Iran+crude+output+as+reported+by+OPEC+(November+update)+(Report)"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "opec"
+      ],
+      "domain": "iranoilgas.com",
+      "url": "https://www.iranoilgas.com/news/details.aspx?id=29285&title=Iranian+heavy+oil+price+at+over+$81+in+November:+OPEC+data"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "livelaw.in",
+      "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-state-notify-labs-govt-private-hospitals-conducting-doping-test-562562"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261214210000; erfolglos: 20261214214500: HTTP Error 404: Not Found | 20261214213000: HTTP Error 404: Not Found | 20261214211500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261215080000; erfolglos: 20261215084500: HTTP Error 404: Not Found | 20261215083000: HTTP Error 404: Not Found | 20261215081500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.8
 }
