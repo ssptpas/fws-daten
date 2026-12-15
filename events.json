@@ -1,83 +1,109 @@
 {
-  "erstellt_am": "2026-12-15T09:46:18",
+  "erstellt_am": "2026-12-15T14:46:07",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261215080000",
+  "gkg_stand": "20261215134500",
   "veraltet": false,
-  "anzahl": 12,
+  "anzahl": 13,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.4,
+      "tonalitaet": -7.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "geo.tv",
-      "url": "https://www.geo.tv/latest/695139-pakistan-saudi-arabia-among-eight-nations-raise-alarm-over-military-escalation-in-sudan"
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279505055/french-broadcaster-fined-over-criticism-of-kiev"
     },
     {
       "kategorie": "Policy",
+      "tonalitaet": -7.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279505053/west-funding-kiev-hunt-for-russian-journalists-moscow"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.8,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/15/sudanese-military-drone-strikes-on-a-paramilitary-camp-in-darfur-kills-at-least-160-officials-say"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -6.6,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "arkansasonline.com",
+      "url": "https://www.arkansasonline.com/news/2026/dec/15/pro-hezbollah-protests-expand-in-beirut/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -6.2,
       "treffer": [
-        "sanctions"
+        "invasion"
       ],
-      "domain": "malverngazette.co.uk",
-      "url": "https://www.malverngazette.co.uk/news/26815224.west-mercia-police-officer-nick-peacock-sex-suspect-duty/"
+      "domain": "onenewspage.com",
+      "url": "https://www.onenewspage.com/story/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summ-4ce3c15d/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.0,
+      "tonalitaet": -5.8,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ibtimes.co.uk",
-      "url": "https://www.ibtimes.co.uk/trump-putin-zelenskyy-end-ukraine-war-1838722"
+      "domain": "arkansasonline.com",
+      "url": "https://www.arkansasonline.com/news/2026/dec/15/eu-lays-sanctions-on-iran-cyber-unit/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.9,
+      "tonalitaet": -5.6,
       "treffer": [
-        "missile"
+        "invasion"
       ],
-      "domain": "ktvo.com",
-      "url": "https://www.ktvo.com/news/nation-world/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/article_1173274a-ba29-5483-b25e-dc4090f60440.html"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.8,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "goskagit.com",
-      "url": "http://www.goskagit.com/news/nation/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/article_9d26d712-0783-50f1-92d5-1b659583bd94.html"
+      "domain": "metro.co.uk",
+      "url": "https://metro.co.uk/2026/12/15/uk-homes-set-a-rat-invasion-this-christmas-29850304/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -4.9,
+      "tonalitaet": -5.2,
       "treffer": [
-        "cyberattack"
+        "cyber attack"
       ],
-      "domain": "indiatimes.com",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/empty-shelves-online-shopping-halted-cyberattack-disrupts-stores-across-australia/articleshow/136749262.cms"
+      "domain": "beveragedaily.com",
+      "url": "https://www.beveragedaily.com/Article/2026/12/15/lucozade-and-ribena-owner-hit-by-cyber-attack/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.6,
+      "tonalitaet": -5.1,
       "treffer": [
         "sanctions"
       ],
-      "domain": "russiaherald.com",
-      "url": "http://www.russiaherald.com/news/279503389/uk-sanctions-russian-security-agency-over-cyberattack"
+      "domain": "rte.ie",
+      "url": "https://www.rte.ie/news/middle-east/2026/1215/1602971-israel-eu/"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.2,
+      "kategorie": "Policy",
+      "tonalitaet": -4.9,
       "treffer": [
-        "hormuz",
-        "tanker"
+        "sanctions"
       ],
-      "domain": "siasat.com",
-      "url": "https://www.siasat.com/qatari-tanker-hit-in-hormuz-iran-to-break-us-naval-blockade-3601672/"
+      "domain": "hurriyetdailynews.com",
+      "url": "https://www.hurriyetdailynews.com/israels-new-fm-says-critics-on-settler-violence-right-230597"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.8,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "mynspr.org",
+      "url": "https://www.mynspr.org/npr-news/2026-12-15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores"
     },
     {
       "kategorie": "Policy",
@@ -85,37 +111,18 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "theuknews.com",
-      "url": "http://www.theuknews.com/news/279504522/g20-exposes-competing-approaches-to-ending-russia-war-in-ukraine"
+      "domain": "rediff.com",
+      "url": "https://www.rediff.com/business/report/why-are-you-not-touching-top-management/20261215.htm"
     },
     {
-      "kategorie": "Energie/Chokepoints",
+      "kategorie": "Finanzsystem",
       "tonalitaet": -3.4,
       "treffer": [
-        "opec"
+        "central bank"
       ],
-      "domain": "iranoilgas.com",
-      "url": "https://www.iranoilgas.com/news/details.aspx?id=29284&title=Iran+crude+output+as+reported+by+OPEC+(November+update)+(Report)"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "opec"
-      ],
-      "domain": "iranoilgas.com",
-      "url": "https://www.iranoilgas.com/news/details.aspx?id=29285&title=Iranian+heavy+oil+price+at+over+$81+in+November:+OPEC+data"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "livelaw.in",
-      "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-state-notify-labs-govt-private-hospitals-conducting-doping-test-562562"
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/Spanish-banks-show-resilience-despite-external-risks-central-bank-says-1786823"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261215080000; erfolglos: 20261215084500: HTTP Error 404: Not Found | 20261215083000: HTTP Error 404: Not Found | 20261215081500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.8
+  "gkg_alter_stunden": 0.0
 }
