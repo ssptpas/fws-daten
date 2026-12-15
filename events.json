@@ -1,128 +1,84 @@
 {
-  "erstellt_am": "2026-12-15T14:46:07",
+  "erstellt_am": "2026-12-15T22:45:51",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261215134500",
+  "gkg_stand": "20261215213000",
   "veraltet": false,
-  "anzahl": 13,
+  "anzahl": 8,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.6,
+      "tonalitaet": -10.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279505055/french-broadcaster-fined-over-criticism-of-kiev"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -7.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279505053/west-funding-kiev-hunt-for-russian-journalists-moscow"
+      "domain": "antonyloewenstein.com",
+      "url": "https://antonyloewenstein.com/sydneys-2ser-radio-on-israelpalestine-bds-and-global-justice/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.8,
+      "tonalitaet": -8.0,
       "treffer": [
         "drone strike"
       ],
-      "domain": "winnipegfreepress.com",
-      "url": "https://www.winnipegfreepress.com/world/2026/12/15/sudanese-military-drone-strikes-on-a-paramilitary-camp-in-darfur-kills-at-least-160-officials-say"
+      "domain": "mymotherlode.com",
+      "url": "https://mymotherlode.com/news/world/11391799/sudanese-army-drone-strikes-kill-at-least-160-fighters-at-darfur-camp-officials-say.html"
     },
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -6.6,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.9,
       "treffer": [
-        "central bank"
+        "refinery"
       ],
-      "domain": "arkansasonline.com",
-      "url": "https://www.arkansasonline.com/news/2026/dec/15/pro-hezbollah-protests-expand-in-beirut/"
+      "domain": "theeagleonline.com.ng",
+      "url": "https://theeagleonline.com.ng/sylva-appears-in-uk-court-seeks-bail-over-lung-cancer-diagnosis/"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.2,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "onenewspage.com",
-      "url": "https://www.onenewspage.com/story/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summ-4ce3c15d/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "arkansasonline.com",
-      "url": "https://www.arkansasonline.com/news/2026/dec/15/eu-lays-sanctions-on-iran-cyber-unit/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
+      "kategorie": "Breite",
       "tonalitaet": -5.6,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "metro.co.uk",
-      "url": "https://metro.co.uk/2026/12/15/uk-homes-set-a-rat-invasion-this-christmas-29850304/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "beveragedaily.com",
-      "url": "https://www.beveragedaily.com/Article/2026/12/15/lucozade-and-ribena-owner-hit-by-cyber-attack/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "rte.ie",
-      "url": "https://www.rte.ie/news/middle-east/2026/1215/1602971-israel-eu/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "hurriyetdailynews.com",
-      "url": "https://www.hurriyetdailynews.com/israels-new-fm-says-critics-on-settler-violence-right-230597"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.8,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "mynspr.org",
-      "url": "https://www.mynspr.org/npr-news/2026-12-15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores"
+      "domain": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.1,
+      "tonalitaet": -4.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "rediff.com",
-      "url": "https://www.rediff.com/business/report/why-are-you-not-touching-top-management/20261215.htm"
+      "domain": "mymotherlode.com",
+      "url": "https://mymotherlode.com/news/world/11391722/serbia-blasts-deal-a-blow-to-its-prized-defense-industry-at-a-critical-moment-for-europe.html"
     },
     {
-      "kategorie": "Finanzsystem",
+      "kategorie": "Policy",
+      "tonalitaet": -3.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20261216/4533298.html"
+    },
+    {
+      "kategorie": "Breite",
       "tonalitaet": -3.4,
       "treffer": [
-        "central bank"
+        "cyberattack"
       ],
-      "domain": "econotimes.com",
-      "url": "https://econotimes.com/Spanish-banks-show-resilience-despite-external-risks-central-bank-says-1786823"
+      "domain": "brisbanetimes.com.au",
+      "url": "https://www.brisbanetimes.com.au/national/authorities-target-criminal-gangs-in-cyberattack-probe-20261216-p61mry.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/15/i-wont-hesitate-to-take-action-mahama-warns-underperforming-public-officials/"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261215213000; erfolglos: 20261215214500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
