@@ -1,111 +1,110 @@
 {
-  "erstellt_am": "2026-12-16T09:45:39",
+  "erstellt_am": "2026-12-16T14:46:12",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261216083000",
+  "gkg_stand": "20261216134500",
   "veraltet": false,
   "anzahl": 11,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -12.4,
+      "tonalitaet": -8.9,
       "treffer": [
         "sanctions"
       ],
-      "domain": "mensxp.com",
-      "url": "https://www.mensxp.com/entertainment/hollywood/187279-avengers-doomsday-rotten-tomatoes-score-lowest-rated-mcu-films.html"
+      "domain": "dailycamera.com",
+      "url": "https://www.dailycamera.com/2026/12/16/colorado-rep-brandi-bradley-harassment-report/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.8,
+      "tonalitaet": -6.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "civilbeat.org",
-      "url": "https://www.civilbeat.org/2026/12/prosecutor-ag-slam-changing-definition-of-repeat-offender/"
+      "domain": "ukiahdailyjournal.com",
+      "url": "https://www.ukiahdailyjournal.com/2026/12/16/from-the-desk-of-making-america-poor-again-2/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -6.2,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "punchng.com",
+      "url": "https://punchng.com/from-security-votes-to-missing-oil-funds-10-key-public-accountability-suits-filed-by-serap/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -5.9,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "beveragedaily.com",
+      "url": "https://www.beveragedaily.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.2,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "reflector.com",
+      "url": "http://www.reflector.com/news/national/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/article_efd2c2e9-44d7-5a76-a9d3-96e14fd6bf06.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.2,
+      "tonalitaet": -4.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "blueprint.ng",
-      "url": "https://blueprint.ng/2027-nhrc-electoral-hub-demand-tougher-action-against-violence-targeting-women-in-politics/"
+      "domain": "lbc.co.uk",
+      "url": "https://www.lbc.co.uk/article/significant-sanctions-against-households-that-fail-to-pay-new-150-bbc-tax-5HjdpYp_2/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.2,
+      "tonalitaet": -3.8,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "thenation.com",
+      "url": "https://www.thenation.com/article/society/samanth-subramanian-web-beneath-the-waves-subsea-cables/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "lbc.co.uk",
+      "url": "https://www.lbc.co.uk/article/burnham-trump-leak-uk-ambassador-memo-5HjdpYx_2/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.6,
       "treffer": [
         "refinery"
       ],
       "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/16/former-goldman-sachs-banker-asante-berko-sentenced-to-10-years-in-jail-50000-fine-and-2-5-million-in-forfeiture-for-bribing-ghanaian-officials-7/"
+      "url": "https://www.ghanamma.com/2026/12/16/former-tor-boss-asante-berko-jailed-for-10-years-in-us-over-aksa-bribery-scheme-2/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.7,
+      "tonalitaet": -3.2,
       "treffer": [
         "sanctions"
       ],
-      "domain": "birminghammail.co.uk",
-      "url": "https://www.birminghammail.co.uk/news/midlands-news/andy-burnham-confirms-significant-sanctions-35061472"
+      "domain": "renewamerica.com",
+      "url": "https://www.renewamerica.com/columns/kincaid/261216"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.1,
+      "tonalitaet": -3.1,
       "treffer": [
-        "sanctions"
+        "tariffs"
       ],
-      "domain": "countypress.co.uk",
-      "url": "https://www.countypress.co.uk/news/national/26821881.leak-uk-ambassadors-note-trump-lead-criminal-sanctions---burnham/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "halesowennews.co.uk",
-      "url": "https://www.halesowennews.co.uk/news/national/26821881.leak-uk-ambassadors-note-trump-lead-criminal-sanctions---burnham/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.9,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "arkansasonline.com",
-      "url": "https://www.arkansasonline.com/news/2026/dec/16/cyberattack-leaves-shelves-empty/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279506894/saudi-led-coalition-intercepts-houthi-cruise-missile-targeting-riyadh"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/16/cedi-depreciation-to-push-up-petrol-lpg-prices-despite-lower-global-product-costs-11/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/16/bbc-lawyers-to-question-trump-under-oath-next-month-in-defamation-case-19/"
+      "domain": "dailycamera.com",
+      "url": "https://www.dailycamera.com/2026/12/16/trump-illegal-tariffs-refunds-trade/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261216083000; erfolglos: 20261216084500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
