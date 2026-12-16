@@ -1,110 +1,177 @@
 {
-  "erstellt_am": "2026-12-16T14:46:12",
+  "erstellt_am": "2026-12-16T22:45:53",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261216134500",
+  "gkg_stand": "20261216210000",
   "veraltet": false,
-  "anzahl": 11,
+  "anzahl": 18,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -8.9,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -12.4,
       "treffer": [
-        "sanctions"
+        "invasion"
       ],
-      "domain": "dailycamera.com",
-      "url": "https://www.dailycamera.com/2026/12/16/colorado-rep-brandi-bradley-harassment-report/"
+      "domain": "mix1069.com",
+      "url": "https://www.mix1069.com/2026/12/16/elderly-peoria-home-invasion-suspect-can-remain-free-before-trial-appeals-court-rules/"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -6.4,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.0,
       "treffer": [
-        "sanctions"
+        "tanker"
       ],
-      "domain": "ukiahdailyjournal.com",
-      "url": "https://www.ukiahdailyjournal.com/2026/12/16/from-the-desk-of-making-america-poor-again-2/"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -6.2,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "punchng.com",
-      "url": "https://punchng.com/from-security-votes-to-missing-oil-funds-10-key-public-accountability-suits-filed-by-serap/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "beveragedaily.com",
-      "url": "https://www.beveragedaily.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/"
+      "domain": "maritime-executive.com",
+      "url": "https://maritime-executive.com/article/russias-shadow-fleet-tanker-to-remain-in-uk-detention-despite-concerns"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.2,
+      "tonalitaet": -7.7,
       "treffer": [
-        "missile"
+        "invasion"
       ],
-      "domain": "reflector.com",
-      "url": "http://www.reflector.com/news/national/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/article_efd2c2e9-44d7-5a76-a9d3-96e14fd6bf06.html"
+      "domain": "iheart.com",
+      "url": "https://star991hawaii.iheart.com/content/2026-12-16-watch-the-killers-guitarist-dave-keuning-reveals-terrifying-home-invasion/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.0,
+      "tonalitaet": -6.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "lbc.co.uk",
-      "url": "https://www.lbc.co.uk/article/significant-sanctions-against-households-that-fail-to-pay-new-150-bbc-tax-5HjdpYp_2/"
+      "domain": "znsbahamas.com",
+      "url": "https://znsbahamas.com/us-state-department-imposes-visa-restrictions-on-bahamian-individuals-and-companies/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.8,
+      "tonalitaet": -6.4,
       "treffer": [
         "red sea"
       ],
-      "domain": "thenation.com",
-      "url": "https://www.thenation.com/article/society/samanth-subramanian-web-beneath-the-waves-subsea-cables/"
+      "domain": "theamericanconservative.com",
+      "url": "https://www.theamericanconservative.com/iran-war-day-292-iran-considering-preemptive-action-against-u-s/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.0,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "maritime-executive.com",
+      "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.6,
+      "tonalitaet": -5.8,
       "treffer": [
         "sanctions"
       ],
-      "domain": "lbc.co.uk",
-      "url": "https://www.lbc.co.uk/article/burnham-trump-leak-uk-ambassador-memo-5HjdpYx_2/"
+      "domain": "radaronline.com",
+      "url": "https://radaronline.com/p/bill-oreilly-confronted-with-his-own-fox-news-clip-slamming-obama-over-putin-as-newsnation-host-presses-him-on-trump/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/16/pending-trial-puts-sensitive-records-beyond-rti-reach-says-sc"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.2,
+      "treffer": [
+        "hormuz"
+      ],
+      "domain": "maritime-executive.com",
+      "url": "https://maritime-executive.com/article/irgc-pushes-myths-about-mines-in-the-strait-of-hormuz"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.8,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "breitbart.com",
+      "url": "https://www.breitbart.com/tech/2026/12/16/metlife-confirms-hackers-stole-u-s-customer-data-in-cyberattack/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "thetrucker.com",
+      "url": "https://www.thetrucker.com/trucking-news/equipment-tech/beyond-the-logbook-what-eld-tampering-reveals-about-trucking-safety"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "oilprice.com",
+      "url": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "mandeb",
+        "red sea",
+        "tanker"
+      ],
+      "domain": "maritime-executive.com",
+      "url": "https://maritime-executive.com/article/tanker-sinks-after-attack-in-the-red-sea"
     },
     {
       "kategorie": "Energie/Chokepoints",
       "tonalitaet": -3.6,
       "treffer": [
-        "refinery"
+        "mandeb"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/16/former-tor-boss-asante-berko-jailed-for-10-years-in-us-over-aksa-bribery-scheme-2/"
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/world/un-chiefs-farewell-presser-puts-him-defensive-over-officials-antisemitism-controversy"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "oilprice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html"
     },
     {
       "kategorie": "Policy",
       "tonalitaet": -3.2,
       "treffer": [
-        "sanctions"
+        "state of emergency"
       ],
-      "domain": "renewamerica.com",
-      "url": "https://www.renewamerica.com/columns/kincaid/261216"
+      "domain": "govtech.com",
+      "url": "https://www.govtech.com/security/missouri-declares-state-of-emergency-amid-reports-of-ai-cyber-attacks"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "theuknews.com",
+      "url": "http://www.theuknews.com/news/279507969/all-12-indian-seafarers-safe-after-oil-tanker-sustains-damage-near-iraq-sonowal"
     },
     {
       "kategorie": "Policy",
       "tonalitaet": -3.1,
       "treffer": [
-        "tariffs"
+        "sanctions"
       ],
-      "domain": "dailycamera.com",
-      "url": "https://www.dailycamera.com/2026/12/16/trump-illegal-tariffs-refunds-trade/"
+      "domain": "breitbart.com",
+      "url": "https://www.breitbart.com/europe/2026/12/16/leaked-memo-angry-bird-trump-holding-up-peace-in-ukraine-said-top-british-diplomat/"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261216210000; erfolglos: 20261216214500: HTTP Error 404: Not Found | 20261216213000: HTTP Error 404: Not Found | 20261216211500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.8
 }
