@@ -1,58 +1,142 @@
 {
-  "erstellt_am": "2026-12-17T09:45:41",
+  "erstellt_am": "2026-12-17T14:46:17",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261217083000",
+  "gkg_stand": "20261217130000",
   "veraltet": false,
-  "anzahl": 5,
+  "anzahl": 14,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.9,
+      "tonalitaet": -6.5,
       "treffer": [
         "missile"
       ],
       "domain": "kyivpost.com",
-      "url": "https://www.kyivpost.com/post/93186"
+      "url": "https://www.kyivpost.com/post/93228"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -6.1,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "surinenglish.com",
+      "url": "https://www.surinenglish.com/spain/aena-been-cyberattack-20261217000500-nt.html"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.7,
+      "tonalitaet": -6.1,
       "treffer": [
-        "shelling"
+        "nuclear weapon"
       ],
-      "domain": "arabnews.com",
-      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-israeli-shelling-of-un-peacekeeping-facility-in-southern-syria-3016793"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "kyivpost.com",
-      "url": "https://www.kyivpost.com/post/93189"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "keyt.com",
-      "url": "https://keyt.com/news/national-world/cnn-world/2026/12/16/former-marine-accused-of-training-chinese-military-pilots-has-been-extradited-to-the-us/"
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.1,
+      "tonalitaet": -5.9,
       "treffer": [
-        "hormuz",
+        "mandeb",
+        "red sea"
+      ],
+      "domain": "asiaone.com",
+      "url": "https://www.asiaone.com:443/asia/saudi-arabia-intercepts-2-ballistic-missiles-fired-houthi-rebels-and-other-middle-east-news"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "mandeb",
+        "red sea",
+        "suez"
+      ],
+      "domain": "goskagit.com",
+      "url": "http://www.goskagit.com/news/nation/israel-advances-approval-for-more-settler-homes-in-the-west-bank-and-other-mideast-news/article_0b68b9fe-f2bf-547d-9b81-57a17bb8ff4e.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "themoscowtimes.com",
+      "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.4,
+      "treffer": [
+        "red sea",
         "tanker"
       ],
-      "domain": "deccanchronicle.com",
-      "url": "https://www.deccanchronicle.com/world/saudi-arabia-intercepts-houthi-missiles-tanker-hit-in-strait-of-hormuz-2014786"
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/seven-missing-after-fire-breaks-out-on-tanker-off-djiboutis-coast-3/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -5.2,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "nltimes.nl",
+      "url": "https://nltimes.nl/2026/12/17/rising-ai-driven-cyberattacks-fuel-500-data-breaches-week-data-authority-says"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "internazionale.it",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/eu-sanctions-kyrgyzstan-s-biggest-private-bank-over-russia-sanctions-evasion"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/brazil-central-bank-lifts-inflation-112102000.html"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "americanthinker.com",
+      "url": "https://www.americanthinker.com/articles/2026/12/a-first-tate-of-things-to-come/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.8,
+      "treffer": [
+        "refinery"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/if-the-bribe-was-paid-here-why-is-only-the-payer-in-prison-3/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "irishtimes.com",
+      "url": "https://www.irishtimes.com/ireland/2026/12/17/chay-bowess-wife-says-family-income-stopped-as-result-of-eu-sanctions/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/bank-england-wrong-foots-investors-120939000.html"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261217083000; erfolglos: 20261217084500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261217130000; erfolglos: 20261217134500: HTTP Error 404: Not Found | 20261217133000: HTTP Error 404: Not Found | 20261217131500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.8
 }
