@@ -1,177 +1,58 @@
 {
-  "erstellt_am": "2026-12-16T22:45:53",
+  "erstellt_am": "2026-12-17T09:45:41",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261216210000",
+  "gkg_stand": "20261217083000",
   "veraltet": false,
-  "anzahl": 18,
+  "anzahl": 5,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -12.4,
+      "tonalitaet": -5.9,
       "treffer": [
-        "invasion"
+        "missile"
       ],
-      "domain": "mix1069.com",
-      "url": "https://www.mix1069.com/2026/12/16/elderly-peoria-home-invasion-suspect-can-remain-free-before-trial-appeals-court-rules/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.0,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "maritime-executive.com",
-      "url": "https://maritime-executive.com/article/russias-shadow-fleet-tanker-to-remain-in-uk-detention-despite-concerns"
+      "domain": "kyivpost.com",
+      "url": "https://www.kyivpost.com/post/93186"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.7,
+      "tonalitaet": -5.7,
       "treffer": [
-        "invasion"
+        "shelling"
       ],
-      "domain": "iheart.com",
-      "url": "https://star991hawaii.iheart.com/content/2026-12-16-watch-the-killers-guitarist-dave-keuning-reveals-terrifying-home-invasion/"
+      "domain": "arabnews.com",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-israeli-shelling-of-un-peacekeeping-facility-in-southern-syria-3016793"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "kyivpost.com",
+      "url": "https://www.kyivpost.com/post/93189"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.5,
+      "tonalitaet": -3.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "znsbahamas.com",
-      "url": "https://znsbahamas.com/us-state-department-imposes-visa-restrictions-on-bahamian-individuals-and-companies/"
+      "domain": "keyt.com",
+      "url": "https://keyt.com/news/national-world/cnn-world/2026/12/16/former-marine-accused-of-training-chinese-military-pilots-has-been-extradited-to-the-us/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.4,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "theamericanconservative.com",
-      "url": "https://www.theamericanconservative.com/iran-war-day-292-iran-considering-preemptive-action-against-u-s/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.0,
+      "tonalitaet": -3.1,
       "treffer": [
         "hormuz",
         "tanker"
       ],
-      "domain": "maritime-executive.com",
-      "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "radaronline.com",
-      "url": "https://radaronline.com/p/bill-oreilly-confronted-with-his-own-fox-news-clip-slamming-obama-over-putin-as-newsnation-host-presses-him-on-trump/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "newindianexpress.com",
-      "url": "https://www.newindianexpress.com/india/2026/Dec/16/pending-trial-puts-sensitive-records-beyond-rti-reach-says-sc"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "hormuz"
-      ],
-      "domain": "maritime-executive.com",
-      "url": "https://maritime-executive.com/article/irgc-pushes-myths-about-mines-in-the-strait-of-hormuz"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.8,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "breitbart.com",
-      "url": "https://www.breitbart.com/tech/2026/12/16/metlife-confirms-hackers-stole-u-s-customer-data-in-cyberattack/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "thetrucker.com",
-      "url": "https://www.thetrucker.com/trucking-news/equipment-tech/beyond-the-logbook-what-eld-tampering-reveals-about-trucking-safety"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "oilprice.com",
-      "url": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.9,
-      "treffer": [
-        "mandeb",
-        "red sea",
-        "tanker"
-      ],
-      "domain": "maritime-executive.com",
-      "url": "https://maritime-executive.com/article/tanker-sinks-after-attack-in-the-red-sea"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "mandeb"
-      ],
-      "domain": "foxnews.com",
-      "url": "https://www.foxnews.com/world/un-chiefs-farewell-presser-puts-him-defensive-over-officials-antisemitism-controversy"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.4,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "oilprice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.2,
-      "treffer": [
-        "state of emergency"
-      ],
-      "domain": "govtech.com",
-      "url": "https://www.govtech.com/security/missouri-declares-state-of-emergency-amid-reports-of-ai-cyber-attacks"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "theuknews.com",
-      "url": "http://www.theuknews.com/news/279507969/all-12-indian-seafarers-safe-after-oil-tanker-sustains-damage-near-iraq-sonowal"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "breitbart.com",
-      "url": "https://www.breitbart.com/europe/2026/12/16/leaked-memo-angry-bird-trump-holding-up-peace-in-ukraine-said-top-british-diplomat/"
+      "domain": "deccanchronicle.com",
+      "url": "https://www.deccanchronicle.com/world/saudi-arabia-intercepts-houthi-missiles-tanker-hit-in-strait-of-hormuz-2014786"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 3 Viertelstunde(n) auf 20261216210000; erfolglos: 20261216214500: HTTP Error 404: Not Found | 20261216213000: HTTP Error 404: Not Found | 20261216211500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.8
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261217083000; erfolglos: 20261217084500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
