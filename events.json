@@ -1,75 +1,65 @@
 {
-  "erstellt_am": "2026-12-18T14:45:52",
+  "erstellt_am": "2026-12-18T22:45:44",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261218133000",
+  "gkg_stand": "20261218214500",
   "veraltet": false,
-  "anzahl": 7,
+  "anzahl": 6,
   "ereignisse": [
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "thenassauguardian.com",
-      "url": "https://www.thenassauguardian.com/news/bcc-says-country-needs-to-brace-for-more-disturbing-revelations/article_146fbcb2-aa73-4890-9609-b0155df0ce00.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "theleader.info",
-      "url": "https://theleader.info/2026/12/18/reports-of-arms-transiting-to-sudan-revive-questions-over-algiers-regional-role/"
-    },
     {
       "kategorie": "Policy",
       "tonalitaet": -5.1,
       "treffer": [
-        "sanctions"
+        "coup"
       ],
-      "domain": "newsweek.com",
-      "url": "https://www.newsweek.com/us-fugitive-andrew-mahn-business-norway-escape-russia-12838874"
+      "domain": "worldtribune.com",
+      "url": "https://worldtribune.com/james-howard-kunstler-predicts-disorderly-winter-trump-will-save-america-from-vote-fraud-coup/"
     },
     {
-      "kategorie": "Finanzsystem",
+      "kategorie": "Policy",
+      "tonalitaet": -4.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/18/mtn-ghana-outage-triggers-political-fallout-6/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/18/this-saturday-on-newsfile-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage-2/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "myjoyonline.com",
+      "url": "https://www.myjoyonline.com/this-saturday-on-newsfile-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage/"
+    },
+    {
+      "kategorie": "Breite",
       "tonalitaet": -4.3,
       "treffer": [
-        "central bank"
+        "cyberattack"
       ],
-      "domain": "thenassauguardian.com",
-      "url": "https://www.thenassauguardian.com/opinion/bahamas-under-threat/article_fc728885-86c6-4d72-ac02-af7ef207d28f.html"
+      "domain": "wbj.pl",
+      "url": "https://wbj.pl/business/orlen-after-cyberattack-all-fuel-bases-restored-1034892"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -4.2,
+      "kategorie": "Breite",
+      "tonalitaet": -3.0,
       "treffer": [
-        "sanctions"
+        "cyber attack"
       ],
-      "domain": "newsweek.com",
-      "url": "https://www.newsweek.com/us-issues-warning-for-havana-protests-amid-reports-of-military-plans-12838868"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "washingtonexaminer.com",
-      "url": "https://www.washingtonexaminer.com/op-eds/4836719/g20-miami-2026-us-economic-statecraft/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.4,
-      "treffer": [
-        "ballistic"
-      ],
-      "domain": "aol.co.uk",
-      "url": "https://www.aol.co.uk/articles/putins-ally-issues-horror-ballistic-123400000.html"
+      "domain": "juneesoutherncross.com.au",
+      "url": "https://www.juneesoutherncross.com.au/story/9411785/woolworths-cyber-attack-leaves-shelves-bare-before-christmas/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261218133000; erfolglos: 20261218134500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
