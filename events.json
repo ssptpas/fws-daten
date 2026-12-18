@@ -1,37 +1,19 @@
 {
-  "erstellt_am": "2026-12-17T22:45:43",
+  "erstellt_am": "2026-12-18T09:45:34",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261217214500",
+  "gkg_stand": "20261218083000",
   "veraltet": false,
-  "anzahl": 13,
+  "anzahl": 12,
   "ereignisse": [
     {
-      "kategorie": "Breite",
-      "tonalitaet": -10.3,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "cinaradio.com",
-      "url": "https://www.cinaradio.com/2026/12/17/canadas-carney-says-cyberattacks-could-cut-off-cities-as-ai-threats-grow/"
-    },
-    {
       "kategorie": "Policy",
-      "tonalitaet": -7.9,
+      "tonalitaet": -7.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "cubaheadlines.com",
-      "url": "https://www.cubaheadlines.com/articles/348443"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.6,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "cubaheadlines.com",
-      "url": "https://www.cubaheadlines.com/articles/348451"
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279511110/eu-adopts-22nd-sanctions-package-on-russia-extends-economic-measures-through-2029"
     },
     {
       "kategorie": "Policy",
@@ -39,90 +21,100 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "russiaherald.com",
-      "url": "http://www.russiaherald.com/news/279510151/eu-rolls-out-22nd-sanctions-package-against-russia"
+      "domain": "kyivpost.com",
+      "url": "https://www.kyivpost.com/post/93310"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279511142/araghchi-says-no-serious-negotiation-underway-rules-out-deal-until-us-admits-defeat"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "mongabay.com",
+      "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "bworldonline.com",
+      "url": "http://bworldonline.com/technology/2026/12/18/802190/chinese-battery-company-catl-sues-us-over-military-designation/"
     },
     {
       "kategorie": "Policy",
       "tonalitaet": -4.9,
       "treffer": [
-        "sanctions"
-      ],
-      "domain": "theepochtimes.com",
-      "url": "https://www.theepochtimes.com/china/demonstrators-rally-against-beijing-at-g20-summit-highlighting-persecution-and-transnational-repression-6137585"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.7,
-      "treffer": [
         "tariffs"
       ],
-      "domain": "myjoyonline.com",
-      "url": "https://www.myjoyonline.com/christian-health-association-calls-for-review-of-nhis-tariffs-amid-illegal-top-up-controversy/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "punchng.com",
-      "url": "https://punchng.com/borno-restricts-trailers-bans-roadside-loading-in-maiduguri/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/17/sanction-mps-who-absent-themselves-from-parliament-analyst-8/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "bankinfosecurity.com",
-      "url": "https://www.bankinfosecurity.com/russia-used-unpatched-fortigate-devices-to-hack-polish-grid-a-33740"
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/world/2026/Dec/18/trump-could-delay-50-per-cent-tariffs-on-canadian-vehicles-us-ambassador-says"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -4.4,
+      "tonalitaet": -4.6,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "dailycamera.com",
-      "url": "https://www.dailycamera.com/2026/12/17/woolworths-cyberattacks-australia/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "natlawreview.com",
-      "url": "https://natlawreview.com/article/federal-circuit-draws-some-lines-ipr-misconduct-sanctions"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "critical infrastructure"
-      ],
-      "domain": "theepochtimes.com",
-      "url": "https://www.theepochtimes.com/world/switzerland-warns-of-ai-cyberthreats-as-critical-infrastructure-attack-reports-surge-6138200"
+      "domain": "newseveryday.com",
+      "url": "http://www.newseveryday.com/articles/65175/20261213/state-unemployment-systems-crippled-by-sophisticated-cyberattack.htm"
     },
     {
       "kategorie": "Finanzsystem",
-      "tonalitaet": -3.6,
+      "tonalitaet": -4.3,
       "treffer": [
         "central bank"
       ],
-      "domain": "riotimesonline.com",
-      "url": "https://www.riotimesonline.com/nigeria-court-denies-emefiele-zenith-bank-ex-md-statement/"
+      "domain": "bworldonline.com",
+      "url": "http://bworldonline.com/world/2026/12/18/802235/irans-economy-is-under-siege-but-resisting-collapse/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.7,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "jpost.com",
+      "url": "http://www.jpost.com/middle-east/iran-news/article-918630"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.5,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/ai/artificial-intelligence/nearly-40-us-unemployment-systems-under-cyberattack-how-hackers-could-steal-data-and-divert-benefit-payments-11797569622514.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.2,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "cedarnews.net",
+      "url": "https://cedarnews.net/newstasks/1300337/seven-missing-oil-tanker-catches-fire-off/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "milwaukeesun.com",
+      "url": "http://www.milwaukeesun.com/news/279510971/us-banks-face-ai-fuelled-cyberattacks-suspected-to-be-backed-by-china-other-state-actors"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261218083000; erfolglos: 20261218084500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
