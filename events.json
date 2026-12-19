@@ -1,129 +1,137 @@
 {
-  "erstellt_am": "2026-12-19T14:45:37",
+  "erstellt_am": "2026-12-19T22:45:36",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261219134500",
+  "gkg_stand": "20261219214500",
   "veraltet": false,
-  "anzahl": 13,
+  "anzahl": 14,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.9,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "leadertelegram.com",
+      "url": "http://www.leadertelegram.com/news/nation-world/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/article_b1a1bc1b-70c1-5a43-af6f-d9a65eb0b7c0.html"
+    },
+    {
+      "kategorie": "Policy",
       "tonalitaet": -7.4,
       "treffer": [
-        "tanker"
-      ],
-      "domain": "pmnewsnigeria.com",
-      "url": "https://pmnewsnigeria.com/2026/12/19/festac-gas-explosion-42-cars-three-tricycles-tanker-destroyed-in-lagos-inferno/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.2,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/19/jema-tanker-explosion-we-dont-take-safety-seriously-in-ghana-and-pay-a-heavy-price-for-it-kofi-bentil-3/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -7.0,
-      "treffer": [
         "sanctions"
       ],
-      "domain": "gatestoneinstitute.org",
-      "url": "https://www.gatestoneinstitute.org/23064/iran-regime-vengeance"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "refinery"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/19/ghanas-power-deal-bribery-case-ex-goldman-banker-asante-berko-jailed-for-10-years-in-the-us-8/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "newsweek.com",
-      "url": "https://www.newsweek.com/andrew-mahn-timeline-takes-shape-images-russia-emerge-12842376"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "zerohedge.com",
-      "url": "https://www.zerohedge.com/markets/iran-blames-publics-high-consumption-winter-gas-shortages-bite-war-damaged-grid"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.8,
-      "treffer": [
-        "hormuz",
-        "red sea",
-        "tanker"
-      ],
-      "domain": "independent.co.uk",
-      "url": "https://www.independent.co.uk/news/world/middle-east/iran-oil-tankers-strikes-hormuz-war-b3105440.html"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "bostonglobe.com",
-      "url": "https://www.bostonglobe.com/2026/12/19/business/hospital-cyberattack-new-hampshire/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/19/mtn-ghana-outage-triggers-political-fallout-22/"
+      "domain": "wcvb.com",
+      "url": "https://www.wcvb.com/article/serbia-seeks-international-help-investigate-blasts-explosives-factory/74750437"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.5,
+      "tonalitaet": -7.1,
       "treffer": [
-        "air strike"
+        "military strike"
       ],
-      "domain": "greekherald.com",
-      "url": "http://www.greekherald.com/news/279513133/israel-india-face-same-challenges-from-cross-border-terrorism-israeli-consul-general-backs-amit-shah-remarks"
+      "domain": "thegazette.com",
+      "url": "http://www.thegazette.com/news/national/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/article_fb6c676c-0d38-5f13-a447-207e792b0922.html"
     },
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.9,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.9,
       "treffer": [
-        "central bank"
+        "military strike"
       ],
-      "domain": "irishsun.com",
-      "url": "http://www.irishsun.com/news/279511978/ireland-faces-growing-risk-from-multinational-tax-revenue"
+      "domain": "wsls.com",
+      "url": "https://www.wsls.com/news/politics/2026/12/19/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/"
     },
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.9,
+      "kategorie": "Policy",
+      "tonalitaet": -6.3,
       "treffer": [
-        "central bank"
+        "sanctions"
       ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279511978/central-bank-warns-ireland-over-reliance-on-corporate-tax"
+      "domain": "capitalgazette.com",
+      "url": "https://www.capitalgazette.com/2026/12/19/serbia-seeks-international-help-to-investigate-blasts-at-an-explosives-factory/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "wsls.com",
+      "url": "https://www.wsls.com/news/world/2026/12/19/serbia-to-seek-international-help-for-probe-into-blasts-at-an-explosives-factory/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "invasion"
+      ],
+      "domain": "nzherald.co.nz",
+      "url": "https://www.nzherald.co.nz/world/cuban-leader-vows-hell-on-earth-for-us-after-trump-hints-at-invasion-plan/A5NXE57ZRNHGLBSZRUVDG27SPY/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.4,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/19/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "13wham.com",
+      "url": "https://13wham.com/news/nation-world/us-intelligence-links-deadly-serbian-factory-blasts-to-russias-gru"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "turnto10.com",
+      "url": "https://turnto10.com/news/nation-world/us-intelligence-links-deadly-serbian-factory-blasts-to-russias-gru"
     },
     {
       "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "mandeb",
+        "red sea"
+      ],
+      "domain": "bordermail.com.au",
+      "url": "https://www.bordermail.com.au/story/9412294/houthis-threaten-saudi-ports-after-yemen-strikes/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "whmi.com",
+      "url": "https://www.whmi.com/news/fox/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
+    },
+    {
+      "kategorie": "Breite",
       "tonalitaet": -3.9,
       "treffer": [
-        "tanker"
+        "critical infrastructure"
+      ],
+      "domain": "cedarnews.net",
+      "url": "https://cedarnews.net/newstasks/1308137/digital-identity-becomes-critical-infrastructure-economy/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
       ],
       "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/19/inside-the-jema-gas-tanker-explosion-warnings-devastation-and-the-search-for-accountability-3/"
+      "url": "https://www.ghanamma.com/2026/12/19/bolt-flagged-bangkok-ride-as-fraud-but-paid-nothing-injured-korean-passenger-says/"
     }
   ],
   "gkg_alter_stunden": 0.0
