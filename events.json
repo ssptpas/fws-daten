@@ -1,64 +1,28 @@
 {
-  "erstellt_am": "2026-12-18T22:45:44",
+  "erstellt_am": "2026-12-19T09:45:34",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261218214500",
+  "gkg_stand": "20261219084500",
   "veraltet": false,
-  "anzahl": 6,
+  "anzahl": 2,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -5.1,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -11.4,
       "treffer": [
-        "coup"
+        "military strike"
       ],
-      "domain": "worldtribune.com",
-      "url": "https://worldtribune.com/james-howard-kunstler-predicts-disorderly-winter-trump-will-save-america-from-vote-fraud-coup/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/18/mtn-ghana-outage-triggers-political-fallout-6/"
+      "domain": "wxii12.com",
+      "url": "https://www.wxii12.com/article/us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-3-people/74748420"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.5,
+      "tonalitaet": -7.1,
       "treffer": [
         "tanker"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/18/this-saturday-on-newsfile-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage-2/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "myjoyonline.com",
-      "url": "https://www.myjoyonline.com/this-saturday-on-newsfile-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.3,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "wbj.pl",
-      "url": "https://wbj.pl/business/orlen-after-cyberattack-all-fuel-bases-restored-1034892"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.0,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "juneesoutherncross.com.au",
-      "url": "https://www.juneesoutherncross.com.au/story/9411785/woolworths-cyber-attack-leaves-shelves-bare-before-christmas/"
+      "domain": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after"
     }
   ],
   "gkg_alter_stunden": 0.0
