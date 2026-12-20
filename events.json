@@ -1,137 +1,56 @@
 {
-  "erstellt_am": "2026-12-19T22:45:36",
+  "erstellt_am": "2026-12-20T09:45:36",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261219214500",
+  "gkg_stand": "20261220084500",
   "veraltet": false,
-  "anzahl": 14,
+  "anzahl": 5,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.9,
+      "tonalitaet": -10.8,
       "treffer": [
         "military strike"
       ],
-      "domain": "leadertelegram.com",
-      "url": "http://www.leadertelegram.com/news/nation-world/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/article_b1a1bc1b-70c1-5a43-af6f-d9a65eb0b7c0.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -7.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "wcvb.com",
-      "url": "https://www.wcvb.com/article/serbia-seeks-international-help-investigate-blasts-explosives-factory/74750437"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.1,
-      "treffer": [
-        "military strike"
-      ],
-      "domain": "thegazette.com",
-      "url": "http://www.thegazette.com/news/national/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/article_fb6c676c-0d38-5f13-a447-207e792b0922.html"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.9,
-      "treffer": [
-        "military strike"
-      ],
-      "domain": "wsls.com",
-      "url": "https://www.wsls.com/news/politics/2026/12/19/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "capitalgazette.com",
-      "url": "https://www.capitalgazette.com/2026/12/19/serbia-seeks-international-help-to-investigate-blasts-at-an-explosives-factory/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "wsls.com",
-      "url": "https://www.wsls.com/news/world/2026/12/19/serbia-to-seek-international-help-for-probe-into-blasts-at-an-explosives-factory/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "nzherald.co.nz",
-      "url": "https://www.nzherald.co.nz/world/cuban-leader-vows-hell-on-earth-for-us-after-trump-hints-at-invasion-plan/A5NXE57ZRNHGLBSZRUVDG27SPY/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "military strike"
-      ],
-      "domain": "winnipegfreepress.com",
-      "url": "https://www.winnipegfreepress.com/world/2026/12/19/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "13wham.com",
-      "url": "https://13wham.com/news/nation-world/us-intelligence-links-deadly-serbian-factory-blasts-to-russias-gru"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "turnto10.com",
-      "url": "https://turnto10.com/news/nation-world/us-intelligence-links-deadly-serbian-factory-blasts-to-russias-gru"
+      "domain": "wlec.com",
+      "url": "https://wlec.com/uncategorized/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.3,
+      "tonalitaet": -6.6,
       "treffer": [
-        "mandeb",
-        "red sea"
+        "hormuz",
+        "tanker"
       ],
-      "domain": "bordermail.com.au",
-      "url": "https://www.bordermail.com.au/story/9412294/houthis-threaten-saudi-ports-after-yemen-strikes/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "drone strike"
-      ],
-      "domain": "whmi.com",
-      "url": "https://www.whmi.com/news/fox/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.9,
-      "treffer": [
-        "critical infrastructure"
-      ],
-      "domain": "cedarnews.net",
-      "url": "https://cedarnews.net/newstasks/1308137/digital-identity-becomes-critical-infrastructure-economy/"
+      "domain": "tribune.com.pk",
+      "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.4,
+      "tonalitaet": -4.7,
       "treffer": [
         "sanctions"
       ],
       "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/19/bolt-flagged-bangkok-ride-as-fraud-but-paid-nothing-injured-korean-passenger-says/"
+      "url": "https://www.ghanamma.com/2026/12/20/mtn-ghana-outage-triggers-political-fallout-31/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "nuclear weapon"
+      ],
+      "domain": "nuclear-news.net",
+      "url": "https://nuclear-news.net/2026/12/20/6-1-civil-nuclear-constabulary-hunts-for-cyber-security-specialists/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports-4/"
     }
   ],
   "gkg_alter_stunden": 0.0
