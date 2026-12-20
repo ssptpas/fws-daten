@@ -1,56 +1,64 @@
 {
-  "erstellt_am": "2026-12-20T09:45:36",
+  "erstellt_am": "2026-12-20T14:45:35",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261220084500",
+  "gkg_stand": "20261220134500",
   "veraltet": false,
-  "anzahl": 5,
+  "anzahl": 6,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -10.8,
+      "tonalitaet": -6.0,
       "treffer": [
-        "military strike"
+        "invasion"
       ],
-      "domain": "wlec.com",
-      "url": "https://wlec.com/uncategorized/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.6,
-      "treffer": [
-        "hormuz",
-        "tanker"
-      ],
-      "domain": "tribune.com.pk",
-      "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/20/mtn-ghana-outage-triggers-political-fallout-31/"
+      "domain": "click2houston.com",
+      "url": "https://www.click2houston.com/news/local/2026/12/20/father-shot-killed-in-cypress-home-invasion/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -4.6,
       "treffer": [
-        "nuclear weapon"
+        "missile"
       ],
-      "domain": "nuclear-news.net",
-      "url": "https://nuclear-news.net/2026/12/20/6-1-civil-nuclear-constabulary-hunts-for-cyber-security-specialists/"
+      "domain": "bankingnews.gr",
+      "url": "https://www.bankingnews.gr/diethni/articles/918250/europe-hides-ukraine-strike-plans-from-us-as-russia-threatens-nato-factories-over-crimea"
     },
     {
       "kategorie": "Policy",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "english.wafa.ps",
+      "url": "https://english.wafa.ps/Pages/Details/177974"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "bankingnews.gr",
+      "url": "https://www.bankingnews.gr/diethni/articles/918257/senate-blocks-1-15-trillion-defense-bill-over-iran-as-trump-and-eisenkot-prepare-for-december-22-talks"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -3.9,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "haitisun.com",
+      "url": "http://www.haitisun.com/news/279514892/three-rescued-after-us-military-strike-on-suspected-drug-boat"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
       "treffer": [
         "sanctions"
       ],
       "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/20/us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports-4/"
+      "url": "https://www.ghanamma.com/2026/12/20/accra-central-is-choking-the-traffic-problem-is-not-the-roads-it-is-the-disorder/"
     }
   ],
   "gkg_alter_stunden": 0.0
