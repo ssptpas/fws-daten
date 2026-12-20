@@ -1,65 +1,75 @@
 {
-  "erstellt_am": "2026-12-20T14:45:35",
+  "erstellt_am": "2026-12-20T22:45:35",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261220134500",
+  "gkg_stand": "20261220213000",
   "veraltet": false,
-  "anzahl": 6,
+  "anzahl": 7,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.0,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "click2houston.com",
-      "url": "https://www.click2houston.com/news/local/2026/12/20/father-shot-killed-in-cypress-home-invasion/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.6,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "bankingnews.gr",
-      "url": "https://www.bankingnews.gr/diethni/articles/918250/europe-hides-ukraine-strike-plans-from-us-as-russia-threatens-nato-factories-over-crimea"
-    },
-    {
       "kategorie": "Policy",
-      "tonalitaet": -4.6,
+      "tonalitaet": -9.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "english.wafa.ps",
-      "url": "https://english.wafa.ps/Pages/Details/177974"
+      "domain": "vietnamtribune.com",
+      "url": "http://www.vietnamtribune.com/news/279515168/us-steps-up-crackdown-on-southeast-asia-scam-networks-says-americans-lost-usd-182-billion"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.7,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "journal-news.net",
+      "url": "https://www.journal-news.net/news/human_interest/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_87e1b436-2a49-51ba-9369-4e00c269b3fd.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.5,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "idahostatejournal.com",
+      "url": "https://www.idahostatejournal.com/news/national/a-baby-dies-of-hypothermia-in-gaza-and-other-mideast-news/article_cb989065-9dc0-5739-8886-0b01e0b3e5df.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.0,
+      "tonalitaet": -5.1,
       "treffer": [
         "sanctions"
       ],
-      "domain": "bankingnews.gr",
-      "url": "https://www.bankingnews.gr/diethni/articles/918257/senate-blocks-1-15-trillion-defense-bill-over-iran-as-trump-and-eisenkot-prepare-for-december-22-talks"
+      "domain": "elpasoinc.com",
+      "url": "https://www.elpasoinc.com/news/national/the-antifa-terrorism-threat-the-trump-administration-describes-does-not-exist/article_f68b6f52-bc32-52c5-b7ea-ddd956799984.html"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.9,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.8,
       "treffer": [
-        "military strike"
+        "tanker"
       ],
-      "domain": "haitisun.com",
-      "url": "http://www.haitisun.com/news/279514892/three-rescued-after-us-military-strike-on-suspected-drug-boat"
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279515309/oil-tanker-attacked-by-unidentified-drone-in-iraqi-waters"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
+      "kategorie": "Breite",
+      "tonalitaet": -4.4,
       "treffer": [
-        "sanctions"
+        "cyber attack"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/20/accra-central-is-choking-the-traffic-problem-is-not-the-roads-it-is-the-disorder/"
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/sciencetech/article-16383955/Eurostar-cyber-attack.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279515308/yemen-houthis-claim-strikes-on-saudi-ports-energy-facilities"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261220213000; erfolglos: 20261220214500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
