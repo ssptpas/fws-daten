@@ -1,118 +1,110 @@
 {
-  "erstellt_am": "2026-12-21T14:46:09",
+  "erstellt_am": "2026-12-21T22:46:10",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261221134500",
+  "gkg_stand": "20261221214500",
   "veraltet": false,
-  "anzahl": 12,
+  "anzahl": 11,
   "ereignisse": [
     {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.5,
+      "treffer": [
+        "hormuz"
+      ],
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/iran-vows-to-break-us-blockade-in-strait-of-hormuz/4166549"
+    },
+    {
       "kategorie": "Policy",
-      "tonalitaet": -6.9,
+      "tonalitaet": -6.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "samaa.tv",
-      "url": "https://www.samaa.tv/2087362650-sanctions-will-not-force-iran-into-submission-araghchi"
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/americas/incoming-us-house-foreign-affairs-chair-urges-trump-to-scrap-failed-cuba-policy-address-humanitarian-catastrophe/4166508"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "mondoweiss.net",
+      "url": "https://mondoweiss.net/2026/12/italy-and-the-new-frontier-in-europes-crackdown-on-pro-palestine-speech-and-activism/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.6,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "newsroompanama.com",
-      "url": "https://newsroompanama.com/2026/12/21/in-regards-to-the-deaths-in-the-invasion-of-panama-ruben-blades-is-demanding-clarity/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "alternet.org",
-      "url": "https://www.alternet.org/winter-is-coming-and/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.0,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/world/saudi-arabias-jazan-port-hit-by-projectile-filipino-worker-killed-2-injured-as-tensions-with-houthis-escalate"
-    },
-    {
-      "kategorie": "Policy",
       "tonalitaet": -4.8,
       "treffer": [
-        "sanctions"
+        "invasion"
       ],
-      "domain": "tribune242.com",
-      "url": "https://www.tribune242.com/news/2026/dec/21/90m-frozen-as-us-sanctions-hit-hard/"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "northsomersettimes.co.uk",
-      "url": "https://www.northsomersettimes.co.uk/news/26832170.three-arrested-theft-5-8-million-kenyan-coins/"
+      "domain": "patch.com",
+      "url": "https://patch.com/illinois/homerglen-lockport/homer-glen-home-invasion-3-masked-suspects-steal-jewelry-box"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.4,
+      "tonalitaet": -4.2,
       "treffer": [
         "invasion"
       ],
-      "domain": "newsroompanama.com",
-      "url": "https://newsroompanama.com/2026/12/21/in-the-work-of-griselda-lopez-comes-the-narrative-of-the-american-invasion-of-panama-in-1989-called-just-cause/"
+      "domain": "wjcl.com",
+      "url": "https://www.wjcl.com/article/cuba-invasion-rumors-us-trump-rubio-maduro/74761645"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "peoplesworld.org",
+      "url": "https://www.peoplesworld.org/article/diaz-canel-u-s-blockade-is-turning-cuba-into-a-silent-gaza/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "tribune.com.pk",
+      "url": "https://tribune.com.pk/story/2646717/portugals-largest-bank-suspends-online-services-after-cyberattack"
     },
     {
       "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-iran/4166566"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "kyma.com",
+      "url": "https://kyma.com/decision-politics/national-politics/2026/12/21/virginia-governor-on-cyberattacks-and-snap-cuts-delay/"
+    },
+    {
+      "kategorie": "Policy",
       "tonalitaet": -3.8,
       "treffer": [
-        "crude oil"
-      ],
-      "domain": "news.az",
-      "url": "https://news.az/news/azerbaijan-records-strong-growth-in-crude-oil-exports-to-bulgaria"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.7,
-      "treffer": [
         "sanctions"
       ],
-      "domain": "greekherald.com",
-      "url": "http://www.greekherald.com/news/279516583/bound-by-necessity-why-iran-and-the-taliban-are-drawing-closer"
+      "domain": "bakersfieldnow.com",
+      "url": "https://bakersfieldnow.com/news/nation-world/fact-check-team-trump-weighs-military-options-in-cuba-after-decades-of-us-sanctions-economic-communist"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -3.4,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.8,
       "treffer": [
-        "sanctions"
+        "nuclear weapon"
       ],
-      "domain": "worcesternews.co.uk",
-      "url": "https://www.worcesternews.co.uk/news/national/26835813.european-investigators-visit-serbia-fatal-explosives-factory-blasts/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "chinamil.com.cn",
-      "url": "http://eng.chinamil.com.cn/2025xb/V_251452/16507244.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "tribune242.com",
-      "url": "https://www.tribune242.com/news/2026/dec/21/bahamas-to-impose-its-own-sanctions/"
+      "domain": "clevelandjewishnews.com",
+      "url": "https://www.clevelandjewishnews.com/jta/senate-fails-to-advance-defense-bill-leaving-israeli-provisions-to-next-congress/article_bc890efe-d65c-5e8c-9206-43cd4d05c9c8.html"
     }
   ],
   "gkg_alter_stunden": 0.0
