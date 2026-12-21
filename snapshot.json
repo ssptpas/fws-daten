@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-20T22:45:01",
+  "erstellt_am": "2026-12-21T09:45:01",
   "reihen": {
     "HY_OAS": {
       "wert": "3.71",
@@ -12,8 +12,8 @@
       "quelle": "FRED"
     },
     "VIX": {
-      "wert": "17.39",
-      "beobachtungsdatum": "2026-12-18",
+      "wert": "17.76",
+      "beobachtungsdatum": "2026-12-21",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
     "VIX3M": {
@@ -33,9 +33,8 @@
     },
     "IORB": {
       "wert": "4.15",
-      "beobachtungsdatum": "2026-12-20",
-      "quelle": "FRED",
-      "hinweis": "FRED fuehrt bereits einen Wert zum 2026-12-21; hier steht der heute gueltige"
+      "beobachtungsdatum": "2026-12-21",
+      "quelle": "FRED"
     },
     "Initial_Claims": {
       "wert": "181000",
@@ -289,6 +288,10 @@
     "VIX_Historie": {
       "werte": [
         {
+          "datum": "2026-12-21",
+          "wert": 17.76
+        },
+        {
           "datum": "2026-12-18",
           "wert": 17.39
         },
@@ -311,10 +314,6 @@
         {
           "datum": "2026-12-11",
           "wert": 23.25
-        },
-        {
-          "datum": "2026-12-10",
-          "wert": 26.23
         }
       ],
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell) (letzte 7 Handelstage)",
@@ -388,18 +387,14 @@
       "einheit": "MBBL"
     },
     "Hormus_Transit": {
-      "wert": 1,
-      "tanker": 0,
-      "beobachtungsdatum": "2026-12-13",
+      "wert": "nicht verfügbar",
       "quelle": "IMF PortWatch",
-      "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
+      "fehler": "ArcGIS-Fehler 429: Unable to perform query. Too many requests."
     },
     "BabelMandeb_Transit": {
-      "wert": 24,
-      "tanker": 6,
-      "beobachtungsdatum": "2026-12-13",
+      "wert": "nicht verfügbar",
       "quelle": "IMF PortWatch",
-      "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
+      "fehler": "ArcGIS-Fehler 429: Unable to perform query. Too many requests."
     },
     "Treasury_Auktion": {
       "wert": "2.540000",
@@ -499,8 +494,8 @@
       "quelle": "FRED (berechnet)"
     },
     "EU_Funding_Spread_bp": {
-      "wert": -5.7,
-      "markt_datum": "2026-12-17",
+      "wert": -5.3,
+      "markt_datum": "2026-12-18",
       "leitzins_datum": "2026-12-18",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
@@ -549,8 +544,8 @@
       "quelle": "SDMX (BBSIS)"
     },
     "EU_STR": {
-      "wert": "2.443",
-      "beobachtungsdatum": "2026-12-17",
+      "wert": "2.447",
+      "beobachtungsdatum": "2026-12-18",
       "quelle": "SDMX (EST)"
     },
     "UK_SONIA": {
@@ -570,14 +565,14 @@
     },
     "Japan_Tagesgeldsatz": {
       "wert": 1.228,
-      "beobachtungsdatum": "2026-12-16",
+      "beobachtungsdatum": "2026-12-17",
       "quelle": "Bank of Japan (Time-Series Data Search API)"
     }
   },
   "reihen_inoffiziell": {
     "Nikkei_Volatilitaet": {
-      "wert": 27.11,
-      "beobachtungsdatum": "2026-12-18",
+      "wert": 23.02,
+      "beobachtungsdatum": "2026-12-21",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Breadth_ETF_RSP": {
@@ -601,13 +596,13 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 87.8,
-      "beobachtungsdatum": "2026-12-18",
+      "wert": 87.52,
+      "beobachtungsdatum": "2026-12-21",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 80.69,
-      "beobachtungsdatum": "2026-12-18",
+      "wert": 80.55,
+      "beobachtungsdatum": "2026-12-21",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Implizite_Korrelation_1M": {

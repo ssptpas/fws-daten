@@ -1,75 +1,75 @@
 {
-  "erstellt_am": "2026-12-20T22:45:35",
+  "erstellt_am": "2026-12-21T09:46:23",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261220213000",
+  "gkg_stand": "20261221083000",
   "veraltet": false,
   "anzahl": 7,
   "ereignisse": [
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -10.2,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "aawsat.com",
+      "url": "https://english.aawsat.com/arab-world/5355077-un-drone-strikes-sudan-displacement-camp-reportedly-kill-dozens"
+    },
     {
       "kategorie": "Policy",
       "tonalitaet": -9.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "vietnamtribune.com",
-      "url": "http://www.vietnamtribune.com/news/279515168/us-steps-up-crackdown-on-southeast-asia-scam-networks-says-americans-lost-usd-182-billion"
+      "domain": "2lt.com.au",
+      "url": "https://www.2lt.com.au/us-steps-up-crackdown-on-southeast-asia-scam-networks-says-americans-lost-usd-18-2-billion/"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.7,
+      "kategorie": "Policy",
+      "tonalitaet": -8.3,
       "treffer": [
-        "red sea"
+        "sanctions"
       ],
-      "domain": "journal-news.net",
-      "url": "https://www.journal-news.net/news/human_interest/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_87e1b436-2a49-51ba-9369-4e00c269b3fd.html"
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/21/783697/araghchi-no-one-in-iran-will-bow-to-enemy-under-pressure"
     },
     {
       "kategorie": "Energie/Chokepoints",
       "tonalitaet": -6.5,
       "treffer": [
-        "red sea"
+        "hormuz"
       ],
-      "domain": "idahostatejournal.com",
-      "url": "https://www.idahostatejournal.com/news/national/a-baby-dies-of-hypothermia-in-gaza-and-other-mideast-news/article_cb989065-9dc0-5739-8886-0b01e0b3e5df.html"
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/21/783693/press-tvs-news-headlines"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.1,
+      "tonalitaet": -4.9,
       "treffer": [
         "sanctions"
       ],
-      "domain": "elpasoinc.com",
-      "url": "https://www.elpasoinc.com/news/national/the-antifa-terrorism-threat-the-trump-administration-describes-does-not-exist/article_f68b6f52-bc32-52c5-b7ea-ddd956799984.html"
+      "domain": "strategypage.com",
+      "url": "http://www.strategypage.com/%5Cqnd%5Cmyanmar%5Carticles%5C20261210113431.aspx"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.8,
+      "tonalitaet": -4.9,
       "treffer": [
-        "tanker"
+        "hormuz"
       ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279515309/oil-tanker-attacked-by-unidentified-drone-in-iraqi-waters"
+      "domain": "i24news.tv",
+      "url": "https://www.i24news.tv/en/news/middle-east/artc-fires-break-out-on-two-ships-after-separate-strikes-in-strait-of-hormuz-live-blog"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -4.4,
+      "kategorie": "Policy",
+      "tonalitaet": -4.7,
       "treffer": [
-        "cyber attack"
+        "sanctions"
       ],
-      "domain": "dailymail.com",
-      "url": "https://www.dailymail.com/sciencetech/article-16383955/Eurostar-cyber-attack.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279515308/yemen-houthis-claim-strikes-on-saudi-ports-energy-facilities"
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/21/mtn-ghana-outage-triggers-political-fallout-51/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261220213000; erfolglos: 20261220214500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261221083000; erfolglos: 20261221084500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
