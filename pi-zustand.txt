@@ -1,17 +1,17 @@
-Zustand des Pi -- geschrieben 2026-12-21T09:47:30+01:00
+Zustand des Pi -- geschrieben 2026-12-21T14:46:35+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 1 week, 1 day, 21 hours, 35 minutes
+Betriebsdauer: up 1 week, 2 days, 2 hours, 35 minutes
 Letzter Start: 2026-12-12 12:11:34
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    59.9'C
+Temperatur:    61.3'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       292Mi       1.3Gi        28Mi       334Mi       1.5Gi
+   Mem:           1.8Gi       293Mi       1.3Gi        28Mi       334Mi       1.5Gi
    Swap:             0B          0B          0B
 
 Speicherkarte:
@@ -97,7 +97,6 @@ BETRIEBSSTAND: OK -- 17 Dateien geprueft, alle Pruefsummen wie vorgesehen
 
 BETRIEBSSTAND: ABWEICHUNG -- Treasury_Auktion ist 74 Tage alt (2026-10-08), erwartet hoechstens 64
 BETRIEBSSTAND: 1 von 63 Werten auffaellig.
-BETRIEBSSTAND: HINWEIS -- ECB_Einlagesatz ist 3 Tage alt (2026-12-18) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
 BETRIEBSSTAND: HINWEIS -- Inflationserwartung_5J5J ist 3 Tage alt (2026-12-18) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
 BETRIEBSSTAND: HINWEIS -- EU_Funding_Spread_bp ist 3 Tage alt (2026-12-18) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
 BETRIEBSSTAND: HINWEIS -- Privatkredit_BIZD ist 3 Tage alt (2026-12-18) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7

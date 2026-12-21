@@ -1,75 +1,119 @@
 {
-  "erstellt_am": "2026-12-21T09:46:23",
+  "erstellt_am": "2026-12-21T14:46:09",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261221083000",
+  "gkg_stand": "20261221134500",
   "veraltet": false,
-  "anzahl": 7,
+  "anzahl": 12,
   "ereignisse": [
     {
+      "kategorie": "Policy",
+      "tonalitaet": -6.9,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "samaa.tv",
+      "url": "https://www.samaa.tv/2087362650-sanctions-will-not-force-iran-into-submission-araghchi"
+    },
+    {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -10.2,
+      "tonalitaet": -6.6,
       "treffer": [
-        "drone strike"
+        "invasion"
       ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/arab-world/5355077-un-drone-strikes-sudan-displacement-camp-reportedly-kill-dozens"
+      "domain": "newsroompanama.com",
+      "url": "https://newsroompanama.com/2026/12/21/in-regards-to-the-deaths-in-the-invasion-of-panama-ruben-blades-is-demanding-clarity/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -9.4,
+      "tonalitaet": -6.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "2lt.com.au",
-      "url": "https://www.2lt.com.au/us-steps-up-crackdown-on-southeast-asia-scam-networks-says-americans-lost-usd-18-2-billion/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -8.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/21/783697/araghchi-no-one-in-iran-will-bow-to-enemy-under-pressure"
+      "domain": "alternet.org",
+      "url": "https://www.alternet.org/winter-is-coming-and/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.5,
+      "tonalitaet": -6.0,
       "treffer": [
-        "hormuz"
+        "red sea"
       ],
-      "domain": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/21/783693/press-tvs-news-headlines"
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/world/saudi-arabias-jazan-port-hit-by-projectile-filipino-worker-killed-2-injured-as-tensions-with-houthis-escalate"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.9,
+      "tonalitaet": -4.8,
       "treffer": [
         "sanctions"
       ],
-      "domain": "strategypage.com",
-      "url": "http://www.strategypage.com/%5Cqnd%5Cmyanmar%5Carticles%5C20261210113431.aspx"
+      "domain": "tribune242.com",
+      "url": "https://www.tribune242.com/news/2026/dec/21/90m-frozen-as-us-sanctions-hit-hard/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "northsomersettimes.co.uk",
+      "url": "https://www.northsomersettimes.co.uk/news/26832170.three-arrested-theft-5-8-million-kenyan-coins/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "invasion"
+      ],
+      "domain": "newsroompanama.com",
+      "url": "https://newsroompanama.com/2026/12/21/in-the-work-of-griselda-lopez-comes-the-narrative-of-the-american-invasion-of-panama-in-1989-called-just-cause/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.9,
+      "tonalitaet": -3.8,
       "treffer": [
-        "hormuz"
+        "crude oil"
       ],
-      "domain": "i24news.tv",
-      "url": "https://www.i24news.tv/en/news/middle-east/artc-fires-break-out-on-two-ships-after-separate-strikes-in-strait-of-hormuz-live-blog"
+      "domain": "news.az",
+      "url": "https://news.az/news/azerbaijan-records-strong-growth-in-crude-oil-exports-to-bulgaria"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.7,
+      "tonalitaet": -3.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/21/mtn-ghana-outage-triggers-political-fallout-51/"
+      "domain": "greekherald.com",
+      "url": "http://www.greekherald.com/news/279516583/bound-by-necessity-why-iran-and-the-taliban-are-drawing-closer"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "worcesternews.co.uk",
+      "url": "https://www.worcesternews.co.uk/news/national/26835813.european-investigators-visit-serbia-fatal-explosives-factory-blasts/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "chinamil.com.cn",
+      "url": "http://eng.chinamil.com.cn/2025xb/V_251452/16507244.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "tribune242.com",
+      "url": "https://www.tribune242.com/news/2026/dec/21/bahamas-to-impose-its-own-sanctions/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261221083000; erfolglos: 20261221084500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
