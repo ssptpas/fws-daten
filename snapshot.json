@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-22T03:51:42",
+  "erstellt_am": "2026-12-22T09:45:01",
   "reihen": {
     "HY_OAS": {
       "wert": "3.65",
@@ -12,8 +12,8 @@
       "quelle": "FRED"
     },
     "VIX": {
-      "wert": "17.0",
-      "beobachtungsdatum": "2026-12-21",
+      "wert": "17.58",
+      "beobachtungsdatum": "2026-12-22",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
     "VIX3M": {
@@ -288,6 +288,10 @@
     "VIX_Historie": {
       "werte": [
         {
+          "datum": "2026-12-22",
+          "wert": 17.58
+        },
+        {
           "datum": "2026-12-21",
           "wert": 17.0
         },
@@ -310,10 +314,6 @@
         {
           "datum": "2026-12-14",
           "wert": 24.61
-        },
-        {
-          "datum": "2026-12-11",
-          "wert": 23.25
         }
       ],
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell) (letzte 7 Handelstage)",
@@ -494,8 +494,8 @@
       "quelle": "FRED (berechnet)"
     },
     "EU_Funding_Spread_bp": {
-      "wert": -5.3,
-      "markt_datum": "2026-12-18",
+      "wert": -5.5,
+      "markt_datum": "2026-12-21",
       "leitzins_datum": "2026-12-21",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
@@ -544,8 +544,8 @@
       "quelle": "SDMX (BBSIS)"
     },
     "EU_STR": {
-      "wert": "2.447",
-      "beobachtungsdatum": "2026-12-18",
+      "wert": "2.445",
+      "beobachtungsdatum": "2026-12-21",
       "quelle": "SDMX (EST)"
     },
     "UK_SONIA": {
@@ -571,7 +571,7 @@
   },
   "reihen_inoffiziell": {
     "Nikkei_Volatilitaet": {
-      "wert": 29.09,
+      "wert": 24.36,
       "beobachtungsdatum": "2026-12-22",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
@@ -596,12 +596,12 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 88.49,
+      "wert": 89.32,
       "beobachtungsdatum": "2026-12-22",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 81.55,
+      "wert": 82.53,
       "beobachtungsdatum": "2026-12-22",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },

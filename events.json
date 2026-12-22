@@ -1,84 +1,119 @@
 {
-  "erstellt_am": "2026-12-22T03:52:49",
+  "erstellt_am": "2026-12-22T09:46:17",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261222024500",
+  "gkg_stand": "20261222084500",
   "veraltet": false,
-  "anzahl": 8,
+  "anzahl": 12,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -9.2,
+      "tonalitaet": -8.3,
       "treffer": [
-        "invasion"
+        "drone strike"
       ],
-      "domain": "wcnc.com",
-      "url": "https://www.wcnc.com/article/news/crime/man-killed-in-suspected-home-invasion/275-5a04319e-34c6-4b0c-9499-b82a6627efeb"
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279518140/iraq-iran-to-launch-joint-probe-into-dhi-qar-drone-strike-reportedly-carried-out-by-us"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.8,
+      "tonalitaet": -7.4,
       "treffer": [
         "missile"
       ],
-      "domain": "bnonews.com",
-      "url": "https://bnonews.com/index.php/2026/12/iran-claims-it-fired-missiles-at-air-base-housing-u-s-troops-in-kuwait/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.1,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "lasvegassun.com",
-      "url": "https://lasvegassun.com/news/2026/dec/14/iran-says-its-behind-a-drone-attack-on-air-base-in/"
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279518096/irgc-claims-missile-strike-on-patriot-defence-system-at-kuwait-ali-al-salem-air-base"
     },
     {
       "kategorie": "Policy",
+      "tonalitaet": -7.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "92q.com",
+      "url": "https://92q.com/5923055/brandon-casey-of-jagged-edge-breaks-his-silence-on-assault-allegations/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -5.3,
       "treffer": [
-        "sanctions"
+        "drone strike"
       ],
-      "domain": "reflector.com",
-      "url": "http://www.reflector.com/news/national/research-says-chinas-labor-programs-in-tibet-use-coercion/article_142c084e-9274-5e87-ad9f-994732aafb26.html"
+      "domain": "timesofearth.com",
+      "url": "https://www.timesofearth.com/2026/12/22/drone-strike-in-iraq-kills-several-iranians/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "bworldonline.com",
+      "url": "https://bworldonline.com/world/2026/12/22/802858/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.7,
+      "tonalitaet": -4.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/22/mtn-ghana-outage-triggers-political-fallout-62/"
+      "domain": "wboc.com",
+      "url": "https://www.wboc.com/news/international/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/article_56f01e5d-1159-5e3f-b8b7-74d9aa19b85b.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.1,
+      "tonalitaet": -4.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "pmnewsnigeria.com",
-      "url": "https://pmnewsnigeria.com/2026/12/21/2027-puma-advocates-for-violent-free-election-s/"
+      "domain": "therecord.com",
+      "url": "https://www.therecord.com/business/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/article_64b2acf5-c63d-5b7e-acd3-0793c033e63e.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "wdtimes.com",
+      "url": "http://www.wdtimes.com/news/world/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/article_c74303c3-8aa2-51c6-9368-dfaa5a608f98.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/world/2026/Dec/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.8,
+      "treffer": [
+        "tariffs"
+      ],
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/business/us-tariffs-set-to-test-global-markets-in-2027-morgan-stanley-flags-fresh-inflation-risks"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/world/2026/Dec/22/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.7,
+      "tonalitaet": -3.5,
       "treffer": [
         "cyber attack"
       ],
-      "domain": "dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16387225/albanese-cyber-attack-national-cabinet-woolworths.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "export controls"
-      ],
-      "domain": "livemint.com",
-      "url": "https://www.livemint.com/news/us-news/jensen-huang-scandal-fallout-us-congress-passes-legislation-aimed-at-stricter-export-controls-on-ai-chips-to-china-11797901622840.html"
+      "domain": "oneindia.com",
+      "url": "https://www.oneindia.com/india/imd-websites-hit-by-cyber-attack-confirms-weather-agency-8296543.html"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261222024500; erfolglos: 20261222030000: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.1
+  "gkg_alter_stunden": 0.0
 }
