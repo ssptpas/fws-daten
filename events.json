@@ -1,111 +1,84 @@
 {
-  "erstellt_am": "2026-12-21T22:46:10",
+  "erstellt_am": "2026-12-22T03:52:49",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261221214500",
+  "gkg_stand": "20261222024500",
   "veraltet": false,
-  "anzahl": 11,
+  "anzahl": 8,
   "ereignisse": [
     {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -9.2,
+      "treffer": [
+        "invasion"
+      ],
+      "domain": "wcnc.com",
+      "url": "https://www.wcnc.com/article/news/crime/man-killed-in-suspected-home-invasion/275-5a04319e-34c6-4b0c-9499-b82a6627efeb"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.8,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "bnonews.com",
+      "url": "https://bnonews.com/index.php/2026/12/iran-claims-it-fired-missiles-at-air-base-housing-u-s-troops-in-kuwait/"
+    },
+    {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.5,
+      "tonalitaet": -6.1,
       "treffer": [
-        "hormuz"
+        "red sea"
       ],
-      "domain": "aa.com.tr",
-      "url": "https://aa.com.tr/en/middle-east/iran-vows-to-break-us-blockade-in-strait-of-hormuz/4166549"
+      "domain": "lasvegassun.com",
+      "url": "https://lasvegassun.com/news/2026/dec/14/iran-says-its-behind-a-drone-attack-on-air-base-in/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.5,
+      "tonalitaet": -5.3,
       "treffer": [
         "sanctions"
       ],
-      "domain": "aa.com.tr",
-      "url": "https://aa.com.tr/en/americas/incoming-us-house-foreign-affairs-chair-urges-trump-to-scrap-failed-cuba-policy-address-humanitarian-catastrophe/4166508"
+      "domain": "reflector.com",
+      "url": "http://www.reflector.com/news/national/research-says-chinas-labor-programs-in-tibet-use-coercion/article_142c084e-9274-5e87-ad9f-994732aafb26.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.5,
+      "tonalitaet": -4.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "mondoweiss.net",
-      "url": "https://mondoweiss.net/2026/12/italy-and-the-new-frontier-in-europes-crackdown-on-pro-palestine-speech-and-activism/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.8,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "patch.com",
-      "url": "https://patch.com/illinois/homerglen-lockport/homer-glen-home-invasion-3-masked-suspects-steal-jewelry-box"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "wjcl.com",
-      "url": "https://www.wjcl.com/article/cuba-invasion-rumors-us-trump-rubio-maduro/74761645"
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/22/mtn-ghana-outage-triggers-political-fallout-62/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "peoplesworld.org",
-      "url": "https://www.peoplesworld.org/article/diaz-canel-u-s-blockade-is-turning-cuba-into-a-silent-gaza/"
-    },
-    {
-      "kategorie": "Breite",
       "tonalitaet": -4.1,
       "treffer": [
-        "cyberattack"
+        "sanctions"
       ],
-      "domain": "tribune.com.pk",
-      "url": "https://tribune.com.pk/story/2646717/portugals-largest-bank-suspends-online-services-after-cyberattack"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.9,
-      "treffer": [
-        "hormuz",
-        "tanker"
-      ],
-      "domain": "aa.com.tr",
-      "url": "https://aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-iran/4166566"
+      "domain": "pmnewsnigeria.com",
+      "url": "https://pmnewsnigeria.com/2026/12/21/2027-puma-advocates-for-violent-free-election-s/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.9,
+      "tonalitaet": -3.7,
       "treffer": [
-        "cyberattack"
+        "cyber attack"
       ],
-      "domain": "kyma.com",
-      "url": "https://kyma.com/decision-politics/national-politics/2026/12/21/virginia-governor-on-cyberattacks-and-snap-cuts-delay/"
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16387225/albanese-cyber-attack-national-cabinet-woolworths.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.8,
+      "tonalitaet": -3.1,
       "treffer": [
-        "sanctions"
+        "export controls"
       ],
-      "domain": "bakersfieldnow.com",
-      "url": "https://bakersfieldnow.com/news/nation-world/fact-check-team-trump-weighs-military-options-in-cuba-after-decades-of-us-sanctions-economic-communist"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.8,
-      "treffer": [
-        "nuclear weapon"
-      ],
-      "domain": "clevelandjewishnews.com",
-      "url": "https://www.clevelandjewishnews.com/jta/senate-fails-to-advance-defense-bill-leaving-israeli-provisions-to-next-congress/article_bc890efe-d65c-5e8c-9206-43cd4d05c9c8.html"
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/news/us-news/jensen-huang-scandal-fallout-us-congress-passes-legislation-aimed-at-stricter-export-controls-on-ai-chips-to-china-11797901622840.html"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261222024500; erfolglos: 20261222030000: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.1
 }

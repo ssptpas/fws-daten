@@ -1,77 +1,70 @@
-Zustand des Pi -- geschrieben 2026-12-21T22:46:37+01:00
+Zustand des Pi -- geschrieben 2026-12-22T03:53:55+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 1 week, 2 days, 10 hours, 35 minutes
-Letzter Start: 2026-12-12 12:11:34
+Betriebsdauer: up 5 minutes
+Letzter Start: 2026-12-22 03:48:24
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    60.3'C
+Temperatur:    61.3'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       283Mi       1.3Gi        28Mi       334Mi       1.5Gi
-   Swap:             0B          0B          0B
+   Mem:           1.8Gi       248Mi       1.4Gi       5.6Mi       222Mi       1.6Gi
+   Swap:          1.8Gi          0B       1.8Gi
 
 Speicherkarte:
    Filesystem      Size  Used Avail Use% Mounted on
-   overlayroot     924M   12M  913M   2% /
+   /dev/mmcblk0p2   58G  4.0G   52G   8% /
    /dev/mmcblk0p1  505M   68M  437M  14% /boot/firmware
 
 Kartenmeldungen des Systems (mmc/mmcblk), letzte 10:
-   [    1.144990] mmc-bcm2835 fe300000.mmcnr: mmc_debug:0 mmc_debug2:0
-   [    1.145004] mmc-bcm2835 fe300000.mmcnr: DMA channel allocated
-   [    1.217467] mmc0: SDHCI controller on fe340000.mmc [fe340000.mmc] using ADMA
-   [    1.252854] mmc1: new high speed SDIO card at address 0001
-   [    1.364592] mmc0: new UHS-I speed DDR50 SDXC card at address aaaa
-   [    1.365186] mmcblk0: mmc0:aaaa SK64G 59.5 GiB
-   [    1.367048]  mmcblk0: p1 p2
-   [    1.367384] mmcblk0: mmc0:aaaa SK64G 59.5 GiB (quirks 0x00004000)
-   [    2.399735] EXT4-fs (mmcblk0p2): orphan cleanup on readonly fs
-   [    2.400234] EXT4-fs (mmcblk0p2): mounted filesystem 02f61d5e-92cb-4f9c-a781-099d97795020 ro with ordered data mode. Quota mode: none.
+   [    1.132520] mmc-bcm2835 fe300000.mmcnr: DMA channel allocated
+   [    1.196452] mmc0: SDHCI controller on fe340000.mmc [fe340000.mmc] using ADMA
+   [    1.238889] mmc1: new high speed SDIO card at address 0001
+   [    1.345260] mmc0: new UHS-I speed DDR50 SDXC card at address aaaa
+   [    1.350280] mmcblk0: mmc0:aaaa SK64G 59.5 GiB
+   [    1.357427]  mmcblk0: p1 p2
+   [    1.357790] mmcblk0: mmc0:aaaa SK64G 59.5 GiB (quirks 0x00004000)
+   [    2.515584] EXT4-fs (mmcblk0p2): orphan cleanup on readonly fs
+   [    2.516080] EXT4-fs (mmcblk0p2): mounted filesystem 02f61d5e-92cb-4f9c-a781-099d97795020 ro with ordered data mode. Quota mode: none.
+   [    9.258054] EXT4-fs (mmcblk0p2): re-mounted 02f61d5e-92cb-4f9c-a781-099d97795020 r/w.
 
 Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
-   Dec 21 01:45:52 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
-   Dec 21 06:13:22 RaspberryPi-4b systemd-remount-fs[19853]: /usr/bin/mount for / exited with exit status 32.
-   Dec 21 06:13:22 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
-   Dec 21 06:13:22 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
-   Dec 21 06:13:22 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
-   Dec 21 06:13:22 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
-   Dec 21 06:13:22 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
-   Dec 21 06:13:22 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
-   Dec 21 07:13:36 RaspberryPi-4b systemd-remount-fs[19977]: /usr/bin/mount for / exited with exit status 32.
-   Dec 21 07:13:36 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
-   Dec 21 07:13:36 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
-   Dec 21 07:13:36 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
-   Dec 21 07:13:36 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
-   Dec 21 07:13:36 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
-   Dec 21 07:13:36 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
-   Dec 21 15:13:22 RaspberryPi-4b systemd-remount-fs[20812]: /usr/bin/mount for / exited with exit status 32.
-   Dec 21 15:13:22 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
-   Dec 21 15:13:22 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
-   Dec 21 15:13:22 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
-   Dec 21 15:13:22 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
-   Dec 21 15:13:22 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
-   Dec 21 15:13:22 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
-   Dec 21 15:13:22 RaspberryPi-4b systemd[1]: Dependency failed for rpi-zram-writeback.service - zram writeback service.
-   Dec 21 21:49:01 RaspberryPi-4b systemd-remount-fs[21227]: /usr/bin/mount for / exited with exit status 32.
-   Dec 21 21:49:01 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
-   Dec 21 21:49:01 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
-   Dec 21 21:49:01 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
-   Dec 21 21:49:01 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
-   Dec 21 21:49:01 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
-   Dec 21 21:49:01 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
+   Dec 12 12:11:24 RaspberryPi-4b kernel: pci_bus 0000:01: supply vpcie3v3 not found, using dummy regulator
+   Dec 12 12:11:24 RaspberryPi-4b kernel: pci_bus 0000:01: supply vpcie3v3aux not found, using dummy regulator
+   Dec 12 12:11:24 RaspberryPi-4b kernel: pci_bus 0000:01: supply vpcie12v not found, using dummy regulator
+   Dec 12 12:11:25 RaspberryPi-4b systemd-udevd[344]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+   Dec 12 12:11:25 RaspberryPi-4b systemd-udevd[344]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 The line has no effect any more, dropping.
+   Dec 12 12:11:25 RaspberryPi-4b systemd-udevd[344]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+   Dec 12 12:11:25 RaspberryPi-4b systemd-udevd[344]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 The line has no effect any more, dropping.
+   Dec 12 12:11:26 RaspberryPi-4b kernel: snd_bcm2835: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 12:11:26 RaspberryPi-4b kernel: vc_sm_cma: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 12:11:26 RaspberryPi-4b kernel: bcm2835_mmal_vchiq: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 12:11:26 RaspberryPi-4b kernel: hci_uart_bcm serial0-0: supply vbat not found, using dummy regulator
+   Dec 12 12:11:26 RaspberryPi-4b kernel: hci_uart_bcm serial0-0: supply vddio not found, using dummy regulator
+   Dec 12 12:11:26 RaspberryPi-4b kernel: bcm2835_v4l2: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 12:11:26 RaspberryPi-4b kernel: bcm2835_isp: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 12:11:26 RaspberryPi-4b kernel: bcm2835_codec: module is from the staging directory, the quality is unknown, you have been warned.
+   Dec 12 12:11:33 RaspberryPi-4b (uetoothd)[551]: bluetooth.service: ConfigurationDirectory 'bluetooth' already exists but the mode is different. (File system: 755 ConfigurationDirectoryMode: 555)
+   Dec 12 12:11:36 RaspberryPi-4b bluetoothd[551]: Failed to set mode: Failed (0x03)
+   Dec 12 12:11:42 RaspberryPi-4b generate[680]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+   Dec 12 12:11:44 RaspberryPi-4b generate[772]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+   Dec 12 12:11:46 RaspberryPi-4b generate[864]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+   Dec 12 12:11:48 RaspberryPi-4b generate[956]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+   Dec 12 12:11:49 RaspberryPi-4b wpa_supplicant[616]: nl80211: kernel reports: Registration to specific type not supported
+   Dec 12 12:11:52 RaspberryPi-4b wpa_supplicant[616]: bgscan simple: Failed to enable signal strength monitoring
+   Dec 12 12:11:58 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
+   Dec 12 12:11:58 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
+   Dec 12 12:11:58 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
+   Dec 12 12:11:58 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
+   Dec 12 12:11:58 RaspberryPi-4b kernel: netlink: 'nordvpnd': attribute type 3 has an invalid length.
 
 Fehlgeschlagene Dienste:
-     UNIT                       LOAD   ACTIVE SUB    DESCRIPTION
-   ● systemd-remount-fs.service loaded failed failed Remount Root and Kernel File Systems
+     UNIT LOAD ACTIVE SUB DESCRIPTION
    
-   Legend: LOAD   → Reflects whether the unit definition was properly loaded.
-           ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
-           SUB    → The low-level unit activation state, values depend on unit type.
-   
-   1 loaded units listed.
+   0 loaded units listed.
 
 Netzadressen (hostname -I):
    192.168.178.123 192.168.178.119 100.122.254.156 2a02:8108:3082:ec00:9afe:54ff:fe22:8ff5 2a02:8108:3082:ec00:9afe:54ff:fe22:8ff6 
@@ -88,15 +81,13 @@ Pruefsummen der Regeldateien (md5, Fassung wie auf GitHub):
 
 Pruefsummen der Skripte (md5, Fassung wie auf dem Pi):
 005845a1d48ccb290c7530d2f922b817  ampel_logik.py
-2d09148a199a00752b0855e9d87af6f8  test-skript.py
+b0b8a95480c59befd6b0e2f4f63da3d9  test-skript.py
 b2d78c1b0fcb5d55655ebe0bb6864a3c  oel-fortschreiben.py
 260f7593f36ce7366649f7c22de85a2e  fruehwarnsystem.sh
 a9ba9e113b8cda533da0d798d59a8048  ausgangskontrolle.py
 
 BETRIEBSSTAND: OK -- 17 Dateien geprueft, alle Pruefsummen wie vorgesehen
 
-BETRIEBSSTAND: ABWEICHUNG -- Treasury_Auktion ist 74 Tage alt (2026-10-08), erwartet hoechstens 64
-BETRIEBSSTAND: 1 von 63 Werten auffaellig.
-BETRIEBSSTAND: HINWEIS -- Inflationserwartung_5J5J ist 3 Tage alt (2026-12-18) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- EU_Funding_Spread_bp ist 3 Tage alt (2026-12-18) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- EU_STR ist 3 Tage alt (2026-12-18) und damit an seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
+BETRIEBSSTAND: OK -- 63 Werte geprueft, alle mit lesbarem Datum, keines in der Zukunft, keines ueber seiner Altersgrenze
+BETRIEBSSTAND: HINWEIS -- EU_Funding_Spread_bp ist 4 Tage alt (2026-12-18) und damit ueber seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
+BETRIEBSSTAND: HINWEIS -- EU_STR ist 4 Tage alt (2026-12-18) und damit ueber seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
