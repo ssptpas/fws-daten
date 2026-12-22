@@ -69,8 +69,8 @@ SGD_je_USD                   14   # (rhythmus)
 SOFR                           9   5  # gemessen: hoechstens 5 Tage in 324 Beobachtungen
 SOFR_minus_IORB_bp             9   5  # gemessen: hoechstens 5 Tage in 324 Beobachtungen
 Sahm_Regel                    97  67  # gemessen: hoechstens 67 Tage in 303 Beobachtungen
-# Treasury_Auktion: UNGEKLAERT: Veroeffentlichungsrhythmus nicht ermittelt. Die 34 Tage, aus denen diese Grenze stammt, waren selbst ein Befund (08.11.2026). Grenze bewusst weit, damit sie nicht staendig anschlaegt -- nachzuziehen, sobald der Rhythmus feststeht.
-Treasury_Auktion             64   # (rhythmus)
+# Treasury_Auktion: RHYTHMUS ERMITTELT (22.12.2026). Auktionen von Notes/Bonds mit Ergebnis kommen fast jede Woche; groesste Luecke Nov./Dez. 2026: 12 Tage (25.11. -> 07.12., 10.12. -> 22.12.), um den Jahreswechsel etwas mehr. Die alte Grenze von 64 Tagen war am 08.11.2026 aus einem bereits eingefrorenen Stand abgeleitet und hat den Ausfall der Quelle (alte Fiscal-Data-Abfrage, seit 08.10.2026 ohne Ergebnisse) zwei Monate verdeckt.
+Treasury_Auktion             18   # (rhythmus)
 UK_Bank_Rate                   9   5  # gemessen: hoechstens 5 Tage in 300 Beobachtungen
 UK_Funding_Spread_bp          10   6  # gemessen: hoechstens 6 Tage in 300 Beobachtungen
 UK_Rendite_10J                10   6  # gemessen: hoechstens 6 Tage in 306 Beobachtungen
