@@ -1,28 +1,118 @@
 {
-  "erstellt_am": "2026-12-22T09:46:17",
+  "erstellt_am": "2026-12-22T14:46:20",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261222084500",
+  "gkg_stand": "20261222134500",
   "veraltet": false,
-  "anzahl": 12,
+  "anzahl": 27,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.3,
+      "kategorie": "Policy",
+      "tonalitaet": -13.0,
       "treffer": [
-        "drone strike"
+        "sanctions"
       ],
-      "domain": "russiaherald.com",
-      "url": "http://www.russiaherald.com/news/279518140/iraq-iran-to-launch-joint-probe-into-dhi-qar-drone-strike-reportedly-carried-out-by-us"
+      "domain": "kenya-today.com",
+      "url": "https://kenya-today.com/report-violence-spikes-in-pre2027-campaign-season-ordinary-kenyans-bear-the-cost-46396/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -12.9,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ticklethewire.com",
+      "url": "https://ticklethewire.com/judge-warns-doj-prosecutors-could-face-criminal-sanctions-after-failed-comey-case/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -9.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "politico.eu",
+      "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.4,
+      "tonalitaet": -8.7,
       "treffer": [
-        "missile"
+        "drone strike"
       ],
-      "domain": "russiaherald.com",
-      "url": "http://www.russiaherald.com/news/279518096/irgc-claims-missile-strike-on-patriot-defence-system-at-kuwait-ali-al-salem-air-base"
+      "domain": "mynbc5.com",
+      "url": "https://www.mynbc5.com/article/iran-blames-us-iraq-drone-strike/74768384"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -8.5,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "newschannel9.com",
+      "url": "https://newschannel9.com/news/nation-world/iran-blames-united-states-for-iraq-drone-strike-that-killed-4-including-3-iranians-us-central-command-dhi-qar-province-foreign-ministry-kataib-hezbollah-militia-prime-minister-ali-al-zaidi"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -8.5,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "wboc.com",
+      "url": "https://www.wboc.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-killing-3-iranians-and-an/article_f3782b64-8cb2-5343-84bc-82e39380b9d4.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -8.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "wboc.com",
+      "url": "https://www.wboc.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article_83746956-bf89-5721-8d2c-f5d727d93739.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -8.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "news4jax.com",
+      "url": "https://www.news4jax.com/business/2026/12/22/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -8.1,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "kktv.com",
+      "url": "https://www.kktv.com/us-news/iran-war/iran-blames-us-for-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.9,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "chinamil.com.cn",
+      "url": "http://eng.chinamil.com.cn/2025xb/W/N/16507391.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.9,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "news4jax.com",
+      "url": "https://www.news4jax.com/news/world/2026/12/22/iran-blames-us-for-a-rare-drone-strike-in-iraq-killing-3-iranians-and-an-iraqi/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.8,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "12news.com",
+      "url": "https://www.12news.com/article/news/nation-world/attack-on-iran/iran-blames-united-states-drone-strike-iraq-killed-iranians-iraqi/507-5cdbedb4-f0e3-4b1e-bb7d-6d98a9e0da61"
     },
     {
       "kategorie": "Policy",
@@ -30,26 +120,63 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "92q.com",
-      "url": "https://92q.com/5923055/brandon-casey-of-jagged-edge-breaks-his-silence-on-assault-allegations/"
+      "domain": "tribune242.com",
+      "url": "https://www.tribune242.com/news/2026/dec/22/protestors-pepper-sprayed-as-hundreds-gathered-calling-for-ministers-to-resign/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/22/convict-1st-accused-person-based-on-our-evidence-deputy-ag-tells-court-in-skytrain-trial/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.3,
+      "tonalitaet": -5.6,
       "treffer": [
-        "drone strike"
+        "missile"
       ],
-      "domain": "timesofearth.com",
-      "url": "https://www.timesofearth.com/2026/12/22/drone-strike-in-iraq-kills-several-iranians/"
+      "domain": "mirror.co.uk",
+      "url": "https://www.mirror.co.uk/news/world-news/ukraine-missile-fp7-russia-war-38003028"
     },
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -4.6,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.5,
       "treffer": [
-        "central bank"
+        "missile",
+        "ballistic"
       ],
-      "domain": "bworldonline.com",
-      "url": "https://bworldonline.com/world/2026/12/22/802858/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027/"
+      "domain": "wboc.com",
+      "url": "https://www.wboc.com/news/international/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/article_abe5bebd-494e-5588-aa01-1417d3177179.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/22/man-killed-wife-and-infant-son-injured-in-car-tanker-crash-on-shapadu-highway"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ibtimes.com",
+      "url": "https://www.ibtimes.com/china-urges-us-stop-threatening-cuba-sanctions-3811174"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.9,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2640121/a-state-within-a-state-how-irans-revolutionary-guards-built-a-financial-empire-while-its-citizens-grow-poorer.html"
     },
     {
       "kategorie": "Policy",
@@ -57,62 +184,74 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "wboc.com",
-      "url": "https://www.wboc.com/news/international/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/article_56f01e5d-1159-5e3f-b8b7-74d9aa19b85b.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "therecord.com",
-      "url": "https://www.therecord.com/business/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/article_64b2acf5-c63d-5b7e-acd3-0793c033e63e.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "wdtimes.com",
-      "url": "http://www.wdtimes.com/news/world/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/article_c74303c3-8aa2-51c6-9368-dfaa5a608f98.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "newindianexpress.com",
-      "url": "https://www.newindianexpress.com/world/2026/Dec/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.8,
-      "treffer": [
-        "tariffs"
-      ],
-      "domain": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/business/us-tariffs-set-to-test-global-markets-in-2027-morgan-stanley-flags-fresh-inflation-risks"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "newindianexpress.com",
-      "url": "https://www.newindianexpress.com/world/2026/Dec/22/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
+      "domain": "knau.org",
+      "url": "https://www.knau.org/npr-news/2026-12-22/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
     },
     {
       "kategorie": "Breite",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "thelocal.es",
+      "url": "https://www.thelocal.es/20261222/cyberattack-on-spains-dgt-traffic-authority-may-have-compromised-data"
+    },
+    {
+      "kategorie": "Policy",
       "tonalitaet": -3.5,
       "treffer": [
-        "cyber attack"
+        "sanctions"
       ],
-      "domain": "oneindia.com",
-      "url": "https://www.oneindia.com/india/imd-websites-hit-by-cyber-attack-confirms-weather-agency-8296543.html"
+      "domain": "nehandaradio.com",
+      "url": "https://nehandaradio.com/2026/12/22/thokozani-khupes-national-heroine-status-reopens-debate-over-her-political-legacy/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "timesca.com",
+      "url": "https://timesca.com/turkmen-state-bank-eu-sanctions/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "missile",
+        "ballistic"
+      ],
+      "domain": "whdh.com",
+      "url": "https://whdh.com/news/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "missile",
+        "ballistic"
+      ],
+      "domain": "timesandstar.co.uk",
+      "url": "https://www.timesandstar.co.uk/news/national/26839148.zelensky-claims-first-successful-strike-using-ukrainian-made-ballistic-missile/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "missile",
+        "ballistic"
+      ],
+      "domain": "news4jax.com",
+      "url": "https://www.news4jax.com/business/2026/12/22/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "gcaptain.com",
+      "url": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/"
     }
   ],
   "gkg_alter_stunden": 0.0

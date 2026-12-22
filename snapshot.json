@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-22T09:45:01",
+  "erstellt_am": "2026-12-22T14:45:01",
   "reihen": {
     "HY_OAS": {
       "wert": "3.65",
@@ -12,7 +12,7 @@
       "quelle": "FRED"
     },
     "VIX": {
-      "wert": "17.58",
+      "wert": "18.02",
       "beobachtungsdatum": "2026-12-22",
       "quelle": "Yahoo Finance (^VIX/^VIX3M, Cboe-Schluss, tagesaktuell)"
     },
@@ -27,14 +27,14 @@
       "quelle": "FRED"
     },
     "SOFR": {
-      "wert": "4.18",
-      "beobachtungsdatum": "2026-12-18",
+      "wert": "4.17",
+      "beobachtungsdatum": "2026-12-21",
       "quelle": "FRED"
     },
     "IORB": {
-      "wert": "4.15",
-      "beobachtungsdatum": "2026-12-22",
-      "quelle": "FRED"
+      "wert": "nicht verfügbar",
+      "quelle": "FRED",
+      "fehler": "HTTP Error 500: Internal Server Error"
     },
     "Initial_Claims": {
       "wert": "181000",
@@ -168,7 +168,7 @@
     },
     "ECB_Einlagesatz": {
       "wert": "2.5",
-      "beobachtungsdatum": "2026-12-21",
+      "beobachtungsdatum": "2026-12-22",
       "quelle": "FRED"
     },
     "Initial_Claims_Historie": {
@@ -289,7 +289,7 @@
       "werte": [
         {
           "datum": "2026-12-22",
-          "wert": 17.58
+          "wert": 18.02
         },
         {
           "datum": "2026-12-21",
@@ -389,12 +389,12 @@
     "Hormus_Transit": {
       "wert": "nicht verfügbar",
       "quelle": "IMF PortWatch",
-      "fehler": "ArcGIS-Fehler 429: Unable to perform query. Too many requests."
+      "fehler": "ArcGIS-Fehler 499: Token Required"
     },
     "BabelMandeb_Transit": {
       "wert": "nicht verfügbar",
       "quelle": "IMF PortWatch",
-      "fehler": "ArcGIS-Fehler 429: Unable to perform query. Too many requests."
+      "fehler": "ArcGIS-Fehler 499: Token Required"
     },
     "Treasury_Auktion": {
       "wert": "2.57",
@@ -407,28 +407,7 @@
   },
   "berechnet": {
     "SOFR_minus_IORB_Historie": {
-      "werte": [
-        {
-          "datum": "2026-12-18",
-          "wert": 3.0
-        },
-        {
-          "datum": "2026-12-17",
-          "wert": 2.0
-        },
-        {
-          "datum": "2026-12-16",
-          "wert": 3.0
-        },
-        {
-          "datum": "2026-12-15",
-          "wert": 5.0
-        },
-        {
-          "datum": "2026-12-14",
-          "wert": -1.0
-        }
-      ],
+      "werte": [],
       "quelle": "FRED (berechnet, letzte 5 gemeinsamen Handelstage)",
       "hinweis": "fuer die Alarm-Persistenzregel: ueber 50 bp an zwei Tagen noetig"
     },
@@ -489,21 +468,15 @@
       "hinweis": "KONTEXT, kein Ampel-Kanal (Rueckrechnung 18.10.2026 ohne Nachweis)"
     },
     "SOFR_minus_IORB_bp": {
-      "wert": 3.0,
-      "beobachtungsdatum": "2026-12-18",
-      "quelle": "FRED (berechnet)"
+      "wert": "nicht berechenbar (kein gemeinsames Datum)"
     },
     "EU_Funding_Spread_bp": {
-      "wert": -5.5,
-      "markt_datum": "2026-12-21",
-      "leitzins_datum": "2026-12-21",
-      "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
-      "quelle": "FRED/EZB/BoE (berechnet)"
+      "wert": "nicht berechenbar (Wert fehlt oder nicht numerisch)"
     },
     "UK_Funding_Spread_bp": {
-      "wert": -1.3,
-      "markt_datum": "2026-12-17",
-      "leitzins_datum": "2026-12-18",
+      "wert": -1.4,
+      "markt_datum": "2026-12-18",
+      "leitzins_datum": "2026-12-21",
       "hinweis": "Kontext, KEIN Ampel-Kanal -- nicht backtestet",
       "quelle": "FRED/EZB/BoE (berechnet)"
     },
@@ -539,18 +512,18 @@
   },
   "reihen_international": {
     "DE_Rendite_10J": {
-      "wert": "3.25",
-      "beobachtungsdatum": "2026-12-21",
+      "wert": "3.28",
+      "beobachtungsdatum": "2026-12-22",
       "quelle": "SDMX (BBSIS)"
     },
     "EU_STR": {
-      "wert": "2.445",
-      "beobachtungsdatum": "2026-12-21",
-      "quelle": "SDMX (EST)"
+      "wert": "nicht verfügbar",
+      "quelle": "SDMX",
+      "fehler": "HTTP Error 504: Gateway Time-out"
     },
     "UK_SONIA": {
-      "wert": "3.9875",
-      "beobachtungsdatum": "2026-12-17",
+      "wert": "3.9863",
+      "beobachtungsdatum": "2026-12-18",
       "quelle": "Bank of England IADB"
     },
     "UK_Rendite_10J": {
@@ -560,7 +533,7 @@
     },
     "UK_Bank_Rate": {
       "wert": "4",
-      "beobachtungsdatum": "2026-12-18",
+      "beobachtungsdatum": "2026-12-21",
       "quelle": "Bank of England IADB"
     },
     "Japan_Tagesgeldsatz": {
@@ -596,12 +569,12 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "Brent_Terminkurs": {
-      "wert": 89.32,
+      "wert": 91.4,
       "beobachtungsdatum": "2026-12-22",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 82.53,
+      "wert": 84.48,
       "beobachtungsdatum": "2026-12-22",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
