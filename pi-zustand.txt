@@ -1,17 +1,17 @@
-Zustand des Pi -- geschrieben 2026-12-22T14:46:46+01:00
+Zustand des Pi -- geschrieben 2026-12-22T22:46:15+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 10 hours, 50 minutes
+Betriebsdauer: up 18 hours, 50 minutes
 Letzter Start: 2026-12-22 03:56:03
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    61.8'C
+Temperatur:    61.3'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       267Mi       1.3Gi        13Mi       315Mi       1.5Gi
+   Mem:           1.8Gi       269Mi       1.3Gi        13Mi       315Mi       1.5Gi
    Swap:             0B          0B          0B
 
 Speicherkarte:
@@ -95,4 +95,4 @@ a9ba9e113b8cda533da0d798d59a8048  ausgangskontrolle.py
 
 BETRIEBSSTAND: OK -- 17 Dateien geprueft, alle Pruefsummen wie vorgesehen
 
-BETRIEBSSTAND: OK -- 59 Werte geprueft, alle mit lesbarem Datum, keines in der Zukunft, keines ueber seiner Altersgrenze
+BETRIEBSSTAND: OK -- 65 Werte geprueft, alle mit lesbarem Datum, keines in der Zukunft, keines ueber seiner Altersgrenze

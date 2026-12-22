@@ -1,27 +1,28 @@
 Wochenvergleich der Kennzahlen -- auf dem Pi gerechnet, nicht geschaetzt.
-Erzeugt: 2026-12-22T14:45:01
-Vergleich: Lauf vom 2026-11-24T09:45:01 gegen Lauf vom 2026-12-22T14:45:01, tatsaechlicher Abstand 28 Tage
+Erzeugt: 2026-12-22T22:45:01
+Vergleich: Lauf vom 2026-11-24T09:45:01 gegen Lauf vom 2026-12-22T22:45:01, tatsaechlicher Abstand 28 Tage
 Angefragt waren 28 Tage; genommen wurde der naechstgelegene vorhandene Lauf.
 Die Daten in Klammern sind BEOBACHTUNGSDATEN der Werte, nicht die Laufzeitpunkte.
 
-hy_oas                             3.76 (2026-11-20)  ->          3.65 (2026-12-18)   -0.11 Prozentpunkte
-ig_oas                             0.98 (2026-11-20)  ->          0.97 (2026-12-18)   -0.01 Prozentpunkte
-us_rendite_10j                     4.92 (2026-11-20)  ->          4.98 (2026-12-18)   +0.06 Prozentpunkte
-kbe_drawdown_pct                   -8.3 (2026-11-23)  ->         -16.5 (2026-12-21)   -8.2 Prozentpunkte
-kre_drawdown_pct                   -7.6 (2026-11-23)  ->         -18.1 (2026-12-21)   -10.5 Prozentpunkte
-arcc_drawdown_pct                  -6.5 (2026-11-23)  ->          -6.9 (2026-12-21)   -0.4 Prozentpunkte
-bizd_drawdown_pct                 -10.2 (2026-11-23)  ->          -7.2 (2026-12-21)   +3 Prozentpunkte
-vix                               26.82 (2026-11-24)  ->         18.02 (2026-12-22)   -8.8 Punkte  (-32.8 % von 26.82)
-vix_vix3m_ratio                  1.0439 (2026-11-23)  ->        0.8547 (2026-12-21)   -0.1892   (-18.1 % von 1.0439)
-rsp_spy_ratio                    0.2946 (2026-11-23)  ->        0.2936 (2026-12-21)   -0.001   (-0.3 % von 0.2946)
+hy_oas                             3.76 (2026-11-20)  ->          3.57 (2026-12-21)   -0.19 Prozentpunkte
+ig_oas                             0.98 (2026-11-20)  ->          0.96 (2026-12-21)   -0.02 Prozentpunkte
+sofr_iorb_bp                        2.0 (2026-11-20)  ->           2.0 (2026-12-21)   +0 bp
+us_rendite_10j                     4.92 (2026-11-20)  ->          5.02 (2026-12-21)   +0.1 Prozentpunkte
+kbe_drawdown_pct                   -8.3 (2026-11-23)  ->         -16.4 (2026-12-22)   -8.1 Prozentpunkte
+kre_drawdown_pct                   -7.6 (2026-11-23)  ->         -18.2 (2026-12-22)   -10.6 Prozentpunkte
+arcc_drawdown_pct                  -6.5 (2026-11-23)  ->          -7.0 (2026-12-22)   -0.5 Prozentpunkte
+bizd_drawdown_pct                 -10.2 (2026-11-23)  ->          -6.5 (2026-12-22)   +3.7 Prozentpunkte
+vix                               26.82 (2026-11-24)  ->         17.35 (2026-12-22)   -9.47 Punkte  (-35.3 % von 26.82)
+vix_vix3m_ratio                  1.0439 (2026-11-23)  ->        0.8619 (2026-12-22)   -0.182   (-17.4 % von 1.0439)
+rsp_spy_ratio                    0.2946 (2026-11-23)  ->        0.2944 (2026-12-22)   -0.0002   (-0.1 % von 0.2946)
 brent_spot                        92.94 (2026-11-17)  ->         83.33 (2026-12-15)   -9.61 USD/Barrel  (-10.3 % von 92.94)
-brent_termin                      86.26 (2026-11-24)  ->          91.4 (2026-12-22)   +5.14 USD/Barrel  (+6.0 % von 86.26)
+brent_termin                      86.26 (2026-11-24)  ->         91.49 (2026-12-22)   +5.23 USD/Barrel  (+6.1 % von 86.26)
 diesel_crack                      76.08 (2026-11-17)  ->         46.93 (2026-12-15)   -29.15 USD/Barrel  (-38.3 % von 76.08)
 initial_claims                   203000 (2026-11-14)  ->        181000 (2026-12-12)   -22000 Antraege  (-10.8 % von 203000)
 dollar_index                   123.5978 (2026-11-20)  ->      125.8799 (2026-12-18)   +2.2821 Indexpunkte  (+1.8 % von 123.5978)
 rohoel_lager_usa                 417797 (2026-11-13)  ->        422481 (2026-12-11)   +4684 Tausend Barrel  (+1.1 % von 417797)
 
-16 von 19 Groessen vergleichbar.
-Nicht vergleichbar: sofr_iorb_bp (heute kein Wert); hormus_transit_ais (damals kein Wert); babelmandeb_transit_ais (damals kein Wert)
+17 von 19 Groessen vergleichbar.
+Nicht vergleichbar: hormus_transit_ais (damals kein Wert); babelmandeb_transit_ais (damals kein Wert)
 
 KEINE BEWERTUNG. Diese Datei stellt gegenueber, sie urteilt nicht.
