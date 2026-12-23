@@ -1,118 +1,136 @@
 {
-  "erstellt_am": "2026-12-23T14:46:08",
+  "erstellt_am": "2026-12-23T22:45:48",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261223134500",
+  "gkg_stand": "20261223214500",
   "veraltet": false,
-  "anzahl": 12,
+  "anzahl": 14,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.5,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "wboc.com",
-      "url": "https://www.wboc.com/news/international/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/article_f5c3baa2-e827-5a7c-9dbd-19cef64b4402.html"
-    },
-    {
       "kategorie": "Policy",
-      "tonalitaet": -7.5,
+      "tonalitaet": -10.2,
       "treffer": [
         "sanctions"
       ],
-      "domain": "politico.eu",
-      "url": "https://www.politico.eu/article/migrant-crossings-poland-plummeting-pressure-latvia-border/"
+      "domain": "hanfordsentinel.com",
+      "url": "https://hanfordsentinel.com/news/national/attorney-all-avenues-of-redress-being-considered-for-snap-fraud-whistleblower-fired-by-massachusetts-gov/article_c6238c93-49f6-5ba2-84da-ef40b55ef43e.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -8.0,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "australiannews.net",
+      "url": "http://www.australiannews.net/news/279521123/russian-missile-strikes-kill-civilians-in-three-ukrainian-cities"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "myjoyonline.com",
+      "url": "https://www.myjoyonline.com/obuasi-shts-headmasters-suit-against-manasseh-mgl-was-a-nuisance-suit-samson-lardy-anyenini/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.0,
+      "treffer": [
+        "export controls"
+      ],
+      "domain": "alternet.org",
+      "url": "https://www.alternet.org/trump-veto-override-2678828729/"
     },
     {
       "kategorie": "Energie/Chokepoints",
       "tonalitaet": -6.7,
       "treffer": [
-        "red sea"
+        "tanker"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/23/the-siren-that-cried-lunch-2/"
+      "domain": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-oil-exports-continue-despite-tanker-attacks-oil-ministry-says"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279520970/deadly-blast-puts-spotlight-on-problematic-serbia-russia-relations"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -5.4,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "portstephensexaminer.com.au",
+      "url": "https://www.portstephensexaminer.com.au/story/9413793/small-businesses-battle-to-survive-wave-of-cyberattacks/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.1,
+      "tonalitaet": -4.8,
       "treffer": [
-        "oil terminal"
+        "tanker"
       ],
-      "domain": "hngn.com",
-      "url": "https://www.hngn.com/articles/274222/20261223/blockade-tightens-iran-gas-crunch-shuts-state-offices.htm"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "brazilsun.com",
-      "url": "http://www.brazilsun.com/news/279520709/new-serbian-prime-minister-faces-ongoing-fallout-from-baric-blast"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "prokerala.com",
-      "url": "https://www.prokerala.com/news/articles/a1852743.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "greekherald.com",
-      "url": "http://www.greekherald.com/news/279520709/new-serbian-prime-minister-faces-ongoing-fallout-from-baric-blast"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "hngn.com",
-      "url": "https://www.hngn.com/articles/274220/20261223/russia-pounds-ukraine-eve-christmas-truce-killing-12.htm"
+      "domain": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.5,
+      "tonalitaet": -4.6,
       "treffer": [
-        "missile"
+        "invasion"
       ],
-      "domain": "panow.com",
-      "url": "https://panow.com/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+      "domain": "wksn.com",
+      "url": "https://wksn.com/news-and-closings/local-news-headlines/972266"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.5,
+      "tonalitaet": -4.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/23/disinformation-strains-niger-nigeria-ties-and-ecowas-talks-5/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "pajhwok.com",
-      "url": "https://pajhwok.com/2026/12/23/pakistani-airstrike-in-paktika-leaves-12-civilians-martyred-20-injured/"
+      "domain": "wcsufm.org",
+      "url": "https://www.wcsufm.org/latest-from-npr/2026-12-23/u-s-military-puts-pressure-on-cuba"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.5,
+      "tonalitaet": -3.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/23/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka-3/"
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "export controls"
+      ],
+      "domain": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2026/12/23/800145971/community/american-chips-in-iranian-drones-kill-america-troops/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "wondradio.com",
+      "url": "https://wondradio.com/abc-politics/c25c5b32b5adfbf906f58ade17a2c3aa"
     }
   ],
   "gkg_alter_stunden": 0.0
