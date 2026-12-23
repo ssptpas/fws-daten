@@ -1,55 +1,109 @@
 {
-  "erstellt_am": "2026-12-23T09:45:51",
+  "erstellt_am": "2026-12-23T14:46:08",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261223081500",
+  "gkg_stand": "20261223134500",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 12,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.6,
+      "tonalitaet": -8.5,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "wboc.com",
+      "url": "https://www.wboc.com/news/international/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/article_f5c3baa2-e827-5a7c-9dbd-19cef64b4402.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "politico.eu",
+      "url": "https://www.politico.eu/article/migrant-crossings-poland-plummeting-pressure-latvia-border/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.7,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/23/the-siren-that-cried-lunch-2/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.1,
+      "treffer": [
+        "oil terminal"
+      ],
+      "domain": "hngn.com",
+      "url": "https://www.hngn.com/articles/274222/20261223/blockade-tightens-iran-gas-crunch-shuts-state-offices.htm"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "brazilsun.com",
+      "url": "http://www.brazilsun.com/news/279520709/new-serbian-prime-minister-faces-ongoing-fallout-from-baric-blast"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "prokerala.com",
+      "url": "https://www.prokerala.com/news/articles/a1852743.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "greekherald.com",
+      "url": "http://www.greekherald.com/news/279520709/new-serbian-prime-minister-faces-ongoing-fallout-from-baric-blast"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "hngn.com",
+      "url": "https://www.hngn.com/articles/274220/20261223/russia-pounds-ukraine-eve-christmas-truce-killing-12.htm"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.5,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "panow.com",
+      "url": "https://panow.com/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/23/disinformation-strains-niger-nigeria-ties-and-ecowas-talks-5/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.3,
       "treffer": [
         "airstrike"
       ],
-      "domain": "tribuneindia.com",
-      "url": "https://www.tribuneindia.com/news/world/12-killed-in-pakistani-airstrikes-on-civilian-homes-in-afghanistan/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.9,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16390353/Putin-unleashes-deadly-missile-barrage-Kyiv-plunging-city-darkness-hours-Christmas-ceasefire.html"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "bankingnews.gr",
-      "url": "https://www.bankingnews.gr/diethni/articles/918821/chaos-blackout-in-kyiv-russian-tu-95ms-with-80-missiles-all-dnieper-bridges-in-zaporizhia-collapsed"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439336"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "bankingnews.gr",
-      "url": "https://www.bankingnews.gr/diethni/articles/918821/chaos-blackout-in-kyiv-russian-tu-95ms-with-80-missiles-all-dnieper-bridges-in-zaporizhia-collapsed%20title="
+      "domain": "pajhwok.com",
+      "url": "https://pajhwok.com/2026/12/23/pakistani-airstrike-in-paktika-leaves-12-civilians-martyred-20-injured/"
     },
     {
       "kategorie": "Policy",
@@ -57,37 +111,9 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439341"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.2,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "trend.az",
-      "url": "https://www.trend.az/azerbaijan/4260739.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "crude oil"
-      ],
-      "domain": "sanantoniopost.com",
-      "url": "http://www.sanantoniopost.com/news/279519897/rupee-likely-to-weaken-towards-9320-as-strong-dollar-crude-oil-above-usd-90-weigh-ubi"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "allafrica.com",
-      "url": "https://allafrica.com/stories/202612230004.html"
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/23/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka-3/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261223081500; erfolglos: 20261223084500: HTTP Error 404: Not Found | 20261223083000: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.5
+  "gkg_alter_stunden": 0.0
 }
