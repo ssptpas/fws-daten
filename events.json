@@ -1,103 +1,93 @@
 {
-  "erstellt_am": "2026-12-22T22:45:47",
+  "erstellt_am": "2026-12-23T09:45:51",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261222214500",
+  "gkg_stand": "20261223081500",
   "veraltet": false,
-  "anzahl": 10,
+  "anzahl": 9,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -10.8,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -8.6,
       "treffer": [
-        "sanctions"
+        "airstrike"
       ],
-      "domain": "news-medical.net",
-      "url": "https://www.news-medical.net/news/20261222/Genetic-risk-shapes-heart-failure-progression-in-coronary-artery-disease-patients.aspx"
+      "domain": "tribuneindia.com",
+      "url": "https://www.tribuneindia.com/news/world/12-killed-in-pakistani-airstrikes-on-civilian-homes-in-afghanistan/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.0,
+      "tonalitaet": -7.9,
       "treffer": [
-        "drone strike"
+        "missile"
       ],
-      "domain": "dailypioneer.com",
-      "url": "https://dailypioneer.com/world/iran-blames-us-for-rare-drone-strike-in-iraq-that-killed-3-iranians"
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16390353/Putin-unleashes-deadly-missile-barrage-Kyiv-plunging-city-darkness-hours-Christmas-ceasefire.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.7,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "bankingnews.gr",
+      "url": "https://www.bankingnews.gr/diethni/articles/918821/chaos-blackout-in-kyiv-russian-tu-95ms-with-80-missiles-all-dnieper-bridges-in-zaporizhia-collapsed"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -4.7,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439336"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.7,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "bankingnews.gr",
+      "url": "https://www.bankingnews.gr/diethni/articles/918821/chaos-blackout-in-kyiv-russian-tu-95ms-with-80-missiles-all-dnieper-bridges-in-zaporizhia-collapsed%20title="
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.5,
+      "tonalitaet": -3.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/22/from-niamey-to-abuja-how-disinformation-is-complicating-west-africas-security-and-regional-diplomacy-18/"
+      "domain": "israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439341"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -5.4,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.2,
       "treffer": [
-        "cyberattack"
+        "central bank"
       ],
-      "domain": "punchng.com",
-      "url": "https://punchng.com/journalists-personal-data-stolen-in-france-cyberattack/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "natlawreview.com",
-      "url": "https://natlawreview.com/article/treasury-publishes-final-aml-whistleblower-rules-minefield-threatening"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "hotair.com",
-      "url": "https://hotair.com/david-strom/2026/12/22/poland-is-on-the-front-lines-in-the-war-for-freedom-and-its-president-just-struck-a-blow-n3822152"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "newsargus.com",
-      "url": "https://www.newsargus.com/news/national/what-congress-can-and-can-t-do-to-investigate-the-trump-administration/article_48f4290f-93e3-52ba-bb7d-21832eeb86a0.html"
+      "domain": "trend.az",
+      "url": "https://www.trend.az/azerbaijan/4260739.html"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.6,
+      "tonalitaet": -3.1,
       "treffer": [
-        "red sea"
+        "crude oil"
       ],
-      "domain": "idahopress.com",
-      "url": "http://www.idahopress.com/ap_news/us/trump-to-meet-israel-s-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/article_a8922b05-4fed-5e56-8500-bf7e93c53625.html"
+      "domain": "sanantoniopost.com",
+      "url": "http://www.sanantoniopost.com/news/279519897/rupee-likely-to-weaken-towards-9320-as-strong-dollar-crude-oil-above-usd-90-weigh-ubi"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.1,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.1,
       "treffer": [
-        "missile",
-        "ballistic"
+        "central bank"
       ],
-      "domain": "ckom.com",
-      "url": "https://www.ckom.com/2026/12/22/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.0,
-      "treffer": [
-        "missile",
-        "ballistic"
-      ],
-      "domain": "redditchadvertiser.co.uk",
-      "url": "https://www.redditchadvertiser.co.uk/news/national/26839148.zelensky-claims-first-successful-strike-using-ukrainian-made-ballistic-missile/"
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612230004.html"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 2 Viertelstunde(n) auf 20261223081500; erfolglos: 20261223084500: HTTP Error 404: Not Found | 20261223083000: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.5
 }
