@@ -1,100 +1,65 @@
 {
-  "erstellt_am": "2026-12-24T14:46:12",
+  "erstellt_am": "2026-12-24T22:45:47",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261224133000",
+  "gkg_stand": "20261224214500",
   "veraltet": false,
-  "anzahl": 13,
+  "anzahl": 7,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -7.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "the-star.co.ke",
-      "url": "https://www.the-star.co.ke/news/africa/2026-12-24-prominent-zimbabwean-anti-sanctions-activist-shot-dead-in-south-africa"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -7.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -7.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "georgiatoday.ge",
-      "url": "https://georgiatoday.ge/bokuchava-constitutional-court-judges-could-face-european-sanctions-if-opposition-parties-are-banned/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/world/5356362-australian-government-services-go-dark-holiday-cyberattack-fears"
-    },
-    {
       "kategorie": "Finanzsystem",
-      "tonalitaet": -5.1,
+      "tonalitaet": -10.2,
       "treffer": [
         "central bank"
       ],
-      "domain": "riotimesonline.com",
-      "url": "https://www.riotimesonline.com/gambia-court-jails-joy-ugboma-15-years-human-trafficking/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "jpost.com",
-      "url": "https://www.jpost.com/middle-east/article-919235"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.3,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "guardian-series.co.uk",
-      "url": "https://www.guardian-series.co.uk/news/national/26845912.ceasefire-largely-holds-ukrainian-cities-work-recover-missile-attack/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "riotimesonline.com",
-      "url": "https://www.riotimesonline.com/dea-fentanyl-walking-new-mexico-three-probes/"
+      "domain": "ncr-iran.org",
+      "url": "https://www.ncr-iran.org/en/news/economy/irans-leadership-crisis-deepens-as-financial-pressures-and-social-discontent-mount/"
     },
     {
       "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.7,
+      "treffer": [
+        "hormuz",
+        "tanker"
+      ],
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/24/784000/tanker-catches-fire-after-striking-mine-east-of-strait-of-hormuz-navy"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.5,
+      "treffer": [
+        "export controls"
+      ],
+      "domain": "iheart.com",
+      "url": "https://newsradio710.iheart.com/content/2026-12-24-trump-to-sign-sweeping-export-controls-bill-despite-concerns/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/24/783989/top-security-official-warns-any-violation-of-irans-sovereignty-will-face-immediate-response"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.8,
+      "treffer": [
+        "export controls"
+      ],
+      "domain": "rawstory.com",
+      "url": "https://www.rawstory.com/trump-chip-export-new-report/"
+    },
+    {
+      "kategorie": "Finanzsystem",
       "tonalitaet": -3.6,
       "treffer": [
-        "hormuz"
+        "central bank"
       ],
-      "domain": "webindia123.com",
-      "url": "https://news.webindia123.com/news/Articles/World/20261224/4536954.html"
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/24/783999/iran-embassy-in-baghdad-reaffirms-continued-support-for-iraqi-people"
     },
     {
       "kategorie": "Policy",
@@ -102,28 +67,9 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "riotimesonline.com",
-      "url": "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-24-2026/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "riotimesonline.com",
-      "url": "https://www.riotimesonline.com/asia-intelligence-brief-thursday-december-24-2026/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "export controls"
-      ],
-      "domain": "english.news.cn",
-      "url": "https://english.news.cn/20261224/d8420d822bc04f31b0e60daad3c32f9b/c.html"
+      "domain": "timesofmalta.com",
+      "url": "https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261224133000; erfolglos: 20261224134500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
