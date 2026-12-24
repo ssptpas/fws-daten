@@ -1,91 +1,91 @@
 {
-  "erstellt_am": "2026-12-24T09:45:51",
+  "erstellt_am": "2026-12-24T14:46:12",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261224083000",
+  "gkg_stand": "20261224133000",
   "veraltet": false,
-  "anzahl": 11,
+  "anzahl": 13,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -10.6,
+      "kategorie": "Policy",
+      "tonalitaet": -7.8,
       "treffer": [
-        "airstrike"
+        "sanctions"
       ],
-      "domain": "dailyk2.com",
-      "url": "https://dailyk2.com/pakistan-rejects-afghan-taliban-claims-of-airstrikes-in-north-waziristan/"
+      "domain": "the-star.co.ke",
+      "url": "https://www.the-star.co.ke/news/africa/2026-12-24-prominent-zimbabwean-anti-sanctions-activist-shot-dead-in-south-africa"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.5,
+      "tonalitaet": -7.6,
       "treffer": [
-        "state of emergency"
+        "sanctions"
       ],
-      "domain": "wtxl.com",
-      "url": "https://www.wtxl.com/news/local-state-of-emergency-declared-for-southern-georgia-county-after-heavy-rains"
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "georgiatoday.ge",
+      "url": "https://georgiatoday.ge/bokuchava-constitutional-court-judges-could-face-european-sanctions-if-opposition-parties-are-banned/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.9,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -6.3,
+      "tonalitaet": -5.9,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/tech/indian-bank-restores-internet-banking-services-after-bot-based-cyberattack-forces-temporary-suspension"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.1,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "rferl.org",
-      "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.1,
-      "treffer": [
-        "sanctions"
-      ],
       "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/business/5356349-how-could-us-chip-laws-impact-china-and-global-trade"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/24/mtn-ghana-outage-triggers-political-fallout-87/"
+      "url": "https://english.aawsat.com/world/5356362-australian-government-services-go-dark-holiday-cyberattack-fears"
     },
     {
       "kategorie": "Finanzsystem",
-      "tonalitaet": -4.1,
+      "tonalitaet": -5.1,
       "treffer": [
         "central bank"
       ],
-      "domain": "ohiostandard.com",
-      "url": "http://www.ohiostandard.com/news/279521894/biggest-problem-isnt-china-it-the-fed-trump-escalates-clash-with-central-bank-over-interest-rate-hikes"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "newyorkstatesman.com",
-      "url": "http://www.newyorkstatesman.com/news/279521933/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-usd-30-microsoft"
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/gambia-court-jails-joy-ugboma-15-years-human-trafficking/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.8,
+      "tonalitaet": -4.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/world/5356329-uk-israel-committed-%E2%80%98more-constructive%E2%80%99-relations"
+      "domain": "jpost.com",
+      "url": "https://www.jpost.com/middle-east/article-919235"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "guardian-series.co.uk",
+      "url": "https://www.guardian-series.co.uk/news/national/26845912.ceasefire-largely-holds-ukrainian-cities-work-recover-missile-attack/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/dea-fentanyl-walking-new-mexico-three-probes/"
     },
     {
       "kategorie": "Energie/Chokepoints",
@@ -93,19 +93,37 @@
       "treffer": [
         "hormuz"
       ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279522191/irgc-navy-claims-destruction-of-fourth-us-unmanned-garc-vessel-refutes-american-control-over-strait-of-hormuz"
+      "domain": "webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20261224/4536954.html"
     },
     {
-      "kategorie": "Energie/Chokepoints",
+      "kategorie": "Policy",
       "tonalitaet": -3.5,
       "treffer": [
-        "hormuz"
+        "sanctions"
       ],
-      "domain": "newyorkstatesman.com",
-      "url": "http://www.newyorkstatesman.com/news/279521935/trump-touts-us-naval-blockade-of-iran-as-single-greatest-in-history-claims-higher-oil-flow-from-strait-of-hormuz"
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-24-2026/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/asia-intelligence-brief-thursday-december-24-2026/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "export controls"
+      ],
+      "domain": "english.news.cn",
+      "url": "https://english.news.cn/20261224/d8420d822bc04f31b0e60daad3c32f9b/c.html"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261224083000; erfolglos: 20261224084500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261224133000; erfolglos: 20261224134500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
