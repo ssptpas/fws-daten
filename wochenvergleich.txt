@@ -1,6 +1,6 @@
 Wochenvergleich der Kennzahlen -- auf dem Pi gerechnet, nicht geschaetzt.
-Erzeugt: 2026-12-24T22:45:01
-Vergleich: Lauf vom 2026-11-26T09:45:01 gegen Lauf vom 2026-12-24T22:45:01, tatsaechlicher Abstand 28 Tage
+Erzeugt: 2026-12-25T09:45:01
+Vergleich: Lauf vom 2026-11-27T09:45:01 gegen Lauf vom 2026-12-25T09:45:01, tatsaechlicher Abstand 28 Tage
 Angefragt waren 28 Tage; genommen wurde der naechstgelegene vorhandene Lauf.
 Die Daten in Klammern sind BEOBACHTUNGSDATEN der Werte, nicht die Laufzeitpunkte.
 
@@ -12,11 +12,11 @@ kbe_drawdown_pct                   -7.5 (2026-11-25)  ->         -15.2 (2026-12-
 kre_drawdown_pct                   -7.2 (2026-11-25)  ->         -17.0 (2026-12-24)   -9.8 Prozentpunkte
 arcc_drawdown_pct                  -5.4 (2026-11-25)  ->          -6.0 (2026-12-24)   -0.6 Prozentpunkte
 bizd_drawdown_pct                  -7.3 (2026-11-25)  ->          -3.5 (2026-12-24)   +3.8 Prozentpunkte
-vix                               27.05 (2026-11-26)  ->         14.82 (2026-12-24)   -12.23 Punkte  (-45.2 % von 27.05)
+vix                               24.92 (2026-11-27)  ->         14.82 (2026-12-24)   -10.1 Punkte  (-40.5 % von 24.92)
 vix_vix3m_ratio                  1.0761 (2026-11-25)  ->        0.7921 (2026-12-24)   -0.284   (-26.4 % von 1.0761)
 rsp_spy_ratio                     0.301 (2026-11-25)  ->        0.2943 (2026-12-24)   -0.0067   (-2.2 % von 0.301)
 brent_spot                         91.8 (2026-11-24)  ->         93.05 (2026-12-22)   +1.25 USD/Barrel  (+1.4 % von 91.8)
-brent_termin                       90.7 (2026-11-26)  ->         88.22 (2026-12-24)   -2.48 USD/Barrel  (-2.7 % von 90.7)
+brent_termin                      92.55 (2026-11-27)  ->          90.8 (2026-12-24)   -1.75 USD/Barrel  (-1.9 % von 92.55)
 diesel_crack                      70.47 (2026-11-24)  ->         48.31 (2026-12-22)   -22.16 USD/Barrel  (-31.4 % von 70.47)
 initial_claims                   189000 (2026-11-21)  ->        181000 (2026-12-19)   -8000 Antraege  (-4.2 % von 189000)
 hormus_transit_ais                    1 (2026-11-22)  ->             3 (2026-12-20)   +2 Schiffe/Tag (AIS-sichtbar)  (+200.0 % von 1)

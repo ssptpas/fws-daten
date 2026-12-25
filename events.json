@@ -1,65 +1,74 @@
 {
-  "erstellt_am": "2026-12-24T22:45:47",
+  "erstellt_am": "2026-12-25T09:45:38",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261224214500",
+  "gkg_stand": "20261225083000",
   "veraltet": false,
-  "anzahl": 7,
+  "anzahl": 10,
   "ereignisse": [
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -10.2,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -7.1,
       "treffer": [
-        "central bank"
+        "tanker"
       ],
-      "domain": "ncr-iran.org",
-      "url": "https://www.ncr-iran.org/en/news/economy/irans-leadership-crisis-deepens-as-financial-pressures-and-social-discontent-mount/"
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/two-tankers-collide-off-south-koreas-southwestern-coast-causing-oil-spill"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.7,
+      "tonalitaet": -6.0,
       "treffer": [
         "hormuz",
         "tanker"
       ],
-      "domain": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/24/784000/tanker-catches-fire-after-striking-mine-east-of-strait-of-hormuz-navy"
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279524394/iran-says-3-tankers-caught-fire-after-hitting-mines-in-hormuz-strait"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -6.5,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.8,
       "treffer": [
-        "export controls"
+        "tanker"
       ],
-      "domain": "iheart.com",
-      "url": "https://newsradio710.iheart.com/content/2026-12-24-trump-to-sign-sweeping-export-controls-bill-despite-concerns/"
+      "domain": "thefrontierpost.com",
+      "url": "https://thefrontierpost.com/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.4,
+      "tonalitaet": -5.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/24/783989/top-security-official-warns-any-violation-of-irans-sovereignty-will-face-immediate-response"
+      "domain": "gjsentinel.com",
+      "url": "https://www.gjsentinel.com/news/world/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/article_e80d4b3c-6d44-5728-9e1b-22033608ff1e.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "newyorkstatesman.com",
+      "url": "http://www.newyorkstatesman.com/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.8,
+      "tonalitaet": -4.3,
       "treffer": [
-        "export controls"
+        "sanctions"
       ],
-      "domain": "rawstory.com",
-      "url": "https://www.rawstory.com/trump-chip-export-new-report/"
+      "domain": "hurriyetdailynews.com",
+      "url": "https://www.hurriyetdailynews.com/how-could-us-chip-laws-impact-china-and-global-trade-230985"
     },
     {
-      "kategorie": "Finanzsystem",
+      "kategorie": "Breite",
       "tonalitaet": -3.6,
       "treffer": [
-        "central bank"
+        "cyberattack"
       ],
-      "domain": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/24/783999/iran-embassy-in-baghdad-reaffirms-continued-support-for-iraqi-people"
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/tech/cyberattacks-on-indian-banks-what-users-need-to-do-to-protect-their-accounts"
     },
     {
       "kategorie": "Policy",
@@ -67,9 +76,28 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "timesofmalta.com",
-      "url": "https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064"
+      "domain": "thefrontierpost.com",
+      "url": "https://thefrontierpost.com/trump-says-weighing-whether-cuba-military-action-necessary-nbc/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/economy/bank-of-india-halts-digital-fund-transfers-after-suspected-cyberattack/4170602"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "thefrontierpost.com",
+      "url": "https://thefrontierpost.com/bank-of-india-halts-digital-fund-transfers-after-suspected-cyberattack/"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261225083000; erfolglos: 20261225084500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
