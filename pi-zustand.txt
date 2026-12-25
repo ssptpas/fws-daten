@@ -1,22 +1,22 @@
-Zustand des Pi -- geschrieben 2026-12-25T09:46:43+01:00
+Zustand des Pi -- geschrieben 2026-12-25T14:47:14+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 3 days, 5 hours, 50 minutes
+Betriebsdauer: up 3 days, 10 hours, 51 minutes
 Letzter Start: 2026-12-22 03:56:03
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    59.9'C
+Temperatur:    59.4'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       276Mi       1.3Gi        19Mi       323Mi       1.5Gi
+   Mem:           1.8Gi       281Mi       1.3Gi        19Mi       324Mi       1.5Gi
    Swap:             0B          0B          0B
 
 Speicherkarte:
    Filesystem      Size  Used Avail Use% Mounted on
-   overlayroot     924M  8.7M  916M   1% /
+   overlayroot     924M  9.0M  915M   1% /
    /dev/mmcblk0p1  505M   68M  437M  14% /boot/firmware
 
 Kartenmeldungen des Systems (mmc/mmcblk), letzte 10:
@@ -32,7 +32,6 @@ Kartenmeldungen des Systems (mmc/mmcblk), letzte 10:
    [    2.482252] EXT4-fs (mmcblk0p2): mounted filesystem 02f61d5e-92cb-4f9c-a781-099d97795020 ro with ordered data mode. Quota mode: none.
 
 Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
-   Dec 25 00:53:55 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
    Dec 25 01:14:26 RaspberryPi-4b systemd-remount-fs[7505]: /usr/bin/mount for / exited with exit status 32.
    Dec 25 01:14:26 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
    Dec 25 01:14:26 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
@@ -62,6 +61,7 @@ Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
    Dec 25 07:12:23 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
    Dec 25 07:12:23 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
    Dec 25 07:12:23 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
+   Dec 25 13:30:50 RaspberryPi-4b avahi-daemon[539]: Host name conflict, retrying with RaspberryPi-4b-3
 
 Fehlgeschlagene Dienste:
      UNIT                       LOAD   ACTIVE SUB    DESCRIPTION
@@ -95,5 +95,5 @@ a9ba9e113b8cda533da0d798d59a8048  ausgangskontrolle.py
 
 BETRIEBSSTAND: OK -- 17 Dateien geprueft, alle Pruefsummen wie vorgesehen
 
-BETRIEBSSTAND: OK -- 65 Werte geprueft, alle mit lesbarem Datum, keines in der Zukunft, keines ueber seiner Altersgrenze
+BETRIEBSSTAND: OK -- 63 Werte geprueft, alle mit lesbarem Datum, keines in der Zukunft, keines ueber seiner Altersgrenze
 BETRIEBSSTAND: HINWEIS -- UK_Rendite_10J ist 8 Tage alt (2026-12-17) und damit ueber seinem gemessenen Hoechstalter von 6 Tagen; harte Grenze 10

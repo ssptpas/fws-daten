@@ -1,56 +1,64 @@
 {
-  "erstellt_am": "2026-12-25T09:45:38",
+  "erstellt_am": "2026-12-25T14:46:09",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261225083000",
+  "gkg_stand": "20261225133000",
   "veraltet": false,
-  "anzahl": 10,
+  "anzahl": 16,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.1,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.0,
       "treffer": [
-        "tanker"
+        "missile"
       ],
-      "domain": "thestar.com.my",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/two-tankers-collide-off-south-koreas-southwestern-coast-causing-oil-spill"
+      "domain": "brandonsun.com",
+      "url": "https://www.brandonsun.com/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.0,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.7,
       "treffer": [
-        "hormuz",
-        "tanker"
+        "missile"
       ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279524394/iran-says-3-tankers-caught-fire-after-hitting-mines-in-hormuz-strait"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.8,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "thefrontierpost.com",
-      "url": "https://thefrontierpost.com/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage/"
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/world/finland-says-russian-missile-likely-violated-its-airspace-warns-of-escalation-risks-article-14111416.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.7,
+      "tonalitaet": -5.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "gjsentinel.com",
-      "url": "https://www.gjsentinel.com/news/world/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/article_e80d4b3c-6d44-5728-9e1b-22033608ff1e.html"
+      "domain": "mymotherlode.com",
+      "url": "https://mymotherlode.com/news/world/11414561/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts.html"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.3,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.0,
       "treffer": [
-        "tanker"
+        "airstrike"
       ],
-      "domain": "newyorkstatesman.com",
-      "url": "http://www.newyorkstatesman.com/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines"
+      "domain": "oklahomacitysun.com",
+      "url": "http://www.oklahomacitysun.com/news/279524640/idf-confirms-hostage-held-by-hamas-likely-died-as-result-of-israeli-airstrike"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/25/mtn-ghana-outage-triggers-political-fallout-105/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "clevelandstar.com",
+      "url": "http://www.clevelandstar.com/news/279521515/ai-hacking-tools-fuel-surge-in-cyberattack-calls-cloudflare-says"
     },
     {
       "kategorie": "Policy",
@@ -58,8 +66,44 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "hurriyetdailynews.com",
-      "url": "https://www.hurriyetdailynews.com/how-could-us-chip-laws-impact-china-and-global-trade-230985"
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/25/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "bendigoadvertiser.com.au",
+      "url": "https://www.bendigoadvertiser.com.au/story/9414095/finland-says-downed-object-likely-a-russian-missile/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -4.0,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "examiner.com.au",
+      "url": "https://www.examiner.com.au/story/9414095/finland-says-downed-object-likely-a-russian-missile/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "wmtw.com",
+      "url": "https://www.wmtw.com/article/havana-cubans-face-blackouts-food-shortages-holidays/74793447"
     },
     {
       "kategorie": "Breite",
@@ -67,37 +111,46 @@
       "treffer": [
         "cyberattack"
       ],
-      "domain": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/tech/cyberattacks-on-indian-banks-what-users-need-to-do-to-protect-their-accounts"
+      "domain": "channelnewsasia.com",
+      "url": "https://www.channelnewsasia.com/east-asia/japan-cyberattack-data-exposed-government-6737026"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "cyprusnews.eu",
+      "url": "https://cyprusnews.eu/cnn-kosmos/finland-says-it-shot-down-a-russian-cruise-missile-that-violated-its-airspace/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "aawsat.com",
+      "url": "https://english.aawsat.com/technology/5356764-japan-says-data-300000-people-exposed-after-cyberattack"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.5,
+      "tonalitaet": -3.6,
       "treffer": [
         "sanctions"
       ],
-      "domain": "thefrontierpost.com",
-      "url": "https://thefrontierpost.com/trump-says-weighing-whether-cuba-military-action-necessary-nbc/"
+      "domain": "channelnewsasia.com",
+      "url": "https://www.channelnewsasia.com/watch/us-cuba-tensions-china-urges-washington-end-military-threats-sanctions-havana-6737021"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -3.4,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "aa.com.tr",
-      "url": "https://aa.com.tr/en/economy/bank-of-india-halts-digital-fund-transfers-after-suspected-cyberattack/4170602"
-    },
-    {
-      "kategorie": "Breite",
+      "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -3.3,
       "treffer": [
-        "cyberattack"
+        "missile"
       ],
-      "domain": "thefrontierpost.com",
-      "url": "https://thefrontierpost.com/bank-of-india-halts-digital-fund-transfers-after-suspected-cyberattack/"
+      "domain": "themoscowtimes.com",
+      "url": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261225083000; erfolglos: 20261225084500: HTTP Error 404: Not Found",
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261225133000; erfolglos: 20261225134500: HTTP Error 404: Not Found",
   "gkg_alter_stunden": 0.3
 }
