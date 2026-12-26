@@ -1,66 +1,65 @@
 {
-  "erstellt_am": "2026-12-26T09:45:41",
+  "erstellt_am": "2026-12-26T14:45:42",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261226083000",
+  "gkg_stand": "20261226134500",
   "veraltet": false,
   "anzahl": 6,
   "ereignisse": [
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.8,
+      "tonalitaet": -6.3,
       "treffer": [
         "missile"
       ],
-      "domain": "wmtw.com",
-      "url": "https://www.wmtw.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279"
+      "domain": "bordertelegraph.com",
+      "url": "https://www.bordertelegraph.com/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.6,
+      "tonalitaet": -6.2,
       "treffer": [
         "missile"
       ],
-      "domain": "ktvz.com",
-      "url": "https://ktvz.com/news/national-world/cnn-world/2026/12/25/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.9,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "theamericanconservative.com",
-      "url": "https://www.theamericanconservative.com/automating-armageddon/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.0,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "latintimes.com",
-      "url": "https://www.latintimes.com/missiles-strike-kyiv-after-christmas-ceasefire-603445"
+      "domain": "krwg.org",
+      "url": "https://www.krwg.org/national-news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.9,
+      "tonalitaet": -6.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "latintimes.com",
-      "url": "https://www.latintimes.com/cuba-ready-defend-itself-prefers-talks-trump-action-603437"
+      "domain": "iheart.com",
+      "url": "https://newsradio967.iheart.com/content/2026-12-26-trump-warns-cuba-amid-rising-tensions/"
     },
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.9,
+      "kategorie": "Breite",
+      "tonalitaet": -5.4,
       "treffer": [
-        "central bank"
+        "cyberattack"
       ],
-      "domain": "aol.co.uk",
-      "url": "https://www.aol.co.uk/articles/ai-crash-el-ni-o-080016000.html"
+      "domain": "stcatharinesstandard.ca",
+      "url": "https://www.stcatharinesstandard.ca/news/ontario/outages-disruptions-cyberattacks-we-ve-seen-lots-in-recent-years-these-were-some-of-the-big-ones/article_50ad4b6c-07fb-550b-acac-53a98e9260e7.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "bankingnews.gr",
+      "url": "https://www.bankingnews.gr/diethni/articles/919297/qatar-takes-iran-lng-tanker-strike-to-un-as-irgc-threatens-uae"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "export controls"
+      ],
+      "domain": "el-balad.com",
+      "url": "https://el-balad.com/17079550"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261226083000; erfolglos: 20261226084500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
