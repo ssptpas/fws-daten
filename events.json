@@ -1,65 +1,84 @@
 {
-  "erstellt_am": "2026-12-26T14:45:42",
+  "erstellt_am": "2026-12-26T22:45:38",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261226134500",
+  "gkg_stand": "20261226213000",
   "veraltet": false,
-  "anzahl": 6,
+  "anzahl": 8,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.3,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "bordertelegraph.com",
-      "url": "https://www.bordertelegraph.com/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.2,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "krwg.org",
-      "url": "https://www.krwg.org/national-news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-    },
-    {
       "kategorie": "Policy",
-      "tonalitaet": -6.0,
+      "tonalitaet": -6.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "iheart.com",
-      "url": "https://newsradio967.iheart.com/content/2026-12-26-trump-warns-cuba-amid-rising-tensions/"
+      "domain": "raialyoum.com",
+      "url": "https://www.raialyoum.com/iran-has-decided-to-breach-the-economic-ban-on-its-ports-will-it-succeed/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -5.4,
+      "tonalitaet": -5.9,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "stcatharinesstandard.ca",
-      "url": "https://www.stcatharinesstandard.ca/news/ontario/outages-disruptions-cyberattacks-we-ve-seen-lots-in-recent-years-these-were-some-of-the-big-ones/article_50ad4b6c-07fb-550b-acac-53a98e9260e7.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "tanker"
-      ],
-      "domain": "bankingnews.gr",
-      "url": "https://www.bankingnews.gr/diethni/articles/919297/qatar-takes-iran-lng-tanker-strike-to-un-as-irgc-threatens-uae"
+      "domain": "cinaradio.com",
+      "url": "https://www.cinaradio.com/2026/12/26/over-120-rajasthan-government-websites-shut-over-cyberattack-threat/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.3,
+      "tonalitaet": -5.3,
       "treffer": [
-        "export controls"
+        "sanctions"
       ],
-      "domain": "el-balad.com",
-      "url": "https://el-balad.com/17079550"
+      "domain": "whmi.com",
+      "url": "https://www.whmi.com/news/fox/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "mandeb"
+      ],
+      "domain": "raialyoum.com",
+      "url": "https://www.raialyoum.com/does-trump-eisenkot-offer-the-military-deal-before-attacking-iran/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "raialyoum.com",
+      "url": "https://www.raialyoum.com/the-israeli-assassination-of-iranian-scientists-is-significant-for-4-reasons/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "whmi.com",
+      "url": "https://www.whmi.com/news/fox/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "airforcetimes.com",
+      "url": "https://www.airforcetimes.com/news/your-air-force/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "redstate.com",
+      "url": "https://redstate.com/streiff/2026/12/26/finland-downplays-russian-missile-that-turned-90-degrees-toward-its-largest-arms-depot-n2210918"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261226213000; erfolglos: 20261226214500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
