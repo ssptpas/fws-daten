@@ -1,56 +1,66 @@
 {
-  "erstellt_am": "2026-12-25T22:45:55",
+  "erstellt_am": "2026-12-26T09:45:41",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261225214500",
+  "gkg_stand": "20261226083000",
   "veraltet": false,
-  "anzahl": 5,
+  "anzahl": 6,
   "ereignisse": [
     {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.8,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "wmtw.com",
+      "url": "https://www.wmtw.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.6,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "ktvz.com",
+      "url": "https://ktvz.com/news/national-world/cnn-world/2026/12/25/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.9,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "theamericanconservative.com",
+      "url": "https://www.theamericanconservative.com/automating-armageddon/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.0,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "latintimes.com",
+      "url": "https://www.latintimes.com/missiles-strike-kyiv-after-christmas-ceasefire-603445"
+    },
+    {
       "kategorie": "Policy",
-      "tonalitaet": -4.6,
+      "tonalitaet": -4.9,
       "treffer": [
         "sanctions"
       ],
-      "domain": "batonrougepost.com",
-      "url": "http://www.batonrougepost.com/news/279521534/beijing-weighs-wider-rare-earth-curbs-over-us-chip-law"
+      "domain": "latintimes.com",
+      "url": "https://www.latintimes.com/cuba-ready-defend-itself-prefers-talks-trump-action-603437"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.0,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -3.9,
       "treffer": [
-        "missile"
+        "central bank"
       ],
-      "domain": "rutland-times.co.uk",
-      "url": "https://www.rutland-times.co.uk/national/uk-expresses-solidarity-with-finland-after-airspace-violated-by-russian-missile-175911/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.7,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "dunmowbroadcast.co.uk",
-      "url": "https://www.dunmowbroadcast.co.uk/news/national/26847490.uk-expresses-solidarity-finland-airspace-violated-russian-missile/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "medicinehatnews.com",
-      "url": "https://medicinehatnews.com/news/national-news/2026/12/25/carney-condemns-highly-likely-cruise-missile-from-russia-into-finnish-airspace/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.0,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "crossmap.com",
-      "url": "https://news.crossmap.com/2026/12/25/finnish-president-says-downed-object-probably-russian-missile/"
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/ai-crash-el-ni-o-080016000.html"
     }
   ],
-  "gkg_alter_stunden": 0.0
+  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261226083000; erfolglos: 20261226084500: HTTP Error 404: Not Found",
+  "gkg_alter_stunden": 0.3
 }
