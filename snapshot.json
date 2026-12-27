@@ -1,5 +1,5 @@
 {
-  "erstellt_am": "2026-12-27T09:45:01",
+  "erstellt_am": "2026-12-27T14:45:01",
   "reihen": {
     "HY_OAS": {
       "wert": "3.55",
@@ -395,11 +395,9 @@
       "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
     },
     "BabelMandeb_Transit": {
-      "wert": 34,
-      "tanker": 10,
-      "beobachtungsdatum": "2026-12-20",
+      "wert": "nicht verfügbar",
       "quelle": "IMF PortWatch",
-      "einheit": "Schiffe/Tag (ca. 1 Woche verzoegert)"
+      "fehler": "ArcGIS-Fehler 429: Unable to perform query. Too many requests."
     },
     "Treasury_Auktion": {
       "wert": "2.62",
@@ -606,7 +604,7 @@
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },
     "WTI_Terminkurs": {
-      "wert": 80.93,
+      "wert": 80.63,
       "beobachtungsdatum": "2026-12-24",
       "quelle": "Yahoo Finance (inoffiziell, keine offizielle API)"
     },

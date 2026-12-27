@@ -1,119 +1,46 @@
 {
-  "erstellt_am": "2026-12-27T09:45:37",
+  "erstellt_am": "2026-12-27T14:45:50",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261227084500",
+  "gkg_stand": "20261227134500",
   "veraltet": false,
-  "anzahl": 14,
+  "anzahl": 7,
   "ereignisse": [
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -6.9,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.6,
       "treffer": [
-        "central bank"
+        "red sea"
       ],
-      "domain": "slguardian.org",
-      "url": "https://slguardian.org/europe-counts-the-cost-of-christmas-disruptions-as-economic-pressures-mount/"
+      "domain": "the-messenger.com",
+      "url": "https://www.the-messenger.com/news/world/article_f0d4818c-e251-51fa-a28f-c5aa946f1558.html"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.8,
+      "tonalitaet": -7.1,
       "treffer": [
-        "mandeb",
         "red sea"
       ],
-      "domain": "slguardian.org",
-      "url": "https://slguardian.org/houthis-claim-new-gains-in-yemen-as-battle-for-taiz-intensifies/"
+      "domain": "idahostatejournal.com",
+      "url": "https://www.idahostatejournal.com/news/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_384bebce-3334-5dbe-b948-d3acd626a4b3.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.5,
+      "tonalitaet": -4.8,
       "treffer": [
         "sanctions"
       ],
-      "domain": "dailygazette.com",
-      "url": "https://www.dailygazette.com/leader_herald/ap/world/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article_0257b619-f014-568f-94e1-1f2974a549d8.html"
+      "domain": "ktbb.com",
+      "url": "https://ktbb.com/post/?p=1571049"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/27/trump-failed-to-stop-putin-history-will-never-forgive-him-6/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "trinidadtimes.com",
-      "url": "http://www.trinidadtimes.com/news/279527399/us-lawmakers-warn-trump-against-attacking-cuba"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "albeu.com",
-      "url": "https://albeu.com/english/israel-kills-senior-hezbollah-commander-in-airstrike-near-beirut/1156094/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "kpbs.org",
-      "url": "https://www.kpbs.org/news/international/2026/12/26/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "austinglobe.com",
-      "url": "http://www.austinglobe.com/news/279527536/miami-dade-commissioner-calls-cuba-national-security-threat-urges-confrontation"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "kgou.org",
-      "url": "https://www.kgou.org/politics-and-government/2026-12-27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.1,
-      "treffer": [
-        "military strike"
-      ],
-      "domain": "bendigoadvertiser.com.au",
-      "url": "https://www.bendigoadvertiser.com.au/story/9414179/israeli-military-strike-kills-hezbollah-commander/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "juancole.com",
-      "url": "https://www.juancole.com/2026/12/protests-turbulent-republic.html"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -4.3,
       "treffer": [
-        "missile"
+        "sanctions"
       ],
-      "domain": "juancole.com",
-      "url": "https://www.juancole.com/2026/12/houthis-missile-setbacks.html"
+      "domain": "peakoil.com",
+      "url": "https://peakoil.com/publicpolicy/cuba-under-siege-us-sanctions-reach-peak-after-60-years"
     },
     {
       "kategorie": "Policy",
@@ -121,17 +48,26 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "slguardian.org",
-      "url": "https://slguardian.org/us-warship-off-cuba-raises-fears-of-military-action-as-trump-weighs-options/"
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties"
     },
     {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -3.1,
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
       "treffer": [
-        "central bank"
+        "sanctions"
       ],
-      "domain": "slguardian.org",
-      "url": "https://slguardian.org/the-global-economy-in-2027-artificial-intelligence-faces-its-moment-of-truth/"
+      "domain": "nbcnews.com",
+      "url": "https://www.nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "idahostatejournal.com",
+      "url": "https://www.idahostatejournal.com/news/national/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_4cac150b-7066-5593-bc79-6696cfac4714.html"
     }
   ],
   "gkg_alter_stunden": 0.0
