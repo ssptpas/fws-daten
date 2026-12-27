@@ -1,84 +1,138 @@
 {
-  "erstellt_am": "2026-12-26T22:45:38",
+  "erstellt_am": "2026-12-27T09:45:37",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261226213000",
+  "gkg_stand": "20261227084500",
   "veraltet": false,
-  "anzahl": 8,
+  "anzahl": 14,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -6.7,
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -6.9,
       "treffer": [
-        "sanctions"
+        "central bank"
       ],
-      "domain": "raialyoum.com",
-      "url": "https://www.raialyoum.com/iran-has-decided-to-breach-the-economic-ban-on-its-ports-will-it-succeed/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "cinaradio.com",
-      "url": "https://www.cinaradio.com/2026/12/26/over-120-rajasthan-government-websites-shut-over-cyberattack-threat/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "whmi.com",
-      "url": "https://www.whmi.com/news/fox/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/europe-counts-the-cost-of-christmas-disruptions-as-economic-pressures-mount/"
     },
     {
       "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.8,
+      "treffer": [
+        "mandeb",
+        "red sea"
+      ],
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/houthis-claim-new-gains-in-yemen-as-battle-for-taiz-intensifies/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "dailygazette.com",
+      "url": "https://www.dailygazette.com/leader_herald/ap/world/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article_0257b619-f014-568f-94e1-1f2974a549d8.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/27/trump-failed-to-stop-putin-history-will-never-forgive-him-6/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "trinidadtimes.com",
+      "url": "http://www.trinidadtimes.com/news/279527399/us-lawmakers-warn-trump-against-attacking-cuba"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.4,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "albeu.com",
+      "url": "https://albeu.com/english/israel-kills-senior-hezbollah-commander-in-airstrike-near-beirut/1156094/"
+    },
+    {
+      "kategorie": "Policy",
       "tonalitaet": -5.3,
       "treffer": [
-        "mandeb"
+        "sanctions"
       ],
-      "domain": "raialyoum.com",
-      "url": "https://www.raialyoum.com/does-trump-eisenkot-offer-the-military-deal-before-attacking-iran/"
+      "domain": "kpbs.org",
+      "url": "https://www.kpbs.org/news/international/2026/12/26/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.6,
+      "tonalitaet": -5.3,
       "treffer": [
         "sanctions"
       ],
-      "domain": "raialyoum.com",
-      "url": "https://www.raialyoum.com/the-israeli-assassination-of-iranian-scientists-is-significant-for-4-reasons/"
+      "domain": "austinglobe.com",
+      "url": "http://www.austinglobe.com/news/279527536/miami-dade-commissioner-calls-cuba-national-security-threat-urges-confrontation"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.3,
+      "tonalitaet": -5.2,
       "treffer": [
         "sanctions"
       ],
-      "domain": "whmi.com",
-      "url": "https://www.whmi.com/news/fox/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts"
+      "domain": "kgou.org",
+      "url": "https://www.kgou.org/politics-and-government/2026-12-27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.1,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "bendigoadvertiser.com.au",
+      "url": "https://www.bendigoadvertiser.com.au/story/9414179/israeli-military-strike-kills-hezbollah-commander/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "juancole.com",
+      "url": "https://www.juancole.com/2026/12/protests-turbulent-republic.html"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -4.3,
       "treffer": [
-        "military strike"
+        "missile"
       ],
-      "domain": "airforcetimes.com",
-      "url": "https://www.airforcetimes.com/news/your-air-force/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/"
+      "domain": "juancole.com",
+      "url": "https://www.juancole.com/2026/12/houthis-missile-setbacks.html"
     },
     {
-      "kategorie": "Energie/Chokepoints",
+      "kategorie": "Policy",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/us-warship-off-cuba-raises-fears-of-military-action-as-trump-weighs-options/"
+    },
+    {
+      "kategorie": "Finanzsystem",
       "tonalitaet": -3.1,
       "treffer": [
-        "tanker"
+        "central bank"
       ],
-      "domain": "redstate.com",
-      "url": "https://redstate.com/streiff/2026/12/26/finland-downplays-russian-missile-that-turned-90-degrees-toward-its-largest-arms-depot-n2210918"
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/the-global-economy-in-2027-artificial-intelligence-faces-its-moment-of-truth/"
     }
   ],
-  "rueckfall": "angekuendigte Datei nicht ausgeliefert, Rueckfall um 1 Viertelstunde(n) auf 20261226213000; erfolglos: 20261226214500: HTTP Error 404: Not Found",
-  "gkg_alter_stunden": 0.3
+  "gkg_alter_stunden": 0.0
 }
