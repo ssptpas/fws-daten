@@ -1,28 +1,37 @@
 {
-  "erstellt_am": "2026-12-27T14:45:50",
+  "erstellt_am": "2026-12-27T22:45:40",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261227134500",
+  "gkg_stand": "20261227214500",
   "veraltet": false,
-  "anzahl": 7,
+  "anzahl": 12,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.6,
+      "kategorie": "Policy",
+      "tonalitaet": -7.3,
       "treffer": [
-        "red sea"
+        "sanctions"
       ],
-      "domain": "the-messenger.com",
-      "url": "https://www.the-messenger.com/news/world/article_f0d4818c-e251-51fa-a28f-c5aa946f1558.html"
+      "domain": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/rand-paul-jeffries-oppose-military-action-cuba-1841170"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.1,
+      "kategorie": "Policy",
+      "tonalitaet": -6.6,
       "treffer": [
-        "red sea"
+        "sanctions"
       ],
-      "domain": "idahostatejournal.com",
-      "url": "https://www.idahostatejournal.com/news/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_384bebce-3334-5dbe-b948-d3acd626a4b3.html"
+      "domain": "newsweek.com",
+      "url": "https://www.newsweek.com/trump-moves-to-ban-money-transfers-to-somalia-amid-welfare-fraud-probe-12877486"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "news-gazette.com",
+      "url": "https://www.news-gazette.com/news/nation-world/what-to-know-about-rising-tensions-between-the-us-and-cuba/article_56a7930a-5ee1-560f-8026-8255e85ac88a.html"
     },
     {
       "kategorie": "Policy",
@@ -30,8 +39,26 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "ktbb.com",
-      "url": "https://ktbb.com/post/?p=1571049"
+      "domain": "kasu.org",
+      "url": "https://www.kasu.org/politics/2026-12-27/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/349272"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.3,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "sun-sentinel.com",
+      "url": "https://www.sun-sentinel.com/2026/12/27/secret-report-found-air-force-was-unprepared-for-iran-war/"
     },
     {
       "kategorie": "Policy",
@@ -39,17 +66,17 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "peakoil.com",
-      "url": "https://peakoil.com/publicpolicy/cuba-under-siege-us-sanctions-reach-peak-after-60-years"
+      "domain": "newson6.com",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/lawmakers-warn-trump-not-to-military-operation-cuba"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.2,
+      "tonalitaet": -4.1,
       "treffer": [
         "sanctions"
       ],
-      "domain": "foxnews.com",
-      "url": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties"
+      "domain": "houstonpublicmedia.org",
+      "url": "https://www.houstonpublicmedia.org/npr/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle/"
     },
     {
       "kategorie": "Policy",
@@ -57,17 +84,35 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "nbcnews.com",
-      "url": "https://www.nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572"
+      "domain": "dailyliberal.com.au",
+      "url": "https://www.dailyliberal.com.au/story/9414352/serbias-saicic-tipped-to-win-presidential-vote/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "aawsat.com",
+      "url": "https://english.aawsat.com/business/5357454-uk%E2%80%99s-vodafone-says-digital-business-hit-cyberattack"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.4,
+      "tonalitaet": -3.3,
       "treffer": [
         "sanctions"
       ],
-      "domain": "idahostatejournal.com",
-      "url": "https://www.idahostatejournal.com/news/national/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_4cac150b-7066-5593-bc79-6696cfac4714.html"
+      "domain": "wabx.net",
+      "url": "https://wabx.net/2026/12/27/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "aawsat.com",
+      "url": "https://english.aawsat.com/world/5357463-group-caribbean-nations-offers-mediate-tensions-between-us-cuba-escalate"
     }
   ],
   "gkg_alter_stunden": 0.0
