@@ -1,73 +1,181 @@
 {
-  "erstellt_am": "2026-12-27T22:45:40",
+  "erstellt_am": "2026-12-28T09:45:58",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261227214500",
+  "gkg_stand": "20261228084500",
   "veraltet": false,
-  "anzahl": 12,
+  "anzahl": 22,
   "ereignisse": [
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.3,
+      "tonalitaet": -10.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "ibtimes.co.uk",
-      "url": "https://www.ibtimes.co.uk/rand-paul-jeffries-oppose-military-action-cuba-1841170"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "newsweek.com",
-      "url": "https://www.newsweek.com/trump-moves-to-ban-money-transfers-to-somalia-amid-welfare-fraud-probe-12877486"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "news-gazette.com",
-      "url": "https://www.news-gazette.com/news/nation-world/what-to-know-about-rising-tensions-between-the-us-and-cuba/article_56a7930a-5ee1-560f-8026-8255e85ac88a.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "kasu.org",
-      "url": "https://www.kasu.org/politics/2026-12-27/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "cubaheadlines.com",
-      "url": "https://www.cubaheadlines.com/articles/349272"
+      "domain": "tribune.net.ph",
+      "url": "https://tribune.net.ph/2026/12/28/us-strikes-cuba-trump-threatens-more-powerful-attack"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.3,
+      "tonalitaet": -8.1,
       "treffer": [
         "missile"
       ],
-      "domain": "sun-sentinel.com",
-      "url": "https://www.sun-sentinel.com/2026/12/27/secret-report-found-air-force-was-unprepared-for-iran-war/"
+      "domain": "surreycomet.co.uk",
+      "url": "https://www.surreycomet.co.uk/news/national/26849104.trump-says-us-launched-strikes-cubas-drone-missile-programme/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.3,
+      "tonalitaet": -7.9,
       "treffer": [
         "sanctions"
       ],
-      "domain": "newson6.com",
-      "url": "https://www.newson6.com/tulsa-oklahoma-news/lawmakers-warn-trump-not-to-military-operation-cuba"
+      "domain": "english.news.cn",
+      "url": "https://english.news.cn/20261228/3a753884cbbf4e95acaf984c8a9cd437/c.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.9,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "iheart.com",
+      "url": "https://1190talkradio.iheart.com/content/2026-12-28-breaking-trump-announces-us-military-strike-against-cuba/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.4,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.4,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/donald-trump-orders-military-strike-081058000.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.1,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "news-gazette.com",
+      "url": "https://www.news-gazette.com/news/nation-world/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/article_c0a59ce8-3e98-50b6-9926-8530fa83841f.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ktbs.com",
+      "url": "https://www.ktbs.com/news/national-world/trump-says-us-has-launched-strikes-on-cuba-after-months-of-rising-tensions/article_102194a3-0371-54b8-a96b-d005a80e24e2.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "newsx.com",
+      "url": "https://www.newsx.com/india/karnataka-hc-quashes-case-over-muslim-dna-bullets-and-ayodhya-remarks-questions-police-complaint-against-hindu-leader-heres-what-happened-301366/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.1,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "kait8.com",
+      "url": "https://www.kait8.com/2026/12/28/trump-says-us-has-launched-strikes-cubas-drone-missile-program/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.0,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "austinglobe.com",
+      "url": "http://www.austinglobe.com/news/279528967/secret-rand-study-warns-iran-air-war-exposed-us-gaps-threatens-china-readiness-report"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "wgauradio.com",
+      "url": "https://www.wgauradio.com/news/world/trump-says-us-has/FR2W3AE67M2PBGABOA66IB5FIY/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "austinglobe.com",
+      "url": "http://www.austinglobe.com/news/279528987/caricom-urges-restraint-offers-mediation-over-us-cuba-tensions-as-guyana-and-trinidad-tobago-split-from-bloc"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "timesofmalta.com",
+      "url": "https://timesofmalta.com/article/trump-confirms-us-precision-strike-cuba.1139131"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "therightscoop.com",
+      "url": "https://therightscoop.com/big-breaking-trump-orders-strikes-on-cuba-to-destroy-drone-and-missile-program/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/28/trump-says-us-carried-out-military-strikes-on-cuba-claims-havana-facility-destroyed-2/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "hapakenya.com",
+      "url": "https://hapakenya.com/2026/12/27/a-complete-guide-on-how-to-safely-apply-for-digital-loans-in-kenya/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/world/trump-announces-us-military-strike-on-cuba-claims-havana-naval-shipyard-destroyed"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "arizonadailyindependent.com",
+      "url": "https://arizonadailyindependent.com/2026/12/27/arizona-senator-introduces-bill-to-end-ice-agreements-drawing-warnings-of-sanctuary-state/"
     },
     {
       "kategorie": "Policy",
@@ -75,44 +183,26 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "houstonpublicmedia.org",
-      "url": "https://www.houstonpublicmedia.org/npr/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "dailyliberal.com.au",
-      "url": "https://www.dailyliberal.com.au/story/9414352/serbias-saicic-tipped-to-win-presidential-vote/"
+      "domain": "iheart.com",
+      "url": "https://1190talkradio.iheart.com/content/2026-12-28-trump-orders-precision-strike-on-cuban-military-sites/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -3.3,
+      "tonalitaet": -3.5,
+      "treffer": [
+        "cyber attack"
+      ],
+      "domain": "rediff.com",
+      "url": "https://www.rediff.com/business/report/axis-bank-cyber-attack-11th-financial-institution-affected-operations-normal/20261228.htm"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.2,
       "treffer": [
         "cyberattack"
       ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/business/5357454-uk%E2%80%99s-vodafone-says-digital-business-hit-cyberattack"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "wabx.net",
-      "url": "https://wabx.net/2026/12/27/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "aawsat.com",
-      "url": "https://english.aawsat.com/world/5357463-group-caribbean-nations-offers-mediate-tensions-between-us-cuba-escalate"
+      "domain": "sakshipost.com",
+      "url": "https://www.sakshipost.com/news/technology/saraswat-bank-suspends-online-banking-after-cyberattack-are-customers-money-and-data"
     }
   ],
   "gkg_alter_stunden": 0.0
