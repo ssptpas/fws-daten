@@ -1,22 +1,22 @@
-Zustand des Pi -- geschrieben 2026-12-28T14:46:52+01:00
+Zustand des Pi -- geschrieben 2026-12-28T22:46:54+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 6 days, 10 hours, 50 minutes
+Betriebsdauer: up 6 days, 18 hours, 50 minutes
 Letzter Start: 2026-12-22 03:56:03
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    63.3'C
+Temperatur:    62.8'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       287Mi       1.3Gi        22Mi       328Mi       1.5Gi
+   Mem:           1.8Gi       286Mi       1.3Gi        23Mi       328Mi       1.5Gi
    Swap:             0B          0B          0B
 
 Speicherkarte:
    Filesystem      Size  Used Avail Use% Mounted on
-   overlayroot     924M  9.5M  915M   2% /
+   overlayroot     924M  9.6M  915M   2% /
    /dev/mmcblk0p1  505M   68M  437M  14% /boot/firmware
 
 Kartenmeldungen des Systems (mmc/mmcblk), letzte 10:
@@ -32,13 +32,6 @@ Kartenmeldungen des Systems (mmc/mmcblk), letzte 10:
    [    2.482252] EXT4-fs (mmcblk0p2): mounted filesystem 02f61d5e-92cb-4f9c-a781-099d97795020 ro with ordered data mode. Quota mode: none.
 
 Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
-   Dec 28 01:03:06 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
-   Dec 28 03:04:56 RaspberryPi-4b systemd-remount-fs[13942]: /usr/bin/mount for / exited with exit status 32.
-   Dec 28 03:04:56 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
-   Dec 28 03:04:56 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
-   Dec 28 03:04:56 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
-   Dec 28 03:04:56 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
-   Dec 28 03:04:56 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
    Dec 28 03:04:56 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
    Dec 28 06:48:46 RaspberryPi-4b systemd-remount-fs[14248]: /usr/bin/mount for / exited with exit status 32.
    Dec 28 06:48:46 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
@@ -62,6 +55,13 @@ Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
    Dec 28 11:07:56 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
    Dec 28 11:07:56 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
    Dec 28 11:07:56 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
+   Dec 28 22:09:26 RaspberryPi-4b systemd-remount-fs[15571]: /usr/bin/mount for / exited with exit status 32.
+   Dec 28 22:09:26 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
+   Dec 28 22:09:26 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
+   Dec 28 22:09:26 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
+   Dec 28 22:09:26 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
+   Dec 28 22:09:26 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
+   Dec 28 22:09:26 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
 
 Fehlgeschlagene Dienste:
      UNIT                       LOAD   ACTIVE SUB    DESCRIPTION
@@ -97,28 +97,11 @@ BETRIEBSSTAND: OK -- 17 Dateien geprueft, alle Pruefsummen wie vorgesehen
 
 BETRIEBSSTAND: ABWEICHUNG -- UK_Rendite_10J ist 11 Tage alt (2026-12-17), erwartet hoechstens 10
 BETRIEBSSTAND: 1 von 63 Werten auffaellig.
-BETRIEBSSTAND: HINWEIS -- EM_Corp_OAS ist 5 Tage alt (2026-12-23) und damit an seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
-BETRIEBSSTAND: HINWEIS -- EuroHY_OAS ist 5 Tage alt (2026-12-23) und damit an seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
-BETRIEBSSTAND: HINWEIS -- Fed_Reverse_Repo_USD_Mrd ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
-BETRIEBSSTAND: HINWEIS -- HY_OAS ist 5 Tage alt (2026-12-23) und damit an seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
-BETRIEBSSTAND: HINWEIS -- IG_OAS ist 5 Tage alt (2026-12-23) und damit an seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
 BETRIEBSSTAND: HINWEIS -- Inflationserwartung_10J ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
 BETRIEBSSTAND: HINWEIS -- Inflationserwartung_5J5J ist 4 Tage alt (2026-12-24) und damit ueber seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- Realrendite_10J ist 6 Tage alt (2026-12-22) und damit ueber seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
-BETRIEBSSTAND: HINWEIS -- US_Rendite_10J ist 6 Tage alt (2026-12-22) und damit ueber seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
 BETRIEBSSTAND: HINWEIS -- Zinskurve_10J_2J ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
-BETRIEBSSTAND: HINWEIS -- Bank_Stress_KBE ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
-BETRIEBSSTAND: HINWEIS -- Bank_Stress_KRE ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
 BETRIEBSSTAND: HINWEIS -- EU_Funding_Spread_bp ist 4 Tage alt (2026-12-24) und damit ueber seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- Privatkredit_ARCC ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
-BETRIEBSSTAND: HINWEIS -- Privatkredit_BIZD ist 4 Tage alt (2026-12-24) und damit ueber seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
 BETRIEBSSTAND: HINWEIS -- UK_Funding_Spread_bp ist 6 Tage alt (2026-12-22) und damit an seinem gemessenen Hoechstalter von 6 Tagen; harte Grenze 10
-BETRIEBSSTAND: HINWEIS -- Baltic_Dry_Proxy_BDRY ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
-BETRIEBSSTAND: HINWEIS -- Breadth_ETF_RSP ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
-BETRIEBSSTAND: HINWEIS -- Breadth_ETF_SPY ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
-BETRIEBSSTAND: HINWEIS -- Einzelwert_Volatilitaet ist 4 Tage alt (2026-12-24) und damit ueber seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- Implizite_Korrelation_1M ist 4 Tage alt (2026-12-24) und damit ueber seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
-BETRIEBSSTAND: HINWEIS -- MOVE_Index ist 4 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 4 Tagen; harte Grenze 8
 BETRIEBSSTAND: HINWEIS -- EU_STR ist 4 Tage alt (2026-12-24) und damit ueber seinem gemessenen Hoechstalter von 3 Tagen; harte Grenze 7
 BETRIEBSSTAND: HINWEIS -- UK_Bank_Rate ist 5 Tage alt (2026-12-23) und damit an seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
 BETRIEBSSTAND: HINWEIS -- UK_SONIA ist 6 Tage alt (2026-12-22) und damit an seinem gemessenen Hoechstalter von 6 Tagen; harte Grenze 10
