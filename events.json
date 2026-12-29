@@ -1,300 +1,163 @@
 {
-  "erstellt_am": "2026-12-29T14:46:04",
+  "erstellt_am": "2026-12-29T22:45:47",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261229134500",
+  "gkg_stand": "20261229214500",
   "veraltet": false,
-  "anzahl": 38,
+  "anzahl": 26,
   "ereignisse": [
     {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -13.0,
+      "treffer": [
+        "hormuz"
+      ],
+      "domain": "drudge.com",
+      "url": "https://drudge.com/news/296356/gop-pollster-suffers-2028-meltdown-during"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -8.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "blueprint.ng",
+      "url": "https://blueprint.ng/fct-police-rescue-man-57-from-mob-after-death-of-teenager-cp-orders-manhunt-for-attackers/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.8,
+      "treffer": [
+        "hormuz"
+      ],
+      "domain": "drudge.com",
+      "url": "https://drudge.com/news/296357/trump-claims-he-controls-hormuz"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/29/in-havana-neighborhood-doors-pocked-by-shrapnel-and-a-sleepless-night-after-the-us-strike"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -7.5,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "arynews.tv",
+      "url": "https://arynews.tv/banking-services-in-pakistan-disrupted-following-attempted-cyberattacks"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "rawstory.com",
+      "url": "https://www.rawstory.com/cuba-united-nations/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "wmdt.com",
+      "url": "https://www.wmdt.com/news/senators-react-to-trump-strikes-on-cuba/article_913ac3da-316d-4360-b4f2-f6681b8f3bd3.html"
+    },
+    {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -13.9,
+      "tonalitaet": -6.2,
       "treffer": [
         "military strike"
       ],
-      "domain": "spokanepublicradio.org",
-      "url": "https://www.spokanepublicradio.org/2026-12-29/cuba-vows-defiance-after-u-s-military-strikes-on-havana"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -8.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "nbcsandiego.com",
-      "url": "https://www.nbcsandiego.com/news/national-international/live-updates-trump-cuba-attack-scrutiny-congress-world/4118989/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.3,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "wbaltv.com",
-      "url": "https://www.wbaltv.com/article/russia-ukraine-prisoners-swap-kyiv-missile-strike/74809079"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "rttnews.com",
-      "url": "https://www.rttnews.com/3725840/us-attack-on-cuba-violates-international-law-says-un-chief.aspx"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.2,
-      "treffer": [
-        "missile"
-      ],
-      "domain": "news4jax.com",
-      "url": "https://www.news4jax.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.2,
-      "treffer": [
-        "red sea",
-        "crude oil"
-      ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279531756/crude-oil-prices-to-decline-20-30-from-current-levels-to-63-72-over-next-2-3-quarters-report"
+      "domain": "foxrochester.com",
+      "url": "https://foxrochester.com/news/nation-world/us-and-cuban-ambassadors-clash-at-un-over-military-strike-world-leaders-united-nations"
     },
     {
       "kategorie": "Policy",
       "tonalitaet": -6.0,
       "treffer": [
-        "government shutdown"
+        "sanctions"
       ],
-      "domain": "iheart.com",
-      "url": "https://hallelujah955.iheart.com/content/2026-12-29-chicago-budget-talks-aim-to-prevent-government-shutdown/"
+      "domain": "obrag.org",
+      "url": "https://obrag.org/2026/12/trump-bombing-cuba-is-illegal-based-on-lies-and-dangerous-fantasies/comment-page-1/"
     },
     {
       "kategorie": "Policy",
       "tonalitaet": -6.0,
-      "treffer": [
-        "government shutdown"
-      ],
-      "domain": "iheart.com",
-      "url": "https://newsradio1170.iheart.com/content/2026-12-29-chicago-budget-talks-aim-to-prevent-government-shutdown/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.0,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "wbaltv.com",
-      "url": "https://www.wbaltv.com/article/trump-officials-justify-cuban-airstrikes/74809896"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.8,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "bozemandailychronicle.com",
-      "url": "http://www.bozemandailychronicle.com/wire/politics/trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes-from-drones-to-monroe-doctrine/article_ef243629-e403-5577-a49b-e8b5651913d0.html"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.8,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "naharnet.com",
-      "url": "https://www.naharnet.com/stories/en/324720-trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.7,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "news4jax.com",
-      "url": "https://www.news4jax.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.7,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "news4jax.com",
-      "url": "https://www.news4jax.com/news/politics/2026/12/29/trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes-from-drones-to-monroe-doctrine/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.7,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "dailygazette.com",
-      "url": "https://www.dailygazette.com/ap/national/catch-up-on-the-ap-s-coverage-of-the-us-airstrikes-on-cuba/article_1e3b63ed-0af8-5a02-9d0c-c312635a272a.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.7,
       "treffer": [
         "sanctions"
       ],
-      "domain": "eturbonews.com",
-      "url": "https://eturbonews.com/cuba-gaza-sanctions-starvation-tourism-peace-human-rights/"
+      "domain": "livenews.co.nz",
+      "url": "https://livenews.co.nz/2026/12/30/am-edition-top-10-politics-articles-on-livenews-co-nz-for-december-30-2026-full-text/"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "bozemandailychronicle.com",
-      "url": "http://www.bozemandailychronicle.com/wire/news/catch-up-on-the-ap-s-coverage-of-the-us-airstrikes-on-cuba/article_4b2ce93e-93be-5175-81f3-c74628aad6de.html"
-    },
-    {
-      "kategorie": "Finanzsystem",
+      "kategorie": "Policy",
       "tonalitaet": -5.4,
       "treffer": [
-        "central bank"
-      ],
-      "domain": "wbaltv.com",
-      "url": "https://www.wbaltv.com/article/trumps-proposed-remittance-ban-somali-families/74808647"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "durangoherald.com",
-      "url": "https://www.durangoherald.com/articles/associated-press/28-people-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza-and-other-mideast-news/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
         "sanctions"
       ],
-      "domain": "bdnews24.com",
-      "url": "https://bdnews24.com/world/americas/kq9uobbol1"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "news4jax.com",
-      "url": "https://www.news4jax.com/news/world/2026/12/29/catch-up-on-the-aps-coverage-of-the-us-airstrikes-on-cuba/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "hapakenya.com",
-      "url": "https://hapakenya.com/2026/12/29/ghana-brazil-south-africa-and-allies-condemn-u-s-strikes-on-cuba/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "military strike"
-      ],
-      "domain": "haitisun.com",
-      "url": "http://www.haitisun.com/news/279531518/xinhua-headlines-us-military-strike-on-cuba-draws-widespread-intl-condemnation"
-    },
-    {
-      "kategorie": "Finanzsystem",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "central bank"
-      ],
-      "domain": "allafrica.com",
-      "url": "https://allafrica.com/stories/202612290318.html"
+      "domain": "vox.com",
+      "url": "https://www.vox.com/politics/515957/why-trump-bombed-cuba-war-strikes"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
       "tonalitaet": -5.1,
       "treffer": [
-        "military strike"
+        "missile"
       ],
-      "domain": "moderntokyotimes.com",
-      "url": "https://moderntokyotimes.com/cuba-hit-by-u-s-military-strike-international-tensions/"
+      "domain": "militarytimes.com",
+      "url": "https://www.militarytimes.com/veterans/military-history/2026/12/29/cuban-missile-crisis-how-close-america-came-to-nuclear-war-with-russia/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.0,
-      "treffer": [
-        "military strike"
-      ],
-      "domain": "dominicantoday.com",
-      "url": "https://dominicantoday.com/u-s-embassy-issues-security-alert-for-americans-in-cuba-after-military-strike/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.0,
+      "tonalitaet": -5.1,
       "treffer": [
         "airstrike"
       ],
-      "domain": "durangoherald.com",
-      "url": "https://www.durangoherald.com/articles/associated-press/trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes-from-drones-to-monroe-doctrin/"
+      "domain": "jewishtimes.com",
+      "url": "https://jewishtimes.com/alan-gross-cuba-prison-survivor-calls-u-s-airstrikes-a-terrible-loss/"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -5.0,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "krmg.com",
+      "url": "https://krmg.com/2026/12/29/trumps-proposed-remittance-ban-threatens-a-lifeline-for-somali-families-already-facing-hunger/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.7,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "iheart.com",
+      "url": "https://wbhpam.iheart.com/content/2026-12-29-trump-blames-democrats-for-lack-of-iran-deal/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.9,
+      "tonalitaet": -4.4,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/general/2642938/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.4,
       "treffer": [
         "missile"
       ],
-      "domain": "sowetan.co.za",
-      "url": "https://www.sowetan.co.za/news/world/2026-12-29-putin-admits-finland-missile-incursion-blames-technical-fault/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279531698/iran-fm-araghchi-calls-us-attack-on-cuba-illegitimate-signs-energy-diplomacy-mou-with-oil-ministry"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "sowetan.co.za",
-      "url": "https://www.sowetan.co.za/news/2026-12-29-sa-plans-potential-evacuation-of-nationals-after-us-strikes-cuba/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "mandeb",
-        "red sea"
-      ],
-      "domain": "al-monitor.com",
-      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-airstrike-kills-28-mocha"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.7,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "foxnews.com",
-      "url": "https://www.foxnews.com/world/inside-financial-empire-behind-cubas-communist-regime"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "lrt.lt",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3159125/five-suspected-of-helping-russia-evade-sanctions-and-undermine-lithuania-s-security"
+      "domain": "eastlothiancourier.com",
+      "url": "https://www.eastlothiancourier.com/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike/"
     },
     {
       "kategorie": "Policy",
@@ -302,26 +165,44 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "kval.com",
-      "url": "https://kval.com/news/nation-world/hundreds-in-seattle-protest-us-strikes-against-cuba-involvement-in-another-foreign-war-president-donald-trump-local-organizations-peaceful-protesters-pike-place-market"
+      "domain": "littleapplepost.com",
+      "url": "https://littleapplepost.com/posts/06a510c5-dd06-4d8c-a883-b5f01fddbe2d"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.9,
+      "tonalitaet": -3.7,
       "treffer": [
         "missile"
       ],
-      "domain": "localnews8.com",
-      "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/29/putin-insists-cruise-missile-that-crossed-into-finland-malfunctioned-analysts-are-less-sure/"
+      "domain": "wgme.com",
+      "url": "https://wgme.com/news/nation-world/fact-check-team-from-monroe-to-donroe-trumps-push-for-american-dominance-military-dominance"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.7,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "sanangelolive.com",
+      "url": "https://sanangelolive.com/news/international/2026-12-29/us-raises-travel-advisory-cuba-following-military-strikes"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.7,
+      "tonalitaet": -3.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "tribune242.com",
-      "url": "https://www.tribune242.com/news/pm-pledges-to-bring-bahamians-home-but-silent-on-cuba-strike/article_b819c955-5740-4ce9-87e8-ee60fe241e92.html"
+      "domain": "toronto.citynews.ca",
+      "url": "https://toronto.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "groundlevel-ai.com",
+      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout"
     },
     {
       "kategorie": "Policy",
@@ -329,17 +210,26 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "iranherald.com",
-      "url": "http://www.iranherald.com/news/279531225/thousands-rally-in-europe-against-us-strikes-on-cuba"
+      "domain": "krmg.com",
+      "url": "https://krmg.com/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/"
     },
     {
-      "kategorie": "Policy",
+      "kategorie": "Breite",
       "tonalitaet": -3.1,
       "treffer": [
-        "sanctions"
+        "cyberattack"
       ],
-      "domain": "northwalespioneer.co.uk",
-      "url": "https://www.northwalespioneer.co.uk/news/national/26851605.andy-burnham-says-uk-not-seen-evidence-justify-us-strikes-cuba/"
+      "domain": "bostonglobe.com",
+      "url": "https://www.bostonglobe.com/2026/12/29/metro/cyberattack-affects-court-operations-rhode-island/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "nhpr.org",
+      "url": "https://www.nhpr.org/national/2026-12-29/u-s-defends-cuba-strikes-during-u-n-security-council-emergency-meeting"
     },
     {
       "kategorie": "Policy",
@@ -347,8 +237,8 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "kentonline.co.uk",
-      "url": "https://www.kentonline.co.uk/news/national/andy-burnham-says-uk-has-not-seen-evidence-to-justify-us-strikes-in-cuba-175988/"
+      "domain": "toronto.citynews.ca",
+      "url": "https://toronto.citynews.ca/2026/12/29/conservative-mps-bill-strengthens-canadas-sanctions-on-those-abusing-human-rights/"
     }
   ],
   "gkg_alter_stunden": 0.0
