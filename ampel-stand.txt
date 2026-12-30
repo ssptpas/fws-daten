@@ -8,9 +8,9 @@
 # Wer einen Bericht schreibt, MUSS diese Frage ausdruecklich beantworten;
 # ein unbeantworteter Hinweis ist ein Mangel. Siehe die Regeldateien.
 #
-# Geschrieben am: 2026-12-29T22:46:14+01:00
+# Geschrieben am: 2026-12-30T09:46:04+01:00
 
-Snapshot-Stand: 2026-12-29T22:45:02
+Snapshot-Stand: 2026-12-30T09:45:01
 🟡 GESAMTLAGE: GELB (79 %)
   🟡 Kredit: GELB (51 %)
   🟢 Funding: GRUEN (14 %)
@@ -24,7 +24,7 @@ Snapshot-Stand: 2026-12-29T22:45:02
     K1: aus
     Niveau_22: aus
     Ampel_laufend: aus
-    VIX-Anstieg ueber fuenf Handelstage: -8.5 %
+    VIX-Anstieg ueber fuenf Handelstage: -8.8 %
 Vergleichsregeln: Zeile angehaengt
 Kennzahlen-Verlauf: Zeile angehaengt
 Wochenvergleich: Datei neu geschrieben
