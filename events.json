@@ -1,19 +1,47 @@
 {
-  "erstellt_am": "2026-12-30T14:45:51",
+  "erstellt_am": "2026-12-30T22:46:08",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261230134500",
+  "gkg_stand": "20261230214500",
   "veraltet": false,
-  "anzahl": 20,
+  "anzahl": 16,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.4,
+      "kategorie": "Policy",
+      "tonalitaet": -7.6,
       "treffer": [
-        "red sea"
+        "sanctions"
       ],
-      "domain": "radiotamazuj.org",
-      "url": "https://www.radiotamazuj.org/en/news/article/ethiopia-rejects-arab-league-resolution-over-sudan-attacks"
+      "domain": "english.news.cn",
+      "url": "https://english.news.cn/northamerica/20261231/976509367aac4604bf81bf51dde60a8b/c.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -7.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "english.news.cn",
+      "url": "https://english.news.cn/20261231/1bb1eb45de0d43139ed258c3c218b4a6/c.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -7.4,
+      "treffer": [
+        "military strike"
+      ],
+      "domain": "kvoa.com",
+      "url": "https://www.kvoa.com/news/national/heres-what-to-know-about-the-us-military-strikes-on-cuba/article_d6381fb6-3674-5dfe-9af9-ed6d72f3d83a.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -6.8,
+      "treffer": [
+        "missile",
+        "invasion"
+      ],
+      "domain": "rentonreporter.com",
+      "url": "https://www.rentonreporter.com/2026/12/30/the-silent-return-of-the-monroe-doctrine-in-focus/"
     },
     {
       "kategorie": "Policy",
@@ -21,171 +49,109 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "chimpreports.com",
-      "url": "https://chimpreports.com/trump-isolated-at-un-as-britain-france-reject-us-attack-on-cuba/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "kdhnews.com",
-      "url": "https://kdhnews.com/news/nation/a-vessel-is-ablaze-after-a-projectile-strike-off-the-uae-coast-and-other-mideast/article_c3c9fe69-3d8e-52d6-9da4-f2900327e1db.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/30/christmas-rubber-bust-eight-trucks-intercepted-as-customs-uncovers-suspected-export-ban-evasion-in-tema-45/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "newyorktelegraph.com",
-      "url": "http://www.newyorktelegraph.com/news/279533367/hrw-usa-chief-accuses-dhaka-of-dual-role-on-hasina-extradition-cites-border-violence-and-arrests"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "westhawaiitoday.com",
-      "url": "https://www.westhawaiitoday.com/2026/12/30/top-news/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "industrialinfo.com",
-      "url": "https://www.industrialinfo.com/news/article/cuban-refineries-barely-functioning--366019"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "trinidadtimes.com",
-      "url": "http://www.trinidadtimes.com/news/279532947/roundup-4-permanent-un-security-council-members-oppose-us-strikes-on-cuba"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "morningjournal.com",
-      "url": "https://www.morningjournal.com/2026/12/30/jonah-goldberg-how-dumb-does-he-think-we-are-trumps-lies-about-cuba-are-insulting/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "hitsfm.net",
-      "url": "https://hitsfm.net/world/f754708c761ccbe58b22d1b19c329512"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "dailykos.com",
-      "url": "https://www.dailykos.com/stories/2026/12/30/800148221/community/abbreviated-pundit-roundup-do-it-just-do-it/"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "deccanchronicle.com",
-      "url": "https://www.deccanchronicle.com/business/rbi-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-report-2018659"
+      "domain": "newsroomamerica.com",
+      "url": "https://newsroomamerica.com/a/YpnjmD3fw4U46VFQXkc7UXvbxpx/cuba_cut_diplomatic_ties_with_washington_after_the_28_december_attack_and_the_uk_says_it_has_seen_no_evidence_justifying_the_strikes_under_international_law.html"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.2,
+      "tonalitaet": -6.3,
       "treffer": [
-        "airstrike",
-        "missile"
+        "airstrike"
       ],
-      "domain": "wchstv.com",
-      "url": "https://wchstv.com/news/nation-world/pope-leo-xiv-urges-us-and-cuba-to-engage-in-sincere-dialogue-after-airstrikes-holy-see-rome-catholic-trump-administration-missiles-drones-caribbean-island-nation-havana-naval-shipyard-diplomatic-relations"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.0,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "dailykos.com",
-      "url": "https://www.dailykos.com/stories/2026/12/30/800148502/community/rogue-nation-strikes-again/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.7,
-      "treffer": [
-        "export controls"
-      ],
-      "domain": "lehighvalleylive.com",
-      "url": "https://www.lehighvalleylive.com/news/2026/12/trump-warns-this-soon-to-be-law-could-lead-to-world-war-iii.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "trinidadtimes.com",
-      "url": "http://www.trinidadtimes.com/news/279532946/opinion-the-next-threat-on-the-list"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "westhawaiitoday.com",
-      "url": "https://www.westhawaiitoday.com/2026/12/30/nation-world-news/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "timesandstar.co.uk",
-      "url": "https://www.timesandstar.co.uk/news/national/26854366.police-investigate-woman-assaulted-demonstrations-cuba/"
+      "domain": "thesun.ng",
+      "url": "https://thesun.ng/we-will-never-kneel-cuban-president-defies-us-after-airstrike/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.4,
+      "tonalitaet": -5.7,
       "treffer": [
         "red sea"
       ],
-      "domain": "thehindu.com",
-      "url": "https://www.thehindu.com/news/top-news-of-the-day-december-30-2026/article71872757.ece"
+      "domain": "english.news.cn",
+      "url": "https://english.news.cn/20261231/7e1e93e2e5b44e359e426df0988ae746/c.html"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.3,
+      "tonalitaet": -5.6,
       "treffer": [
         "sanctions"
       ],
       "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/30/us-cuban-crisis-americas-veto-power-makes-sanctions-nearly-impossible-prof-kipo-sunyehzi-8/"
+      "url": "https://www.ghanamma.com/2026/12/30/christmas-rubber-bust-eight-trucks-intercepted-as-customs-uncovers-suspected-export-ban-evasion-in-tema-77/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "dailystar.co.uk",
+      "url": "https://www.dailystar.co.uk/news/latest-news/kim-jong-uns-merry-christmas-38025166"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "state of emergency"
+      ],
+      "domain": "isssource.com",
+      "url": "https://www.isssource.com/wy-declares-state-of-emergency-after-ai-attacks/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ketr.org",
+      "url": "https://www.ketr.org/2026-12-30/what-is-gaesa-the-shadowy-conglomerate-funding-cubas-military-faces-pressure-from-u-s-sanctions"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "hormuz"
+      ],
+      "domain": "morningstar.com",
+      "url": "https://www.morningstar.com/news/dow-jones/202612304370/dow-jones-top-energy-headlines-at-4-pm-et-oil-prices-fall-as-us-inventory-build-outweighs-risks-in-the-middle-east-us"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "rawstory.com",
+      "url": "https://www.rawstory.com/andrew-boutros-todd-blanche/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.8,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "signalscv.com",
+      "url": "https://signalscv.com/2026/12/trump-says-rubio-is-having-extremely-good-talks-with-cuba-after-bombing/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "hormuz",
+        "red sea",
+        "crude oil"
+      ],
+      "domain": "hngn.com",
+      "url": "https://www.hngn.com/articles/274272/20261230/strait-hormuz-ship-attacks-running-tracker.htm"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.1,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "dabangasudan.org",
+      "url": "https://www.dabangasudan.org/en/all-news/article/from-kordofan-to-new-halfa-and-port-sudan-testimonies-show-impact-of-radio-dabangas-reporting"
     }
   ],
   "gkg_alter_stunden": 0.0
