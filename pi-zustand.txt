@@ -1,17 +1,17 @@
-Zustand des Pi -- geschrieben 2026-12-30T09:46:04+01:00
+Zustand des Pi -- geschrieben 2026-12-30T14:46:19+01:00
 
 Modell:        Raspberry Pi 4 Model B Rev 1.5
 Kern:          6.18.50+rpt-rpi-v8
-Betriebsdauer: up 1 week, 1 day, 5 hours, 50 minutes
+Betriebsdauer: up 1 week, 1 day, 10 hours, 50 minutes
 Letzter Start: 2026-12-22 03:56:03
 
 Drosselung:    0x0
    in Ordnung -- keine Unterspannung, keine Drosselung seit dem Start
-Temperatur:    61.3'C
+Temperatur:    62.3'C
 
 Arbeitsspeicher:
                   total        used        free      shared  buff/cache   available
-   Mem:           1.8Gi       290Mi       1.3Gi        26Mi       332Mi       1.5Gi
+   Mem:           1.8Gi       287Mi       1.3Gi        27Mi       332Mi       1.5Gi
    Swap:             0B          0B          0B
 
 Speicherkarte:
@@ -32,13 +32,6 @@ Kartenmeldungen des Systems (mmc/mmcblk), letzte 10:
    [    2.482252] EXT4-fs (mmcblk0p2): mounted filesystem 02f61d5e-92cb-4f9c-a781-099d97795020 ro with ordered data mode. Quota mode: none.
 
 Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
-   Dec 30 00:00:16 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
-   Dec 30 00:11:56 RaspberryPi-4b systemd-remount-fs[18026]: /usr/bin/mount for / exited with exit status 32.
-   Dec 30 00:11:56 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
-   Dec 30 00:11:56 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
-   Dec 30 00:11:56 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
-   Dec 30 00:11:56 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
-   Dec 30 00:11:56 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
    Dec 30 00:11:56 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
    Dec 30 06:31:56 RaspberryPi-4b systemd-remount-fs[18444]: /usr/bin/mount for / exited with exit status 32.
    Dec 30 06:31:56 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
@@ -62,6 +55,13 @@ Systemmeldungen dieses Starts ab Warnstufe, letzte 30:
    Dec 30 07:22:26 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
    Dec 30 07:22:26 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
    Dec 30 07:22:26 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
+   Dec 30 11:13:23 RaspberryPi-4b systemd-remount-fs[18933]: /usr/bin/mount for / exited with exit status 32.
+   Dec 30 11:13:23 RaspberryPi-4b systemd[1]: systemd-remount-fs.service: Failed with result 'exit-code'.
+   Dec 30 11:13:23 RaspberryPi-4b systemd[1]: Failed to start systemd-remount-fs.service - Remount Root and Kernel File Systems.
+   Dec 30 11:13:23 RaspberryPi-4b systemd[1]: Dependency failed for rpi-setup-loop@var-swap.service - rpi-setup-loop - set up file on loop device.
+   Dec 30 11:13:23 RaspberryPi-4b systemd[1]: Dependency failed for systemd-zram-setup@zram0.service - Create swap on /dev/zram0.
+   Dec 30 11:13:23 RaspberryPi-4b systemd[1]: Dependency failed for dev-zram0.swap - rpi-swap managed swap device (zram+file).
+   Dec 30 11:13:23 RaspberryPi-4b systemd[1]: Dependency failed for rpi-resize-swap-file.service - rpi-resize-var-swap-service - resize swapfile.
 
 Fehlgeschlagene Dienste:
      UNIT                       LOAD   ACTIVE SUB    DESCRIPTION
@@ -96,7 +96,6 @@ a9ba9e113b8cda533da0d798d59a8048  ausgangskontrolle.py
 BETRIEBSSTAND: OK -- 17 Dateien geprueft, alle Pruefsummen wie vorgesehen
 
 BETRIEBSSTAND: ABWEICHUNG -- UK_Rendite_10J ist 13 Tage alt (2026-12-17), erwartet hoechstens 10
-BETRIEBSSTAND: 1 von 65 Werten auffaellig.
-BETRIEBSSTAND: HINWEIS -- UK_Funding_Spread_bp ist 7 Tage alt (2026-12-23) und damit ueber seinem gemessenen Hoechstalter von 6 Tagen; harte Grenze 10
-BETRIEBSSTAND: HINWEIS -- UK_Bank_Rate ist 6 Tage alt (2026-12-24) und damit ueber seinem gemessenen Hoechstalter von 5 Tagen; harte Grenze 9
-BETRIEBSSTAND: HINWEIS -- UK_SONIA ist 7 Tage alt (2026-12-23) und damit ueber seinem gemessenen Hoechstalter von 6 Tagen; harte Grenze 10
+BETRIEBSSTAND: 1 von 64 Werten auffaellig.
+BETRIEBSSTAND: HINWEIS -- UK_Funding_Spread_bp ist 6 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 6 Tagen; harte Grenze 10
+BETRIEBSSTAND: HINWEIS -- UK_SONIA ist 6 Tage alt (2026-12-24) und damit an seinem gemessenen Hoechstalter von 6 Tagen; harte Grenze 10

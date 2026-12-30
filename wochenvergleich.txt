@@ -1,29 +1,29 @@
 Wochenvergleich der Kennzahlen -- auf dem Pi gerechnet, nicht geschaetzt.
-Erzeugt: 2026-12-30T09:45:01
-Vergleich: Lauf vom 2026-12-02T09:45:01 gegen Lauf vom 2026-12-30T09:45:01, tatsaechlicher Abstand 28 Tage
+Erzeugt: 2026-12-30T14:45:01
+Vergleich: Lauf vom 2026-12-02T09:45:01 gegen Lauf vom 2026-12-30T14:45:01, tatsaechlicher Abstand 28 Tage
 Angefragt waren 28 Tage; genommen wurde der naechstgelegene vorhandene Lauf.
 Die Daten in Klammern sind BEOBACHTUNGSDATEN der Werte, nicht die Laufzeitpunkte.
 
 hy_oas                              3.6 (2026-11-30)  ->          3.52 (2026-12-28)   -0.08 Prozentpunkte
 ig_oas                             0.96 (2026-11-30)  ->          0.96 (2026-12-28)   +0 Prozentpunkte
-sofr_iorb_bp                       13.0 (2026-11-30)  ->           7.0 (2026-12-28)   -6 bp
+sofr_iorb_bp                       13.0 (2026-11-30)  ->           6.0 (2026-12-29)   -7 bp
 us_rendite_10j                     4.93 (2026-11-30)  ->          5.04 (2026-12-28)   +0.11 Prozentpunkte
 kbe_drawdown_pct                   -7.3 (2026-12-01)  ->         -15.6 (2026-12-29)   -8.3 Prozentpunkte
 kre_drawdown_pct                   -7.3 (2026-12-01)  ->         -17.5 (2026-12-29)   -10.2 Prozentpunkte
 arcc_drawdown_pct                  -4.5 (2026-12-01)  ->          -6.2 (2026-12-29)   -1.7 Prozentpunkte
 bizd_drawdown_pct                  -7.8 (2026-12-01)  ->          -6.7 (2026-12-29)   +1.1 Prozentpunkte
-vix                               19.72 (2026-12-02)  ->         15.83 (2026-12-30)   -3.89 Punkte  (-19.7 % von 19.72)
+vix                               19.72 (2026-12-02)  ->         15.59 (2026-12-30)   -4.13 Punkte  (-20.9 % von 19.72)
 vix_vix3m_ratio                  0.9269 (2026-12-01)  ->        0.8428 (2026-12-29)   -0.0841   (-9.1 % von 0.9269)
 rsp_spy_ratio                    0.2958 (2026-12-01)  ->        0.2952 (2026-12-29)   -0.0006   (-0.2 % von 0.2958)
 brent_spot                         91.8 (2026-11-24)  ->         93.05 (2026-12-22)   +1.25 USD/Barrel  (+1.4 % von 91.8)
-brent_termin                      96.03 (2026-12-02)  ->         85.84 (2026-12-30)   -10.19 USD/Barrel  (-10.6 % von 96.03)
+brent_termin                      96.03 (2026-12-02)  ->         85.34 (2026-12-30)   -10.69 USD/Barrel  (-11.1 % von 96.03)
 diesel_crack                      70.47 (2026-11-24)  ->         48.31 (2026-12-22)   -22.16 USD/Barrel  (-31.4 % von 70.47)
 initial_claims                   189000 (2026-11-21)  ->        181000 (2026-12-19)   -8000 Antraege  (-4.2 % von 189000)
 hormus_transit_ais                    3 (2026-11-29)  ->             3 (2026-12-27)   +0 Schiffe/Tag (AIS-sichtbar)  (+0.0 % von 3)
-babelmandeb_transit_ais              23 (2026-11-29)  ->            26 (2026-12-27)   +3 Schiffe/Tag (AIS-sichtbar)  (+13.0 % von 23)
 dollar_index                   123.9881 (2026-11-27)  ->      125.3748 (2026-12-24)   +1.3867 Indexpunkte  (+1.1 % von 123.9881)
 rohoel_lager_usa                 418906 (2026-11-20)  ->        423309 (2026-12-18)   +4403 Tausend Barrel  (+1.1 % von 418906)
 
-19 von 19 Groessen vergleichbar.
+18 von 19 Groessen vergleichbar.
+Nicht vergleichbar: babelmandeb_transit_ais (heute kein Wert)
 
 KEINE BEWERTUNG. Diese Datei stellt gegenueber, sie urteilt nicht.

@@ -1,64 +1,37 @@
 {
-  "erstellt_am": "2026-12-30T09:45:38",
+  "erstellt_am": "2026-12-30T14:45:51",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261230084500",
+  "gkg_stand": "20261230134500",
   "veraltet": false,
-  "anzahl": 16,
+  "anzahl": 20,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -9.7,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.4,
       "treffer": [
-        "sanctions"
+        "red sea"
       ],
-      "domain": "countercurrents.org",
-      "url": "https://countercurrents.org/2026/12/the-ghost-of-che/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.0,
-      "treffer": [
-        "nuclear weapon"
-      ],
-      "domain": "nuclear-news.net",
-      "url": "https://nuclear-news.net/2026/12/30/2-b1-north-korea-leader-kim-calls-for-further-expansion-of-nuclear-forces-next-year/"
+      "domain": "radiotamazuj.org",
+      "url": "https://www.radiotamazuj.org/en/news/article/ethiopia-rejects-arab-league-resolution-over-sudan-attacks"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -7.0,
+      "tonalitaet": -6.5,
       "treffer": [
         "sanctions"
       ],
-      "domain": "wsbradio.com",
-      "url": "https://www.wsbradio.com/news/world/havana-neighborhood/4TWZUCXY3A7AXPUHHVPGYFPGQA/"
+      "domain": "chimpreports.com",
+      "url": "https://chimpreports.com/trump-isolated-at-un-as-britain-france-reject-us-attack-on-cuba/"
     },
     {
-      "kategorie": "Breite",
-      "tonalitaet": -6.0,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.6,
       "treffer": [
-        "cyberattack"
+        "red sea"
       ],
-      "domain": "euronews.com",
-      "url": "https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "russiaherald.com",
-      "url": "http://www.russiaherald.com/news/279532866/aggressive-barbaric-kim-jong-un-condemns-us-strikes-on-cuba-signals-good-feelings-for-trump"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "kyodonews.net",
-      "url": "https://english.kyodonews.net:443/articles/-/95858"
+      "domain": "kdhnews.com",
+      "url": "https://kdhnews.com/news/nation/a-vessel-is-ablaze-after-a-projectile-strike-off-the-uae-coast-and-other-mideast/article_c3c9fe69-3d8e-52d6-9da4-f2900327e1db.html"
     },
     {
       "kategorie": "Policy",
@@ -67,25 +40,52 @@
         "sanctions"
       ],
       "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/30/christmas-rubber-bust-eight-trucks-intercepted-as-customs-uncovers-suspected-export-ban-evasion-in-tema-25/"
+      "url": "https://www.ghanamma.com/2026/12/30/christmas-rubber-bust-eight-trucks-intercepted-as-customs-uncovers-suspected-export-ban-evasion-in-tema-45/"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
+      "kategorie": "Policy",
+      "tonalitaet": -5.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "newyorktelegraph.com",
+      "url": "http://www.newyorktelegraph.com/news/279533367/hrw-usa-chief-accuses-dhaka-of-dual-role-on-hasina-extradition-cites-border-violence-and-arrests"
+    },
+    {
+      "kategorie": "Policy",
       "tonalitaet": -5.4,
       "treffer": [
-        "military strike"
+        "sanctions"
       ],
-      "domain": "trinidadtimes.com",
-      "url": "http://www.trinidadtimes.com/news/279532703/cuba-welcomes-intl-condemnation-of-us-military-strike-at-un-security-council"
+      "domain": "westhawaiitoday.com",
+      "url": "https://www.westhawaiitoday.com/2026/12/30/top-news/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism/"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.0,
+      "kategorie": "Policy",
+      "tonalitaet": -5.3,
       "treffer": [
-        "military strike"
+        "sanctions"
       ],
-      "domain": "voiceofvienna.org",
-      "url": "https://voiceofvienna.org/trump-claims-successful-us-military-strike-on-cuba-threatens-further-attacks/"
+      "domain": "industrialinfo.com",
+      "url": "https://www.industrialinfo.com/news/article/cuban-refineries-barely-functioning--366019"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "trinidadtimes.com",
+      "url": "http://www.trinidadtimes.com/news/279532947/roundup-4-permanent-un-security-council-members-oppose-us-strikes-on-cuba"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "morningjournal.com",
+      "url": "https://www.morningjournal.com/2026/12/30/jonah-goldberg-how-dumb-does-he-think-we-are-trumps-lies-about-cuba-are-insulting/"
     },
     {
       "kategorie": "Policy",
@@ -93,62 +93,99 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "mendocinobeacon.com",
-      "url": "https://www.mendocinobeacon.com/2026/12/29/world-leaders-us-strikes-cuba/"
+      "domain": "hitsfm.net",
+      "url": "https://hitsfm.net/world/f754708c761ccbe58b22d1b19c329512"
     },
     {
-      "kategorie": "Militaer/Grossmaechte",
+      "kategorie": "Policy",
       "tonalitaet": -4.6,
       "treffer": [
-        "airstrike"
+        "sanctions"
       ],
-      "domain": "asianage.com",
-      "url": "https://www.asianage.com/world/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes-2018596"
+      "domain": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2026/12/30/800148221/community/abbreviated-pundit-roundup-do-it-just-do-it/"
     },
     {
       "kategorie": "Breite",
-      "tonalitaet": -4.3,
+      "tonalitaet": -4.5,
       "treffer": [
-        "cyber attack"
+        "cyberattack"
       ],
-      "domain": "independent.co.uk",
-      "url": "https://www.independent.co.uk/news/uk/home-news/google-cyber-attack-christmas-ai-b3109708.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "independent.co.uk",
-      "url": "https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html"
+      "domain": "deccanchronicle.com",
+      "url": "https://www.deccanchronicle.com/business/rbi-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-report-2018659"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.9,
+      "tonalitaet": -4.2,
       "treffer": [
-        "airstrike"
+        "airstrike",
+        "missile"
       ],
-      "domain": "dunmowbroadcast.co.uk",
-      "url": "https://www.dunmowbroadcast.co.uk/news/national/26853379.us-cuban-diplomats-spar-united-nations-airstrikes/"
+      "domain": "wchstv.com",
+      "url": "https://wchstv.com/news/nation-world/pope-leo-xiv-urges-us-and-cuba-to-engage-in-sincere-dialogue-after-airstrikes-holy-see-rome-catholic-trump-administration-missiles-drones-caribbean-island-nation-havana-naval-shipyard-diplomatic-relations"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -3.8,
+      "tonalitaet": -4.0,
       "treffer": [
         "sanctions"
       ],
-      "domain": "strategypage.com",
-      "url": "http://www.strategypage.com/%5Chtmw%5Chtwin%5Carticles%5C20261228080802.aspx"
+      "domain": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2026/12/30/800148502/community/rogue-nation-strikes-again/"
     },
     {
       "kategorie": "Policy",
       "tonalitaet": -3.7,
       "treffer": [
+        "export controls"
+      ],
+      "domain": "lehighvalleylive.com",
+      "url": "https://www.lehighvalleylive.com/news/2026/12/trump-warns-this-soon-to-be-law-could-lead-to-world-war-iii.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
+      "treffer": [
         "sanctions"
       ],
-      "domain": "haitisun.com",
-      "url": "http://www.haitisun.com/news/279532618/china-condemns-us-strike-on-cuba-at-un-security-council"
+      "domain": "trinidadtimes.com",
+      "url": "http://www.trinidadtimes.com/news/279532946/opinion-the-next-threat-on-the-list"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.6,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "westhawaiitoday.com",
+      "url": "https://www.westhawaiitoday.com/2026/12/30/nation-world-news/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "timesandstar.co.uk",
+      "url": "https://www.timesandstar.co.uk/news/national/26854366.police-investigate-woman-assaulted-demonstrations-cuba/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/top-news-of-the-day-december-30-2026/article71872757.ece"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/30/us-cuban-crisis-americas-veto-power-makes-sanctions-nearly-impossible-prof-kipo-sunyehzi-8/"
     }
   ],
   "gkg_alter_stunden": 0.0
