@@ -1,101 +1,37 @@
 {
-  "erstellt_am": "2026-12-30T22:46:08",
+  "erstellt_am": "2026-12-31T09:45:50",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261230214500",
+  "gkg_stand": "20261231084500",
   "veraltet": false,
-  "anzahl": 16,
+  "anzahl": 6,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -7.6,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.9,
       "treffer": [
-        "sanctions"
+        "red sea"
       ],
-      "domain": "english.news.cn",
-      "url": "https://english.news.cn/northamerica/20261231/976509367aac4604bf81bf51dde60a8b/c.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -7.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "english.news.cn",
-      "url": "https://english.news.cn/20261231/1bb1eb45de0d43139ed258c3c218b4a6/c.html"
+      "domain": "islamicinvitationturkey.com",
+      "url": "https://www.islamicinvitationturkey.com/sana-a-warns-ships-at-seven-saudi-ports-will/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -7.4,
+      "tonalitaet": -6.0,
       "treffer": [
         "military strike"
       ],
-      "domain": "kvoa.com",
-      "url": "https://www.kvoa.com/news/national/heres-what-to-know-about-the-us-military-strikes-on-cuba/article_d6381fb6-3674-5dfe-9af9-ed6d72f3d83a.html"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.8,
-      "treffer": [
-        "missile",
-        "invasion"
-      ],
-      "domain": "rentonreporter.com",
-      "url": "https://www.rentonreporter.com/2026/12/30/the-silent-return-of-the-monroe-doctrine-in-focus/"
+      "domain": "kptv.com",
+      "url": "https://www.kptv.com/2026/12/31/portland-joins-nationwide-protests-against-us-military-strike-cuba/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -6.5,
+      "tonalitaet": -4.4,
       "treffer": [
         "sanctions"
       ],
-      "domain": "newsroomamerica.com",
-      "url": "https://newsroomamerica.com/a/YpnjmD3fw4U46VFQXkc7UXvbxpx/cuba_cut_diplomatic_ties_with_washington_after_the_28_december_attack_and_the_uk_says_it_has_seen_no_evidence_justifying_the_strikes_under_international_law.html"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.3,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "thesun.ng",
-      "url": "https://thesun.ng/we-will-never-kneel-cuban-president-defies-us-after-airstrike/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.7,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "english.news.cn",
-      "url": "https://english.news.cn/20261231/7e1e93e2e5b44e359e426df0988ae746/c.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/30/christmas-rubber-bust-eight-trucks-intercepted-as-customs-uncovers-suspected-export-ban-evasion-in-tema-77/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -5.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "dailystar.co.uk",
-      "url": "https://www.dailystar.co.uk/news/latest-news/kim-jong-uns-merry-christmas-38025166"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "state of emergency"
-      ],
-      "domain": "isssource.com",
-      "url": "https://www.isssource.com/wy-declares-state-of-emergency-after-ai-attacks/"
+      "domain": "vietnamnet.vn",
+      "url": "https://vietnamnet.vn/en/when-a-traffic-fine-costs-two-months-pay-rethinking-penalties-in-vietnam-2590001.html"
     },
     {
       "kategorie": "Policy",
@@ -103,55 +39,26 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "ketr.org",
-      "url": "https://www.ketr.org/2026-12-30/what-is-gaesa-the-shadowy-conglomerate-funding-cubas-military-faces-pressure-from-u-s-sanctions"
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.1,
+      "kategorie": "Breite",
+      "tonalitaet": -3.3,
       "treffer": [
-        "hormuz"
+        "cyberattack"
       ],
-      "domain": "morningstar.com",
-      "url": "https://www.morningstar.com/news/dow-jones/202612304370/dow-jones-top-energy-headlines-at-4-pm-et-oil-prices-fall-as-us-inventory-build-outweighs-risks-in-the-middle-east-us"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.9,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "rawstory.com",
-      "url": "https://www.rawstory.com/andrew-boutros-todd-blanche/"
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/australian-supermarket-chain-expects-to-resume-online-services-in-january-after-cyberattacks"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.8,
+      "tonalitaet": -3.2,
       "treffer": [
         "missile"
       ],
-      "domain": "signalscv.com",
-      "url": "https://signalscv.com/2026/12/trump-says-rubio-is-having-extremely-good-talks-with-cuba-after-bombing/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.6,
-      "treffer": [
-        "hormuz",
-        "red sea",
-        "crude oil"
-      ],
-      "domain": "hngn.com",
-      "url": "https://www.hngn.com/articles/274272/20261230/strait-hormuz-ship-attacks-running-tracker.htm"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.1,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "dabangasudan.org",
-      "url": "https://www.dabangasudan.org/en/all-news/article/from-kordofan-to-new-halfa-and-port-sudan-testimonies-show-impact-of-radio-dabangas-reporting"
+      "domain": "mymixfm.com",
+      "url": "https://mymixfm.com/2026/12/31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say/"
     }
   ],
   "gkg_alter_stunden": 0.0
