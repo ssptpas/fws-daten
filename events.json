@@ -1,28 +1,109 @@
 {
-  "erstellt_am": "2026-12-31T09:45:50",
+  "erstellt_am": "2026-12-31T14:45:47",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261231084500",
+  "gkg_stand": "20261231134500",
   "veraltet": false,
-  "anzahl": 6,
+  "anzahl": 14,
   "ereignisse": [
     {
       "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -9.1,
+      "treffer": [
+        "tanker"
+      ],
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/india/gujarat-bus-carrying-devotees-from-somnath-to-dwarkadhish-temple-crashes-into-truck-1-dead-13-injured"
+    },
+    {
+      "kategorie": "Policy",
       "tonalitaet": -8.9,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "netscape.com",
+      "url": "https://isp.netscape.com:443/news/world/story/0001/20261231/d8fef24f0034c640d9f553c49fd47903"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -8.2,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "livelaw.in",
+      "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-upholds-acquittal-bribery-case-564466"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -7.7,
       "treffer": [
         "red sea"
       ],
-      "domain": "islamicinvitationturkey.com",
-      "url": "https://www.islamicinvitationturkey.com/sana-a-warns-ships-at-seven-saudi-ports-will/"
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -6.0,
+      "tonalitaet": -7.2,
+      "treffer": [
+        "drone strike"
+      ],
+      "domain": "reflector.com",
+      "url": "http://www.reflector.com/news/national/al-jazeera-cameraman-killed-in-a-drone-strike-and-other-mideast-news/article_2dc4e376-af2c-5667-b459-f2be51e7e834.html"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -6.2,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "garoweonline.com",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-somalis-fear-humanitarian-fallout-from-trumps-remittance-ban"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.9,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "stcatharinesstandard.ca",
+      "url": "https://www.stcatharinesstandard.ca/news/world/europe/death-toll-from-serbia-s-factory-blasts-climbs-to-21/article_c950c7fa-1eb6-5c23-8978-3503eb4d1a56.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.4,
       "treffer": [
         "military strike"
       ],
-      "domain": "kptv.com",
-      "url": "https://www.kptv.com/2026/12/31/portland-joins-nationwide-protests-against-us-military-strike-cuba/"
+      "domain": "haitisun.com",
+      "url": "http://www.haitisun.com/news/279535209/americans-continue-to-protest-against-military-strikes-on-cuba"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279535548/somali-families-face-hardship-as-trump-bans-money-transfers-from-us"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -5.1,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "royalgazette.com",
+      "url": "https://www.royalgazette.com/politics/news/article/20261231/alarm-prevails-among-miami-cubans-after-us-hits-havana/"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -4.6,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "ibtimes.com",
+      "url": "https://www.ibtimes.com/google-gemini-source-code-theft-cyberattack-risks-3811446"
     },
     {
       "kategorie": "Policy",
@@ -30,26 +111,8 @@
       "treffer": [
         "sanctions"
       ],
-      "domain": "vietnamnet.vn",
-      "url": "https://vietnamnet.vn/en/when-a-traffic-fine-costs-two-months-pay-rethinking-penalties-in-vietnam-2590001.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.1,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "foxnews.com",
-      "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "thestar.com.my",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/australian-supermarket-chain-expects-to-resume-online-services-in-january-after-cyberattacks"
+      "domain": "thenation.com",
+      "url": "https://www.thenation.com/article/world/cuba-trump-mobster-goodfellas/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
@@ -57,8 +120,17 @@
       "treffer": [
         "missile"
       ],
-      "domain": "mymixfm.com",
-      "url": "https://mymixfm.com/2026/12/31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say/"
+      "domain": "gdnonline.com",
+      "url": "https://www.gdnonline.com:443/Details/1417339/US-intelligence-has-not-found-that-Cuba-is-developing-missiles-cited-by-Trump,-sources-say"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.0,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/31/us-strike-on-cuba-brings-anxiety-to-havana-and-jubilation-to-miami"
     }
   ],
   "gkg_alter_stunden": 0.0
