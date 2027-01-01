@@ -1,66 +1,145 @@
 {
-  "erstellt_am": "2027-01-01T14:45:42",
+  "erstellt_am": "2027-01-01T22:45:41",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20270101134500",
+  "gkg_stand": "20270101214500",
   "veraltet": false,
-  "anzahl": 6,
+  "anzahl": 15,
   "ereignisse": [
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.4,
+      "kategorie": "Breite",
+      "tonalitaet": -7.7,
       "treffer": [
-        "hormuz",
-        "tanker"
+        "cyberattack"
       ],
-      "domain": "avenuemail.in",
-      "url": "https://avenuemail.in/two-indians-missing-after-tanker-attack-in-hormuz-strait/"
+      "domain": "cedarnews.net",
+      "url": "https://cedarnews.net/newstasks/1390241/cyberattack-affects-customers-australia-new-zealand-chemist/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -8.1,
-      "treffer": [
-        "oil field"
-      ],
-      "domain": "eastbaytimes.com",
-      "url": "https://www.eastbaytimes.com/2027/01/01/george-skelton-lots-to-grouse-about-but-overall-we-have-it-pretty-good-2/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.2,
-      "treffer": [
-        "mandeb",
-        "red sea"
-      ],
-      "domain": "westhawaiitoday.com",
-      "url": "https://www.westhawaiitoday.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.8,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "jpost.com",
-      "url": "https://www.jpost.com/omg/article-920036"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -6.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "washingtonexaminer.com",
-      "url": "https://www.washingtonexaminer.com/opinion/editorials/4847104/five-hopes-for-2027/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.3,
+      "tonalitaet": -7.4,
       "treffer": [
         "red sea"
       ],
-      "domain": "avenuemail.in",
-      "url": "https://avenuemail.in/saudi-coalition-intercepts-houthi-missile-drones/"
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/africa/ethiopia-s-premier-accuses-egypt-of-using-arab-league-to-undermine-his-country/4178246"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.1,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-explosives-laden-boat-in-southern-red-sea/4178309"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.8,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "hngnews.com",
+      "url": "http://www.hngnews.com/nation_world/iran-warns-against-new-attacks-as-tensions-with-the-us-rise-and-other-mideast-developments/article_c6ed22d3-173a-50ec-b13b-59a767952b22.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.7,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "jowhar.com",
+      "url": "https://jowhar.com/gaza-airstrikes-kill-15-including-two-children-rescuers-report/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "theitem.com",
+      "url": "http://www.theitem.com/stories/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news,449953"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "gazettextra.com",
+      "url": "http://www.gazettextra.com/news/nation_world/heres-where-things-stand-as-us-iran-tensions-rise-again/article_d9656ad2-e110-5d61-a045-ce013ef5ab04.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -4.5,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "hngnews.com",
+      "url": "http://www.hngnews.com/nation_world/heres-where-things-stand-as-us-iran-tensions-rise-again/article_3cb24572-9c50-520d-8466-da2981531840.html"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -4.2,
+      "treffer": [
+        "airstrike"
+      ],
+      "domain": "jowhar.com",
+      "url": "https://jowhar.com/israeli-airstrikes-in-gaza-kill-at-least-18-people-officials-say/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.9,
+      "treffer": [
+        "invasion"
+      ],
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/new-year-message-bawumia-raises-concerns-over-rising-cost-of-living-cocaine-invasion-galamsey-menace-and-youth-unemployment-26/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "heraldglobe.com",
+      "url": "http://www.heraldglobe.com/news/279537841/tripura-five-left-parties-stage-protest-against-us-strikes-in-cuba-seek-end-to-economic-sanctions"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "lufkindailynews.com",
+      "url": "https://lufkindailynews.com/news_reuters/top_news/us-strikes-stir-hopes-among-cuban-exiles-of-recovering-lost-property/article_9a1f46b6-edd4-50e3-8e84-4d6d0680381c.html"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -3.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2027/1/1/800149545/community/hoo-hah-another-glorious-war-and-another-excuse-to-prosecute-the-bosss-enemies/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -3.3,
+      "treffer": [
+        "mandeb"
+      ],
+      "domain": "dailysabah.com",
+      "url": "https://www.dailysabah.com/opinion/columns/middle-east-between-war-and-peace-2027-test-of-regional-ownership"
+    },
+    {
+      "kategorie": "Breite",
+      "tonalitaet": -3.0,
+      "treffer": [
+        "cyberattack"
+      ],
+      "domain": "asianage.com",
+      "url": "https://www.asianage.com/opinion/edit/aa-edit-indias-triple-threat-debt-cyberattacks-and-ai-stress-2019282"
     }
   ],
   "gkg_alter_stunden": 0.0
