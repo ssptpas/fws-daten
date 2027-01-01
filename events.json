@@ -1,76 +1,93 @@
 {
-  "erstellt_am": "2026-12-31T22:45:47",
+  "erstellt_am": "2027-01-01T09:45:33",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20261231214500",
+  "gkg_stand": "20270101084500",
   "veraltet": false,
-  "anzahl": 7,
+  "anzahl": 9,
   "ereignisse": [
     {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -8.5,
-      "treffer": [
-        "invasion"
-      ],
-      "domain": "postandcourier.com",
-      "url": "https://www.postandcourier.com/columbia/news/teens-home-invasion-shooting-murder-columbia/article_8a80d735-6dc3-4777-a968-5fcaadf847a0.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
+      "kategorie": "Policy",
       "tonalitaet": -7.4,
       "treffer": [
+        "sanctions"
+      ],
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/international/did-us-strikes-on-cuba-cross-the-line-under-international-law-explained/article71879514.ece"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.4,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "english.news.cn",
+      "url": "https://english.news.cn/20270101/aca903eebcf1469a920ee4e7411d8a55/c.html"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.4,
+      "treffer": [
         "mandeb",
         "red sea"
       ],
-      "domain": "timeslive.co.za",
-      "url": "https://www.timeslive.co.za/news/world/2026-12-31-iran-warns-it-is-ready-for-war-as-trump-weighs-resuming-strikes/"
+      "domain": "dunyanews.tv",
+      "url": "https://dunyanews.tv/en/World/991323-iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -6.3,
+      "treffer": [
+        "mandeb",
+        "red sea"
+      ],
+      "domain": "examiner.com.au",
+      "url": "https://www.examiner.com.au/story/9415907/nothing-imminent-trump-cagey-on-iran-strikes/"
+    },
+    {
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -5.3,
+      "treffer": [
+        "red sea"
+      ],
+      "domain": "garoweonline.com",
+      "url": "https://www.garoweonline.com/en/news/somalia/morning-brief-garad-jama-rejects-decisions-from-garowe-and-hargeisa"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -5.7,
+      "tonalitaet": -4.9,
       "treffer": [
-        "sanctions"
+        "state of emergency"
       ],
-      "domain": "carolinajournal.com",
-      "url": "https://www.carolinajournal.com/judge-will-not-unseal-any-part-of-unc-ch-jacob-doe-lawsuit-settlement/"
+      "domain": "dailymirror.lk",
+      "url": "https://www.dailymirror.lk/international/Virginia-declares-state-of-emergency-over-escalating-cyberattacks/107-358474"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -5.6,
+      "kategorie": "Breite",
+      "tonalitaet": -3.9,
       "treffer": [
-        "sanctions"
+        "cyber attack"
       ],
-      "domain": "iranherald.com",
-      "url": "http://www.iranherald.com/news/279535576/us-strikes-on-cuba-put-the-un-charter-to-the-test"
+      "domain": "dailymirror.lk",
+      "url": "https://www.dailymirror.lk/breaking-news/RDMNS-Railway-Network-hit-by-cyber-attack-user-data-breached/108-358464"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.0,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.4,
       "treffer": [
-        "mandeb",
-        "red sea"
+        "military strike"
       ],
-      "domain": "idahostatejournal.com",
-      "url": "https://www.idahostatejournal.com/news/national/un-peacekeepers-nearly-50-year-mandate-in-lebanon-is-ending-and-other-mideast-news/article_a9240c50-e5ee-5025-8564-cebcf458b3c2.html"
+      "domain": "geelongadvertiser.com.au",
+      "url": "https://www.geelongadvertiser.com.au/news/world/donald-trump-weighs-fresh-iran-military-strikes-ahead-of-lavish-maralago-party/news-story/3eb5f34080c8c294a2e47690a1ef8204&memtype=anonymous&mode=premium&nk=9e2f858cfeef340d15b4c45a1ecd76fb-1798792312"
     },
     {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.6,
+      "kategorie": "Breite",
+      "tonalitaet": -3.3,
       "treffer": [
-        "mandeb",
-        "red sea"
+        "cyberattack"
       ],
-      "domain": "dailyadvance.com",
-      "url": "http://www.dailyadvance.com/news/national/un-peacekeepers-nearly-50-year-mandate-in-lebanon-is-ending-and-other-mideast-news/article_84a9a06b-ea4a-5e34-8bd1-14dc830982a5.html"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -4.4,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "shipandbunker.com",
-      "url": "https://shipandbunker.com/news/world/860372-us-inventory-rise-causes-3-drop-in-oil-as-cuban-chokeholds-still-a-potential-source-of-headwinds"
+      "domain": "sbs.com.au",
+      "url": "https://www.sbs.com.au/news/article/chemist-warehouse-cyberattack/84gapj1d2"
     }
   ],
   "gkg_alter_stunden": 0.0

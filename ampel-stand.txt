@@ -8,9 +8,9 @@
 # Wer einen Bericht schreibt, MUSS diese Frage ausdruecklich beantworten;
 # ein unbeantworteter Hinweis ist ein Mangel. Siehe die Regeldateien.
 #
-# Geschrieben am: 2026-12-31T22:46:13+01:00
+# Geschrieben am: 2027-01-01T09:45:58+01:00
 
-Snapshot-Stand: 2026-12-31T22:45:01
+Snapshot-Stand: 2027-01-01T09:45:01
 🟡 GESAMTLAGE: GELB (93 %)
   🟡 Kredit: GELB (53 %)
   🟢 Funding: GRUEN (10 %)
