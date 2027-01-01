@@ -1,93 +1,66 @@
 {
-  "erstellt_am": "2027-01-01T09:45:33",
+  "erstellt_am": "2027-01-01T14:45:42",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20270101084500",
+  "gkg_stand": "20270101134500",
   "veraltet": false,
-  "anzahl": 9,
+  "anzahl": 6,
   "ereignisse": [
     {
-      "kategorie": "Policy",
-      "tonalitaet": -7.4,
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -8.4,
       "treffer": [
-        "sanctions"
+        "hormuz",
+        "tanker"
       ],
-      "domain": "thehindu.com",
-      "url": "https://www.thehindu.com/news/international/did-us-strikes-on-cuba-cross-the-line-under-international-law-explained/article71879514.ece"
+      "domain": "avenuemail.in",
+      "url": "https://avenuemail.in/two-indians-missing-after-tanker-attack-in-hormuz-strait/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.4,
+      "tonalitaet": -8.1,
       "treffer": [
-        "red sea"
+        "oil field"
       ],
-      "domain": "english.news.cn",
-      "url": "https://english.news.cn/20270101/aca903eebcf1469a920ee4e7411d8a55/c.html"
+      "domain": "eastbaytimes.com",
+      "url": "https://www.eastbaytimes.com/2027/01/01/george-skelton-lots-to-grouse-about-but-overall-we-have-it-pretty-good-2/"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.4,
+      "tonalitaet": -7.2,
       "treffer": [
         "mandeb",
         "red sea"
       ],
-      "domain": "dunyanews.tv",
-      "url": "https://dunyanews.tv/en/World/991323-iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes"
+      "domain": "westhawaiitoday.com",
+      "url": "https://www.westhawaiitoday.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.8,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "jpost.com",
+      "url": "https://www.jpost.com/omg/article-920036"
+    },
+    {
+      "kategorie": "Policy",
+      "tonalitaet": -6.4,
+      "treffer": [
+        "sanctions"
+      ],
+      "domain": "washingtonexaminer.com",
+      "url": "https://www.washingtonexaminer.com/opinion/editorials/4847104/five-hopes-for-2027/"
     },
     {
       "kategorie": "Energie/Chokepoints",
       "tonalitaet": -6.3,
       "treffer": [
-        "mandeb",
         "red sea"
       ],
-      "domain": "examiner.com.au",
-      "url": "https://www.examiner.com.au/story/9415907/nothing-imminent-trump-cagey-on-iran-strikes/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "garoweonline.com",
-      "url": "https://www.garoweonline.com/en/news/somalia/morning-brief-garad-jama-rejects-decisions-from-garowe-and-hargeisa"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.9,
-      "treffer": [
-        "state of emergency"
-      ],
-      "domain": "dailymirror.lk",
-      "url": "https://www.dailymirror.lk/international/Virginia-declares-state-of-emergency-over-escalating-cyberattacks/107-358474"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.9,
-      "treffer": [
-        "cyber attack"
-      ],
-      "domain": "dailymirror.lk",
-      "url": "https://www.dailymirror.lk/breaking-news/RDMNS-Railway-Network-hit-by-cyber-attack-user-data-breached/108-358464"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.4,
-      "treffer": [
-        "military strike"
-      ],
-      "domain": "geelongadvertiser.com.au",
-      "url": "https://www.geelongadvertiser.com.au/news/world/donald-trump-weighs-fresh-iran-military-strikes-ahead-of-lavish-maralago-party/news-story/3eb5f34080c8c294a2e47690a1ef8204&memtype=anonymous&mode=premium&nk=9e2f858cfeef340d15b4c45a1ecd76fb-1798792312"
-    },
-    {
-      "kategorie": "Breite",
-      "tonalitaet": -3.3,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "sbs.com.au",
-      "url": "https://www.sbs.com.au/news/article/chemist-warehouse-cyberattack/84gapj1d2"
+      "domain": "avenuemail.in",
+      "url": "https://avenuemail.in/saudi-coalition-intercepts-houthi-missile-drones/"
     }
   ],
   "gkg_alter_stunden": 0.0
