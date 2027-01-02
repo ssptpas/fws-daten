@@ -1,145 +1,110 @@
 {
-  "erstellt_am": "2027-01-01T22:45:41",
+  "erstellt_am": "2027-01-02T09:45:32",
   "quelle": "GDELT GKG",
   "gdelt_verfuegbar": true,
-  "gkg_stand": "20270101214500",
+  "gkg_stand": "20270102084500",
   "veraltet": false,
-  "anzahl": 15,
+  "anzahl": 11,
   "ereignisse": [
     {
-      "kategorie": "Breite",
-      "tonalitaet": -7.7,
-      "treffer": [
-        "cyberattack"
-      ],
-      "domain": "cedarnews.net",
-      "url": "https://cedarnews.net/newstasks/1390241/cyberattack-affects-customers-australia-new-zealand-chemist/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -7.4,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "aa.com.tr",
-      "url": "https://aa.com.tr/en/africa/ethiopia-s-premier-accuses-egypt-of-using-arab-league-to-undermine-his-country/4178246"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -6.1,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "aa.com.tr",
-      "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-explosives-laden-boat-in-southern-red-sea/4178309"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.8,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "hngnews.com",
-      "url": "http://www.hngnews.com/nation_world/iran-warns-against-new-attacks-as-tensions-with-the-us-rise-and-other-mideast-developments/article_c6ed22d3-173a-50ec-b13b-59a767952b22.html"
-    },
-    {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -5.7,
+      "tonalitaet": -9.8,
       "treffer": [
-        "airstrike"
+        "missile"
       ],
-      "domain": "jowhar.com",
-      "url": "https://jowhar.com/gaza-airstrikes-kill-15-including-two-children-rescuers-report/"
-    },
-    {
-      "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -5.3,
-      "treffer": [
-        "red sea"
-      ],
-      "domain": "theitem.com",
-      "url": "http://www.theitem.com/stories/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news,449953"
+      "domain": "khaama.com",
+      "url": "https://www.khaama.com/indian-national-killed-in-dubai-by-falling-debris-after-iran-missile-interception/"
     },
     {
       "kategorie": "Policy",
-      "tonalitaet": -4.5,
+      "tonalitaet": -7.2,
       "treffer": [
         "sanctions"
       ],
-      "domain": "gazettextra.com",
-      "url": "http://www.gazettextra.com/news/nation_world/heres-where-things-stand-as-us-iran-tensions-rise-again/article_d9656ad2-e110-5d61-a045-ce013ef5ab04.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -4.5,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "hngnews.com",
-      "url": "http://www.hngnews.com/nation_world/heres-where-things-stand-as-us-iran-tensions-rise-again/article_3cb24572-9c50-520d-8466-da2981531840.html"
+      "domain": "punchng.com",
+      "url": "https://punchng.com/morning-recap-us-israel-strike-iran-us-protest-precedes-jimoh-ibrahims-recall-other-top-stories/"
     },
     {
       "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -4.2,
-      "treffer": [
-        "airstrike"
-      ],
-      "domain": "jowhar.com",
-      "url": "https://jowhar.com/israeli-airstrikes-in-gaza-kill-at-least-18-people-officials-say/"
-    },
-    {
-      "kategorie": "Militaer/Grossmaechte",
-      "tonalitaet": -3.9,
+      "tonalitaet": -6.4,
       "treffer": [
         "invasion"
       ],
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/349943"
+    },
+    {
+      "kategorie": "Finanzsystem",
+      "tonalitaet": -5.9,
+      "treffer": [
+        "central bank"
+      ],
+      "domain": "kenya-today.com",
+      "url": "https://kenya-today.com/report-kenyan-banks-see-cyber-incidents-double-in-three-months-central-bank-urges-tighter-safeguards-50221/"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.4,
+      "treffer": [
+        "airstrike"
+      ],
       "domain": "ghanamma.com",
-      "url": "https://www.ghanamma.com/2027/01/01/new-year-message-bawumia-raises-concerns-over-rising-cost-of-living-cocaine-invasion-galamsey-menace-and-youth-unemployment-26/"
+      "url": "https://www.ghanamma.com/2027/01/02/us-israel-launch-airstrikes-against-iran-as-trump-reignites-conflict-8/"
     },
     {
-      "kategorie": "Policy",
-      "tonalitaet": -3.4,
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -5.0,
       "treffer": [
-        "sanctions"
+        "missile",
+        "nuclear weapon"
       ],
-      "domain": "heraldglobe.com",
-      "url": "http://www.heraldglobe.com/news/279537841/tripura-five-left-parties-stage-protest-against-us-strikes-in-cuba-seek-end-to-economic-sanctions"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "lufkindailynews.com",
-      "url": "https://lufkindailynews.com/news_reuters/top_news/us-strikes-stir-hopes-among-cuban-exiles-of-recovering-lost-property/article_9a1f46b6-edd4-50e3-8e84-4d6d0680381c.html"
-    },
-    {
-      "kategorie": "Policy",
-      "tonalitaet": -3.4,
-      "treffer": [
-        "sanctions"
-      ],
-      "domain": "dailykos.com",
-      "url": "https://www.dailykos.com/stories/2027/1/1/800149545/community/hoo-hah-another-glorious-war-and-another-excuse-to-prosecute-the-bosss-enemies/"
+      "domain": "cincinnatisun.com",
+      "url": "http://www.cincinnatisun.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials"
     },
     {
       "kategorie": "Energie/Chokepoints",
-      "tonalitaet": -3.3,
+      "tonalitaet": -4.7,
       "treffer": [
-        "mandeb"
+        "hormuz"
       ],
-      "domain": "dailysabah.com",
-      "url": "https://www.dailysabah.com/opinion/columns/middle-east-between-war-and-peace-2027-test-of-regional-ownership"
+      "domain": "wset.com",
+      "url": "https://wset.com/news/nation-world/timeline-key-moments-iran-war-first-strikes-collapsed-deal-operation-epic-fury-strait-of-hormuz-ayotollah-khamenei-memorandum-of-understanding-israel-middle-east-economy-fighting"
     },
     {
-      "kategorie": "Breite",
+      "kategorie": "Energie/Chokepoints",
+      "tonalitaet": -4.1,
+      "treffer": [
+        "hormuz"
+      ],
+      "domain": "thedailystar.net",
+      "url": "https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.5,
+      "treffer": [
+        "nuclear weapon"
+      ],
+      "domain": "sentinelassam.com",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/what-is-the-mother-of-all-bombs-gbu-43-moab-reportedly-used-against-iran"
+    },
+    {
+      "kategorie": "Militaer/Grossmaechte",
+      "tonalitaet": -3.5,
+      "treffer": [
+        "missile"
+      ],
+      "domain": "thenorthlines.com",
+      "url": "https://thenorthlines.com/indian-national-killed-in-dubai-after-missile-debris-hits-building/"
+    },
+    {
+      "kategorie": "Policy",
       "tonalitaet": -3.0,
       "treffer": [
-        "cyberattack"
+        "tariffs"
       ],
-      "domain": "asianage.com",
-      "url": "https://www.asianage.com/opinion/edit/aa-edit-indias-triple-threat-debt-cyberattacks-and-ai-stress-2019282"
+      "domain": "orissapost.com",
+      "url": "https://www.orissapost.com/us-democrats-launch-first-100-hour-push-to-roll-back-trumps-tariffs/"
     }
   ],
   "gkg_alter_stunden": 0.0
